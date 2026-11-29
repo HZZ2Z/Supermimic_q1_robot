@@ -27,11 +27,12 @@ setup(
     name="q1-robot-soccer",
     version="0.1.0",
     description="Q1 SuperMimic Pole Weaving training and simulation modules",
-    packages=["q1_supermimic", "pole_task", "expert", "envs", "utils"],
+    packages=["q1_supermimic", "pole_task", "course_evaluation", "expert", "envs", "utils"],
     package_dir={
         "": "shared/q1-mujoco",
         "q1_supermimic": "courses/pole-weaving/q1_supermimic",
         "pole_task": "courses/pole-weaving/pole_task",
+        "course_evaluation": "shared/supermimic/course_evaluation",
         "expert": "shared/supermimic/expert",
         "envs": "shared/q1-mujoco/envs",
         "utils": "shared/q1-mujoco/utils",

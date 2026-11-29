@@ -4,7 +4,7 @@
 
 作业最终版是 `main` 上的 B2400，对应 B 组第 2400 次更新的 `best.pt`。用固定种子在 CPU 上复评，五个场景全部通过。
 
-[版本演示](#版本演示) · [姿态追踪对照](#参考动作与-b2400) · [效果对比](#效果对比) · [环境配置](#快速启动) · [回放与评估](#回放和评估发布权重) · [重新训练](#从-warmup-复现-b2400)
+[版本演示](#版本演示) · [姿态追踪对照](#参考动作与-b2400) · [效果对比](#效果对比) · [课程测评](#课程统一测评) · [环境配置](#快速启动) · [回放与评估](#回放和评估发布权重) · [重新训练](#从-warmup-复现-b2400)
 
 项目基于 [MohismLab 的 Q1 Robot Soccer](https://github.com/MohismLab/master_project_q1_robot_soccer)。
 
@@ -49,6 +49,34 @@ Baseline 按后来加入的滑移门槛复评。足底滑移速度超过 0.05 m/
 与 Foot slip 2100 相比，B2400 左转的连续承重滑移均速下降 36.9%，再承重滑移积分下降 54.0%。左转和直行的总承重时间约少 7%。与 B2200 相比，B2400 的直行再承重滑移积分增加 13.6%。
 
 这些数据来自固定种子的仿真。实机、随机扰动和多种子训练仍需独立测试，指标变化也无法归因于单一奖励或采样改动。 [五场景原始数据](docs/versions/V1-evaluation.json) · [历史对照](docs/versions/reward_footflip.json) · [实验记录](docs/versions/V1.md)
+
+## 课程统一测评
+
+B2400 使用老师的绕杆测评 v3 在 CPU 上完成 40 回合。每回合使用 `nominal-01`，种子从 `20261103` 到 `20261142`。起点位置偏移最多 5 cm、朝向偏移最多 5°，课程分数按 `10 × 成功率 + 5 × 平均进度` 计算。 [上游测评规范](https://github.com/MohismLab/master_project_q1_robot_soccer/blob/a16664cc2ff785dac42943b9ce3b55958f51cd3d/openspec/changes/unify-course-evaluation/specs/course-evaluation/spec.md)
+
+| 指标 | B2400 |
+|---|---:|
+| 成功率 | 40/40（100.0%） |
+| Wilson 95% 置信区间 | 91.2% 到 100.0% |
+| 平均进度 | 1.00 / 1.00 |
+| 课程自评得分 | 15.00 / 15 |
+| 平均正确通过杆数 | 3.00 / 3 |
+| 碰杆 / 摔倒 | 0 / 0 |
+| 成功回合平均完成时间 | 13.5 s（40 回合） |
+| 平均终点误差 | 1.43 cm |
+| 平均根部 XY 轨迹 RMSE | 1.71 cm |
+
+用老师仓库的原版入口复核了全部 40 回合。移植版的逐回合测评数据和汇总与原版一致。课程自评采用扰动起点，前面的 5/5 来自固定五场景和本项目的滑移验收。 [完整 JSON](docs/versions/B2400-course-v3.json) · [逐回合 CSV](docs/versions/B2400-course-v3.csv)
+
+按下方环境说明和权重校验步骤准备好仓库，从根目录运行：
+
+```bash
+python -m course_evaluation --task pole-weaving \
+  --checkpoint checkpoints/V1-best.pt --device cpu \
+  --output outputs/B2400-course-v3/evaluation.json
+```
+
+终端会显示中文进度和结果摘要，JSON 和 CSV 写在同一目录。默认运行 40 回合用于正式自评，`--episodes 3` 可先检查命令。
 
 ## 快速启动
 
