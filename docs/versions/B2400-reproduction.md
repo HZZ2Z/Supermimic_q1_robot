@@ -112,3 +112,27 @@ python -m pole_task.evaluate --checkpoint "$b2400_final/checkpoint-002400.pt" \
 | `right_turn` | 2.33 | 0.07065 | 13.74% |
 
 逐位一致性已在上述环境和训练流程下验证。评估范围为固定种子下的五个仿真场景。
+
+## 换电脑后，结果对不上怎么查
+
+### 先验证发布的 B2400
+
+在另一台电脑完成 [V1 仿真复现环境安装](https://github.com/HZZ2Z/Supermimic_q1_robot/blob/8f4e0d2a5da4897a6ab0bd39071a32387d306658/README.md#reproduce) 后，从 V1 仓库根目录执行。把从 V1 下载入口取得的 B2400 `best.pt` 放在 `checkpoints/V1-best.pt`，或把命令里的路径换成实际位置。公开仓库包含源码、参考轨迹和示例视频，模型权重单独分发。
+
+```bash
+git rev-parse HEAD
+python -c 'import sys, torch, mujoco, numpy, pole_task; print(sys.version.split()[0], torch.__version__, mujoco.__version__, numpy.__version__); print(pole_task.__file__)'
+sha256sum --check <<'SHA256' &&
+575cc1fd81cf56f1258e61b4e7b2bddc05681922541146a7051a13442b042c05  checkpoints/V1-best.pt
+SHA256
+python -m pole_task.evaluate --checkpoint checkpoints/V1-best.pt \
+  --device cpu --seed 20261103 --output outputs/B2400-portability/evaluation.json
+```
+
+这条哈希专用于原版发布权重。复训生成的 `.pt` 含本机运行元数据，其文件哈希会变化。原实验用相同 CPU 口径比较时，2400 的 `best.pt` 为 **5/5**，2500 的 `latest.pt` 为 **2/5**。如果文件校验通过，再看 JSON 中的五场景结果。若只有 GUI 播放快慢不同，视频显示的是仿真时间，窗口显示速度受机器性能影响。
+
+### 自己训练的结果有差异
+
+先用上面的发布权重做 CPU 对照。若发布权重能达到 5/5，比较你新训练产生的 `checkpoint-002400.pt` 和 `best.pt` 的实际更新号。核对三段的 `identity.json`，确认 B 配置哈希、设备、种子及两个父检查点均与配方一致。再按 1000、2200、2500 的顺序比较各段的 `metrics.jsonl`、`collection.jsonl` 与原始日志，定位差异最早出现在哪段。 [原始训练日志](https://github.com/HZZ2Z/Supermimic_q1_robot/tree/e51367d3e53d7b3f2503eda6f629e291a2ffbc9f/logs/q1-pole-weaving)
+
+即使种子相同，PyTorch 也只在受控范围内提供可复现性。跨 GPU、平台或依赖版本的训练结果需要实测。若核对后仍有差异，记录实际命令、上述版本输出，以及 CPU 评估 JSON 或首个不同阶段的 `identity.json`。 [PyTorch 可复现性说明](https://docs.pytorch.org/docs/2.9/notes/randomness.html)

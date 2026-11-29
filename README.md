@@ -129,7 +129,7 @@ python -m pole_task.evaluate --checkpoint checkpoints/V1-best.pt \
 
 ### 4 · 从源 warmup 复现 B2400
 
-原实验按 `0 → 1000 → 2200 → 2500` 分三段训练，最终选中第 2400 次。复训已核对模型张量、优化器状态和五场景指标，结果与原版一致。 [完整训练配方与验收记录](docs/versions/B2400-reproduction.md)
+原实验按 `0 → 1000 → 2200 → 2500` 分三段训练，最终选中第 2400 次。复训已核对模型张量、优化器状态和五场景指标，结果与原版一致。 [完整训练配方与验收记录](docs/versions/B2400-reproduction.md) · [换电脑结果对不上？](docs/versions/B2400-reproduction.md#换电脑后结果对不上怎么查)
 
 ---
 
