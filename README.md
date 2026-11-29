@@ -8,9 +8,9 @@
 
 优化记录与效果展示。
 
-[查看演示](#版本演示) · [比较指标](#效果对比) · [快速启动](#快速启动) · [B2400 复现配方](docs/versions/B2400-reproduction.md) · [V1实验报告](https://github.com/HZZ2Z/Supermimic_q1_robot/tree/V1)· [下载检查点](https://drive.google.com/drive/folders/17FkXq8VBfoUaLeKqJ6kMikj6m-NGIUZM?usp=drive_link)
+[查看演示](#版本演示) · [比较指标](#效果对比) · [快速启动](#快速启动) · [B2400 复现配方](docs/versions/B2400-reproduction.md) · [实验记录](docs/versions/V1.md) · [下载 B2400 权重](https://drive.google.com/drive/folders/1lB6t3sj8tbau3Vs45u11exjp2ng0hnG-?usp=drive_link)
 
-**当前最新版本 V1 · B-2400**　｜　**CPU固定五场景验收 5/5**
+**作业最终版 · B2400**　｜　**CPU固定五场景验收 5/5**
 
 </div>
 
@@ -82,43 +82,41 @@
 | **Foot slip** | 修复摩擦随机化；加入滑移／近地落脚速度惩罚；接入滑移评估和选模 | branch：`reward_footflip`，2100.pt|
 | **V1** | Actor起点四段轮换；保留最近两批replay；完善采样与接触诊断，修复恢复边界和patience计数 | branch:`V1`，B-2400.pt |
 
-V1奖励权重、学习率和正式门槛保持不变。A/B采样实验、延长训练的收益与退化，以及选择2400的依据，见[V1完整报告](https://github.com/HZZ2Z/Supermimic_q1_robot/blob/V1/README.md)。
+作业提交以 `main` 中的 B2400 为准。历史版本名 V1 用于查阅 A/B 实验和归档权重。延长训练的收益与退化、选择第 2400 次的依据，以及复评记录均随当前仓库提供。 [实验说明](docs/versions/V1.md) · [训练日志](logs/README.md)
 
 ## 快速启动
 
 ### 1 · 获取可运行源码
 
-`main`不包含训练程序，请克隆V1分支。以下命令适用于Linux，基础环境为Conda、Python 3.11；回放支持CPU。
+从 GitHub 克隆 `main` 即可训练、评估和回放。以下命令适用于 Linux / Bash，CPU 可用于评估和回放。
 
 ```bash
-git clone --branch V1 --single-branch \
-  https://github.com/HZZ2Z/Supermimic_q1_robot.git Supermimic_q1_robot-V1
-cd Supermimic_q1_robot-V1
+git clone --branch main --single-branch \
+  https://github.com/HZZ2Z/Supermimic_q1_robot.git
+cd Supermimic_q1_robot
 
 conda env create -f environment.yml
 conda activate env_q1
-python -m pip install --no-deps -e .
+export PYTHONPATH="$PWD/courses/pole-weaving:$PWD/shared/supermimic:$PWD/shared/q1-mujoco:$PWD/3rdparty/SuperMimic/src"
 ```
 
-已有可用的`env_q1`时，跳过创建环境，激活后安装当前项目即可。完整依赖说明见[环境指南](https://github.com/HZZ2Z/Supermimic_q1_robot/blob/V1/docs/setup.md)。
+已有匹配的 `env_q1` 可直接激活。 [环境指南](docs/setup.md)
 
-### 2 · 准备V1权重并回放
+### 2 · 校验 B2400 权重并回放
 
-**权重不随Git分发。** 将已取得的V1归档`best.pt`放到下方路径；`/path/to/V1/best.pt`需替换为实际文件。SHA-256必须与[版本记录](docs/versions/V1.json)一致。
+从[检查点云盘](https://drive.google.com/drive/folders/1lB6t3sj8tbau3Vs45u11exjp2ng0hnG-?usp=drive_link)取得归档的 `best.pt`，把示例路径换成实际下载位置。第 2400 次的 `best.pt` 是报告和演示使用的权重。
 
 ```bash
 mkdir -p checkpoints
 cp /path/to/V1/best.pt checkpoints/V1-best.pt
-sha256sum checkpoints/V1-best.pt
-
-# 预期SHA-256：
-# 575cc1fd81cf56f1258e61b4e7b2bddc05681922541146a7051a13442b042c05
-
+sha256sum --check <<'SHA256' &&
+575cc1fd81cf56f1258e61b4e7b2bddc05681922541146a7051a13442b042c05  checkpoints/V1-best.pt
+SHA256
 python -m pole_task.play --checkpoint checkpoints/V1-best.pt \
-  --case nominal-01 --device cpu --gui --seed 20261103 --loops 1
+  --case nominal-01 --device cpu --seed 20261103 --loops 1
 ```
 
-没有图形桌面时去掉`--gui`。回放和评估不需要训练用的源warmup权重。
+有图形桌面时可添加 `--gui`。回放和评估只需 B2400 权重。从 warmup 训练所需的独立权重见下面第 4 节。
 
 ### 3 · 统一CPU评估
 
@@ -135,7 +133,7 @@ python -m pole_task.evaluate --checkpoint checkpoints/V1-best.pt \
 
 <div align="center">
 
-[当前源码 · V1](https://github.com/HZZ2Z/Supermimic_q1_robot/tree/V1)　·　[历史实现 · Foot slip](https://github.com/HZZ2Z/Supermimic_q1_robot/tree/reward_footflip)　·　[演示来源](docs/versions/demos.json)　·　[许可证](LICENSE)
+[训练源码](courses/pole-weaving)　·　[V1 历史分支](https://github.com/HZZ2Z/Supermimic_q1_robot/tree/V1)　·　[历史实现 · Foot slip](https://github.com/HZZ2Z/Supermimic_q1_robot/tree/reward_footflip)　·　[演示来源](docs/versions/demos.json)　·　[许可证](LICENSE)
 
 <sub>保留历史对照，用相同口径验证每一次改进。</sub>
 

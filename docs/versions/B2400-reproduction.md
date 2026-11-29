@@ -4,10 +4,10 @@
 
 ## 源码、环境与初始权重
 
-在独立的 Linux 工作目录使用下方固定的 V1 提交。这个版本包含训练代码、机器人资产和参考轨迹。已验证的复训使用 Python 3.11.18、PyTorch 2.9.0+cu128、MuJoCo 3.17.0、NumPy 2.4.6 和 RTX 5070 Ti Laptop GPU（`cuda:0`）。其余依赖以该提交的 `requirements.txt` 为准。
+在独立的 Linux 工作目录克隆正式主线，再切换到已验证的复训提交。该提交随合并保存在 `main` 的历史中，包含训练代码、机器人资产和参考轨迹。已验证的复训使用 Python 3.11.18、PyTorch 2.9.0+cu128、MuJoCo 3.17.0、NumPy 2.4.6 和 RTX 5070 Ti Laptop GPU（`cuda:0`）。其余依赖以该提交的 `requirements.txt` 为准。
 
 ```bash
-git clone --branch V1 --single-branch \
+git clone --branch main --single-branch \
   https://github.com/HZZ2Z/Supermimic_q1_robot.git Supermimic_q1_robot-B2400
 cd Supermimic_q1_robot-B2400
 git checkout --detach e51367d3e53d7b3f2503eda6f629e291a2ffbc9f
@@ -117,7 +117,7 @@ python -m pole_task.evaluate --checkpoint "$b2400_final/checkpoint-002400.pt" \
 
 ### 先验证发布的 B2400
 
-在另一台电脑完成 [V1 仿真复现环境安装](https://github.com/HZZ2Z/Supermimic_q1_robot/blob/8f4e0d2a5da4897a6ab0bd39071a32387d306658/README.md#reproduce) 后，从 V1 仓库根目录执行。把从 V1 下载入口取得的 B2400 `best.pt` 放在 `checkpoints/V1-best.pt`，或把命令里的路径换成实际位置。公开仓库包含源码、参考轨迹和示例视频，模型权重单独分发。
+在另一台电脑完成 [主线环境安装](../../README.md#快速启动) 后，从仓库根目录执行。把从主线下载入口取得的 B2400 `best.pt` 放在 `checkpoints/V1-best.pt`，或把命令里的路径换成实际位置。公开仓库包含源码、参考轨迹和示例视频，模型权重单独分发。
 
 ```bash
 git rev-parse HEAD
