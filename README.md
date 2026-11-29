@@ -4,7 +4,7 @@
 
 作业最终版是 `main` 上的 B2400，对应 B 组第 2400 次更新的 `best.pt`。用固定种子在 CPU 上复评，五个场景全部通过。
 
-[版本演示](#版本演示) · [效果对比](#效果对比) · [环境配置](#快速启动) · [回放与评估](#回放和评估发布权重) · [重新训练](#从-warmup-复现-b2400)
+[版本演示](#版本演示) · [姿态追踪对照](#参考动作与-b2400) · [效果对比](#效果对比) · [环境配置](#快速启动) · [回放与评估](#回放和评估发布权重) · [重新训练](#从-warmup-复现-b2400)
 
 项目基于 [MohismLab 的 Q1 Robot Soccer](https://github.com/MohismLab/master_project_q1_robot_soccer)。
 
@@ -24,6 +24,14 @@
 </table>
 
 点击图片打开 MP4。B2400 演示覆盖 `nominal-01` 的 675 个控制步，仿真时间为 13.5 秒。
+
+### 参考动作与 B2400
+
+左侧按原始参考轨迹回放 Q1 的位置和关节姿态，右侧是 B2400 在 MuJoCo 中的 CPU 策略回放。两侧使用同一个跟随相机，按 `nominal-01` 的控制帧对齐。转弯时可以对照躯干朝向、摆臂和落脚姿态。
+
+[![左侧参考动作，右侧 B2400 策略，按控制帧同步](docs/assets/demos/B2400-reference-comparison-nominal-01.gif)](docs/assets/demos/B2400-reference-comparison-nominal-01.mp4)
+
+动图截取中段转弯。 [观看完整对照 MP4（50 FPS，13.5 秒）](docs/assets/demos/B2400-reference-comparison-nominal-01.mp4)
 
 ## 效果对比
 

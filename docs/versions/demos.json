@@ -78,5 +78,34 @@
     "output_preview": "docs/assets/demos/V1-B2400-nominal-01.gif",
     "video_sha256": "48c1f55137e478d07ef42619939084ea5a81cfe46b43809dfac1fb8b3c02ddec",
     "preview_sha256": "d3d0f4b4e43ea14c9df6ed1a37c1b4a37c241a6bc5b6ad3f6701d8d3a4f2ff12"
+  },
+  {
+    "name": "B2400 reference comparison",
+    "checkpoint": "版本记录/V1/best.pt",
+    "checkpoint_sha256": "575cc1fd81cf56f1258e61b4e7b2bddc05681922541146a7051a13442b042c05",
+    "reference": "courses/pole-weaving/pole_task/data/references/nominal-01.npz",
+    "reference_sha256": "6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "case": "nominal-01",
+    "seed": 20261103,
+    "device": "cpu",
+    "duration": 13.5,
+    "frames": 675,
+    "fps": 50,
+    "resolution": [
+      1408,
+      628
+    ],
+    "preview_fps": 10,
+    "preview_resolution": [
+      720,
+      321
+    ],
+    "method": "Left: registered reference qpos. Right: run_source_episode policy qpos. Both panels use control frames 1–675, one shared reference-follow camera, and the same MuJoCo model. No phase realignment or time scaling.",
+    "output_video": "docs/assets/demos/B2400-reference-comparison-nominal-01.mp4",
+    "output_preview": "docs/assets/demos/B2400-reference-comparison-nominal-01.gif",
+    "video_sha256": "d2fa776e1b74b6529ab7b2e6b58d85c884ff86c6022c5b54462b73647ae170d2",
+    "preview_sha256": "6b19be0487b74ddbbda861a799f77b14cb44be71a874acb55624416b55b8237e",
+    "preview_start_seconds": 4.5,
+    "preview_duration": 4.0
   }
 ]
