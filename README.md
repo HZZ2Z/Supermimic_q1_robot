@@ -8,7 +8,7 @@
 
 优化记录与效果展示。
 
-[查看演示](#版本演示) · [比较指标](#效果对比) · [快速启动](#快速启动) · [V1实验报告](https://github.com/HZZ2Z/Supermimic_q1_robot/tree/V1)· [下载检查点](https://drive.google.com/drive/folders/17FkXq8VBfoUaLeKqJ6kMikj6m-NGIUZM?usp=drive_link)
+[查看演示](#版本演示) · [比较指标](#效果对比) · [快速启动](#快速启动) · [B2400 复现配方](docs/versions/B2400-reproduction.md) · [V1实验报告](https://github.com/HZZ2Z/Supermimic_q1_robot/tree/V1)· [下载检查点](https://drive.google.com/drive/folders/17FkXq8VBfoUaLeKqJ6kMikj6m-NGIUZM?usp=drive_link)
 
 **当前最新版本 V1 · B-2400**　｜　**CPU固定五场景验收 5/5**
 
@@ -127,20 +127,9 @@ python -m pole_task.evaluate --checkpoint checkpoints/V1-best.pt \
   --device cpu --seed 20261103 --output outputs/V1-evaluation/evaluation.json
 ```
 
-<details>
-<summary><strong>需要自己训练？展开查看入口</strong></summary>
+### 4 · 从源 warmup 复现 B2400
 
-先按[资产与训练说明](https://github.com/HZZ2Z/Supermimic_q1_robot/blob/V1/docs/pole-weaving.md)准备登记的源warmup checkpoint，并确认GPU可用。它与回放用的V1权重不是同一个文件。
-
-```bash
-python -m pole_task.training --preflight-only
-# 确认hardware.ready为true，再执行：
-python -u -m pole_task.training --max-updates 2500 --run-name V1-new-run
-```
-
-默认配置采用B采样方式；执行2000次冻结Actor的warmup和500次Actor更新。同名run拒绝覆盖。新训练不保证复现同一权重，历史模型续训必须使用其原配置。
-
-</details>
+原实验按 `0 → 1000 → 2200 → 2500` 分三段训练，最终选中第 2400 次。复训已核对模型张量、优化器状态和五场景指标，结果与原版一致。 [完整训练配方与验收记录](docs/versions/B2400-reproduction.md)
 
 ---
 
