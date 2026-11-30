@@ -8,7 +8,7 @@
 
 项目基于 [MohismLab 的 Q1 Robot Soccer](https://github.com/MohismLab/master_project_q1_robot_soccer)。
 
-## 版本演示
+## 演示
 
 <table>
   <tr>
@@ -23,17 +23,13 @@
   </tr>
 </table>
 
-点击图片打开 MP4。B2400 演示覆盖 `nominal-01` 的 675 个控制步，仿真时间为 13.5 秒。
+### 动作学习
 
-### 参考动作与 B2400
-
-左侧按原始参考轨迹回放 Q1 的位置和关节姿态，右侧是 B2400 在 MuJoCo 中的 CPU 策略回放。两侧使用同一个跟随相机，按 `nominal-01` 的控制帧对齐。转弯时可以对照躯干朝向、摆臂和落脚姿态。
 
 [![左侧参考动作，右侧 B2400 策略，按控制帧同步](docs/assets/demos/B2400-reference-comparison-nominal-01.gif)](docs/assets/demos/B2400-reference-comparison-nominal-01.mp4)
 
-动图截取中段转弯。 [观看完整对照 MP4（50 FPS，13.5 秒）](docs/assets/demos/B2400-reference-comparison-nominal-01.mp4)
 
-## 效果对比
+## 观察指标
 
 三个版本均用 CPU、相同的参考动作和起始种子 `20261103`。前三项是主路线 `nominal-01` 的结果。
 
@@ -44,15 +40,10 @@
 | 根部 XY 轨迹 RMSE（cm） | 2.73 | 2.69 | 1.65 |
 | 五场景通过数 | 0/5 | 4/5 | 5/5 |
 
-Baseline 按后来加入的滑移门槛复评。足底滑移速度超过 0.05 m/s 的承重时间计入超速比例。验收检查路线和接触指标，滑移均速上限为 0.10 m/s，超速比例上限为 20%。
+ [五场景原始数据](docs/versions/V1-evaluation.json) · [历史对照](docs/versions/reward_footflip.json) · [实验记录](docs/versions/V1.md)
 
-与 Foot slip 2100 相比，B2400 左转的连续承重滑移均速下降 36.9%，再承重滑移积分下降 54.0%。左转和直行的总承重时间约少 7%。与 B2200 相比，B2400 的直行再承重滑移积分增加 13.6%。
+## B2400课程统一测评
 
-这些数据来自固定种子的仿真。实机、随机扰动和多种子训练仍需独立测试，指标变化也无法归因于单一奖励或采样改动。 [五场景原始数据](docs/versions/V1-evaluation.json) · [历史对照](docs/versions/reward_footflip.json) · [实验记录](docs/versions/V1.md)
-
-## 课程统一测评
-
-B2400 使用老师的绕杆测评 v3 在 CPU 上完成 40 回合。每回合使用 `nominal-01`，种子从 `20261103` 到 `20261142`。起点位置偏移最多 5 cm、朝向偏移最多 5°，课程分数按 `10 × 成功率 + 5 × 平均进度` 计算。 [上游测评规范](https://github.com/MohismLab/master_project_q1_robot_soccer/blob/a16664cc2ff785dac42943b9ce3b55958f51cd3d/openspec/changes/unify-course-evaluation/specs/course-evaluation/spec.md)
 
 | 指标 | B2400 |
 |---|---:|
@@ -62,11 +53,11 @@ B2400 使用老师的绕杆测评 v3 在 CPU 上完成 40 回合。每回合使�
 | 课程自评得分 | 15.00 / 15 |
 | 平均正确通过杆数 | 3.00 / 3 |
 | 碰杆 / 摔倒 | 0 / 0 |
-| 成功回合平均完成时间 | 13.5 s（40 回合） |
+| 成功回合平均完成时间 | 13.5 s|
 | 平均终点误差 | 1.43 cm |
 | 平均根部 XY 轨迹 RMSE | 1.71 cm |
 
-用老师仓库的原版入口复核了全部 40 回合。移植版的逐回合测评数据和汇总与原版一致。课程自评采用扰动起点，前面的 5/5 来自固定五场景和本项目的滑移验收。 [完整 JSON](docs/versions/B2400-course-v3.json) · [逐回合 CSV](docs/versions/B2400-course-v3.csv)
+[上游测评规范](https://github.com/MohismLab/master_project_q1_robot_soccer/blob/a16664cc2ff785dac42943b9ce3b55958f51cd3d/openspec/changes/unify-course-evaluation/specs/course-evaluation/spec.md) · [完整 JSON](docs/versions/B2400-course-v3.json) · [逐回合 CSV](docs/versions/B2400-course-v3.csv)
 
 按下方环境说明和权重校验步骤准备好仓库，从根目录运行：
 
@@ -76,7 +67,7 @@ python -m course_evaluation --task pole-weaving \
   --output outputs/B2400-course-v3/evaluation.json
 ```
 
-终端会显示中文进度和结果摘要，JSON 和 CSV 写在同一目录。默认运行 40 回合用于正式自评，`--episodes 3` 可先检查命令。
+终端会显示中文进度和结果摘要，JSON 和 CSV 写在同一目录。默认运行 40 回合用于正式自评
 
 ## 快速启动
 
@@ -151,7 +142,7 @@ PY
 
 预期五场景为 `5/5`。若校验或指标有差异，先记录实际的 Git 提交、依赖版本和评估 JSON。 [换电脑后的排查步骤](docs/versions/B2400-reproduction.md#换电脑后结果对不上怎么查)
 
-## 从 warmup 复现 B2400
+## 实验复现
 
 训练使用源任务 7.7 的 `checkpoint_2000.pt` 初始化。把下载路径换成实际位置，按原哈希同时校验 warmup 和 `B.json`。训练中第 1 到 2000 次更新冻结 Actor，随后开启 Actor 更新和物理随机化。 [下载 warmup 权重](https://drive.google.com/file/d/1PmM1NoD09gKIwzqlj3-rCeQRdffVutjJ/view?usp=sharing) · [原始配置](experiments/reward-sampling/B.json)
 
@@ -211,7 +202,7 @@ python -m pole_task.evaluate --checkpoint "$b2400_final/checkpoint-002400.pt" \
 
 已核验的复训再次选中第 2400 次，三段采样与训练日志逐字节一致。第 2400 次的模型张量和优化器状态逐位一致，五场景 CPU 指标也逐项一致。 [固定提交、训练参数和验收记录](docs/versions/B2400-reproduction.md) · [原始训练日志](logs/README.md)
 
-## 历史版本
+## 版本改动
 
 | 版本 | 改动 | 记录 |
 |---|---|---|
