@@ -207,7 +207,13 @@ def main():
                    help="Ramp reset offsets to 5 cm and 5 degrees over the first 200 updates")
     p.add_argument("--position-weight", type=float, default=1.,
                    help="Weight of the existing root XYZ tracking reward")
+    p.add_argument("--parent-sha256", help="Verify the configured parent checkpoint before training")
+    p.add_argument("--check", action="store_true", help="Validate the recipe, parent, training inputs and device")
+    p.add_argument("--max-updates", type=int, help="Stop early without changing the training schedule")
     args=p.parse_args()
+    if args.max_updates is not None and args.max_updates < 1:
+        p.error("max-updates must be positive")
+    stop_update = args.updates if args.max_updates is None else min(args.max_updates, args.updates)
     if not np.isfinite(args.position_weight) or args.position_weight <= 0:
         p.error("position-weight must be finite and positive")
     if not (0 < args.nominal_share < 1 and 0 <= args.slip_fraction_weight <= 2 and 0 < args.fall_penalty <= 50):
@@ -216,11 +222,21 @@ def main():
         p.error("training budgets must be positive")
     torch.set_num_threads(1); torch.manual_seed(args.seed); np.random.seed(args.seed)
     actor, parent=load_pole_actor(args.parent,"cpu")
+    if args.parent_sha256 and parent["checkpoint_sha256"] != args.parent_sha256:
+        p.error("Parent checkpoint SHA-256 differs from the training recipe")
     if (parent.get("initialization")!="random" or parent.get("training_method") not in ("physics_label_imitation","self_trained_imitation_then_ppo")
             or getattr(actor,"goal_velocity",True)):
         raise ValueError("PPO needs a stateless, self-trained tracking-residual student")
     cfg=json.loads((args.parent.parent/"config.json").read_text())
     cfg.update(training_method="self_trained_imitation_then_ppo",evaluation_case_ids=[])
+    if args.check:
+        from pole_task.source_training import load_training_cases
+        train, _, _ = load_training_cases(cfg, manifest_path=ROOT / cfg["manifest"])
+        torch.zeros(1, device=args.device)
+        print(json.dumps({"training_ready": True, "parent": str(args.parent),
+                          "parent_sha256": parent["checkpoint_sha256"], "training_cases": [c.case_id for c in train],
+                          "effective_options": vars(args)}, default=str, indent=2))
+        return
     out=args.output.resolve();out.mkdir(parents=True,exist_ok=False)
     shutil.copyfile(__file__,out/"trainer.py")
     atomic_json(out/"config.json",cfg)
@@ -263,7 +279,7 @@ def main():
     best=None
     sim.reset(np.ones(args.envs,dtype=bool))
     try:
-        for update in range(args.updates+1):
+        for update in range(stop_update+1):
             summary={}
             if update:
                 if args.start_jitter:
@@ -300,7 +316,7 @@ def main():
                         critic_opt.zero_grad(set_to_none=True);vloss.backward()
                         torch.nn.utils.clip_grad_norm_(value.parameters(),1.,error_if_nonfinite=True);critic_opt.step()
                 summary={"mean_reward":float(torch.cat(rs).mean()),"terminations":int((~torch.cat(masks)).sum())}
-            if update%args.report_interval and update!=args.updates:
+            if update%args.report_interval and update!=stop_update:
                 continue
             evaluator.load_state_dict(actor.state_dict(),strict=True)
             reports=evaluate_source_cases(evaluator,robot,motions,list(cases.values()),out/"development.xml",

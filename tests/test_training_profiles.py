@@ -13,10 +13,10 @@ ROOT = Path(__file__).resolve().parents[1]
 def test_default_profile_selects_pole_config_and_checkpoint_contract():
     profile = resolve_profile()
     assert profile.name == 'pole-weaving'
-    assert profile.config_path == ROOT / 'courses/pole-weaving/pole_task/config.json'
-    assert profile.output_root == ROOT / 'logs/q1-pole-weaving'
+    assert profile.config_path == ROOT / 'courses/pole-weaving/pole_task/config-b900.json'
+    assert profile.output_root == ROOT / 'logs/q1-pole-weaving-scratch'
     assert profile.model_contract == 'source-q1-course-v1'
-    assert profile.checkpoint_format == 'supermimic_pole_weaving_profile_v1'
+    assert profile.checkpoint_format == 'supermimic_pole_weaving_scratch_v1'
     assert profile == resolve_profile('pole-weaving')
 
 
@@ -78,7 +78,7 @@ def test_entrypoint_defaults_to_pole_and_translates_check(monkeypatch, selection
     module.main = pole_main
     monkeypatch.setitem(sys.modules, 'pole_task.training', module)
     assert train.main([*selection, '--check']) == 7
-    assert captured == ['--config', str(ROOT / 'courses/pole-weaving/pole_task/config.json'), '--preflight-only']
+    assert captured == ['--config', str(ROOT / 'courses/pole-weaving/pole_task/config-b900.json'), '--preflight-only']
 
 
 def test_entrypoint_forwards_custom_config_and_resume(monkeypatch, tmp_path):
@@ -102,3 +102,35 @@ def test_entrypoint_rejects_soccer_before_loading_training(capsys):
         train.main(['--profile', 'soccer'])
     assert exc.value.code == 2
     assert 'invalid choice' in capsys.readouterr().err
+
+def test_b900_default_dispatch_matches_selected_experiment(monkeypatch):
+    from types import SimpleNamespace
+    from pole_task import source_training
+
+    commands = []
+    def capture(command, **kwargs):
+        commands.append(command)
+        return SimpleNamespace(returncode=0)
+
+    monkeypatch.setattr(source_training.subprocess, "run", capture)
+    assert source_training.main(["--run-name", "check-b"]) == 0
+    command, = commands
+    def value(flag):
+        return command[command.index(flag) + 1]
+    assert Path(value("--parent")) == ROOT / "checkpoints/PPO-05/best.pt"
+    assert Path(value("--output")) == ROOT / "logs/q1-pole-weaving-scratch/check-b"
+    assert [value(k) for k in ("--position-weight", "--updates", "--envs", "--seed")] == ["1.25", "1000", "96", "3102027"]
+    assert "--start-jitter" in command and "--force-slip" in command
+    assert "--check" not in command
+    assert source_training.main(["--preflight-only", "--position-weight", "1.0"]) == 0
+    assert "--check" in commands[-1]
+    assert commands[-1][commands[-1].index("--position-weight") + 1] == "1.0"
+
+
+def test_explicit_legacy_recipe_keeps_original_trainer(monkeypatch):
+    from pole_task import source_training
+    path = ROOT / "courses/pole-weaving/pole_task/config.json"
+    captured = []
+    monkeypatch.setattr(source_training, "train_source", lambda *args, **kwargs: captured.append(args))
+    assert source_training.main(["--config", str(path)]) == 0
+    assert captured == [(path, None)]

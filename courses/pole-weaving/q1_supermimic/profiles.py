@@ -31,9 +31,12 @@ def checkpoint_format(config: dict) -> str:
     raise ValueError(f"Unknown pole initialization: {initialization!r}")
 
 
+DEFAULT_TRAINING_CONFIG = "courses/pole-weaving/pole_task/config-b900.json"
+
+
 _PROFILE_DEFAULTS = {
     "pole-weaving": {
-        "config": "courses/pole-weaving/pole_task/config.json",
+        "config": DEFAULT_TRAINING_CONFIG,
         "output_key": "output_root",
         "model_contract": "source-q1-course-v1",
     },

@@ -1,14 +1,22 @@
 # S-shaped Pole Weaving
 
-The mainline now defaults to V1 stratified Actor sampling. V1 selects B-2400; see the [version and resume guide](../../docs/versions/V1.md). The older demo below remains a historical reference. Resume historical checkpoints with their original config.
-
 English | [简体中文](README.zh-CN.md)
 
-This course provides a Q1 baseline for weaving through a three-pole S-shaped course using the SuperMimic world-model framework. It covers the task environment, observation design, and reward design, and supports baseline reproduction and policy improvement.
+## Train the 1204 B policy
 
-![S-shaped pole weaving policy demonstration](../../docs/assets/demos/pole-weaving.gif)
+Activate the environment and set PYTHONPATH as described in the [project README](../../README.md). The default trainer starts from the bundled, student-trained PPO-05 checkpoint and runs 1,000 updates with a root-position weight of 1.25. The published B model was selected at update 900.
 
-## Before You Start
+```bash
+python -m q1_supermimic.train --check
+python -m q1_supermimic.train
+```
+
+[A/B experiments and training lineage](../../docs/versions/1204-nowarmup/training.md)
+
+<details>
+<summary>Historical task 7.7 / B2400 instructions</summary>
+
+## Legacy setup
 
 Set up the environment using the [shared environment setup guide](../../docs/setup.md) (currently in Chinese). Training defaults to `cuda:0` and requires an NVIDIA GPU with at least 4 GB of free memory. Evaluation and demonstrations default to CPU. Training requires the task 7.7 warmup checkpoint; download the [pole warmup checkpoint](https://drive.google.com/file/d/1PmM1NoD09gKIwzqlj3-rCeQRdffVutjJ/view?usp=sharing) and register it at the exact path described in the [asset and reproduction guide](../../docs/pole-weaving.md) (currently in Chinese). It cannot be replaced with the soccer expert checkpoint. A separate [trained pole demonstration checkpoint](https://drive.google.com/file/d/1bd2CDBAJr7fV_5Tpy5-2hrq3ZZIyg3so/view?usp=sharing) is available for playback; course models are not included in Git.
 
@@ -56,7 +64,7 @@ python -m pole_task.play \
   --case nominal-01 --gui --seed 20261103 --loops 5
 ```
 
-The default output directory is `logs/q1-pole-weaving/`. `python -m q1_supermimic.train` also selects pole weaving by default; `--check` runs preflight and `--resume` forwards the checkpoint for recovery. The repository retains legacy pole adapters and their policy architecture/configuration dependencies, while the documented training and playback commands use the source-compatible pole pipeline.
+The explicit source-warmup recipe writes to `logs/q1-pole-weaving/`.
 
 ## Headless Demonstration
 
@@ -77,3 +85,5 @@ python -m pole_task.play \
 ```
 
 Course models are not included in the repository. After changing the algorithm, keep a separate training output directory and evaluate with the same task configuration.
+
+</details>

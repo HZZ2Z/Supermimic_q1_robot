@@ -1,0 +1,24 @@
+{
+  "trainer": "tracking_ppo",
+  "initialization": "random",
+  "output_root": "logs/q1-pole-weaving-scratch",
+  "parent": "checkpoints/PPO-05/best.pt",
+  "parent_sha256": "74963d11fad97c20d33bea601f1c923a242a6c494550439620688bd224780865",
+  "ppo": {
+    "updates": 1000,
+    "envs": 96,
+    "threads": 5,
+    "device": "cuda:0",
+    "seed": 3102027,
+    "actor_lr": 0.000035,
+    "exploration_std": 0.10,
+    "critic_only_updates": 30,
+    "report_interval": 100,
+    "nominal_share": 0.5,
+    "slip_fraction_weight": 0.55,
+    "fall_penalty": 10,
+    "force_slip": true,
+    "start_jitter": true,
+    "position_weight": 1.25
+  }
+}

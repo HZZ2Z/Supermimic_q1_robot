@@ -67,6 +67,13 @@ python -m course_evaluation --task pole-weaving --checkpoint checkpoints/1204-B/
 
 无图形桌面时去掉 `--gui`。历史 B2400 的训练说明和展示见 [main 分支](https://github.com/HZZ2Z/Supermimic_q1_robot/tree/main)。
 
-## 训练与学生策略接口
+## 训练主线与学生策略接口
+
+默认入口使用[发布版 B 组配置](courses/pole-weaving/pole_task/config-b900.json)，从随仓库提供的小组自训 PPO-05 权重开始，只训练 B 组。位置跟踪权重为 1.25，计划更新 1,000 次；B-900 是原实验按开发起点选出的第 900 次检查点。新运行将自己的 best.pt 和 latest.pt 写入 logs/q1-pole-weaving-scratch/b900-日期-时间/。
+
+```bash
+python -m q1_supermimic.train --check
+python -m q1_supermimic.train
+```
 
 [训练数据、训练阶段和复跑命令](docs/versions/1204-nowarmup/training.md) · [接入课程自定义策略评估器](docs/versions/1204-nowarmup/training.md#课程自定义策略入口) · [上游课程项目](https://github.com/MohismLab/master_project_q1_robot_soccer)

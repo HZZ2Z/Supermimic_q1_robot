@@ -2,6 +2,10 @@
 
 发布模型沿用小组自训权重，完整路径为随机初始化学生 C4 → PPO-01 → PPO-02 → PPO-03 → PPO-04 → PPO-05 → A-700 / B-900。A 和 B 独立从 PPO-05 的同一份权重开始。学生用网络预测 12 个腿部控制量，上身关节跟随可见参考动作，推理输入为公开的 10 × 78 历史观测和 570 维目标。[PPO-05 的祖先权重记录](ppo-05-lineage.json) · [发布权重校验和](../../../checkpoints/1204-SHA256SUMS)
 
+## 默认训练入口
+
+在仓库根目录运行 `python -m q1_supermimic.train --check` 验证自训父权重、训练场景和 CUDA。运行 `python -m q1_supermimic.train` 启动 B 组；底层入口 `python -m pole_task.training` 使用同一[配置](../../../courses/pole-weaving/pole_task/config-b900.json)。该阶段从 PPO-05 训练新一轮 1,000 次更新。权重文件只保存 actor；完整训练链和随机初始化的基础策略见下文。
+
 ## 复跑最后一轮 A/B
 
 从仓库根目录激活 README 中的环境。脚本读取随分支提供的 PPO-05，依次跑 A、B，每组 1,000 次更新，最后用另外 16 个相同起点比较三份权重。标准输出、配置、开发评估与检查点保存在 logs/q1-pole-weaving-scratch 下。

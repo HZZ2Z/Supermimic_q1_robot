@@ -1,6 +1,6 @@
 """Source task 7.7 pole-profile training, resume, and checkpoint selection.
 
-Training starts only from the registered source warmup checkpoint.  Every run
+The legacy source trainer starts from the registered source warmup. Its runs
 records the source revision, warmup hash, resolved recipe, data split, and
 randomization/actor-stage transition in ``identity.json`` and in each
 checkpoint.  A run defaults to the registered 2,500-update recipe; Actor resumes
@@ -16,9 +16,12 @@ from dataclasses import asdict, dataclass, replace
 import hashlib
 import json
 import math
+import os
 from pathlib import Path
 import random
 import re
+import subprocess
+import sys
 import time
 
 import numpy as np
@@ -54,7 +57,7 @@ from .source_runtime import (
     run_source_episode,
 )
 
-from q1_supermimic.profiles import SOURCE_CHECKPOINT_FORMAT, SCRATCH_CHECKPOINT_FORMAT
+from q1_supermimic.profiles import DEFAULT_TRAINING_CONFIG, SOURCE_CHECKPOINT_FORMAT, SCRATCH_CHECKPOINT_FORMAT, resolve_profile
 
 
 def digest(path: Path) -> str:
@@ -975,8 +978,8 @@ def train_source(
 
 
 def main(argv=None) -> int:
-    parser = argparse.ArgumentParser(description="Source-compatible pole training")
-    parser.add_argument("--config", type=Path, default=COURSE_ROOT / "pole_task/config.json")
+    parser = argparse.ArgumentParser(description="Train the configured pole-weaving policy")
+    parser.add_argument("--config", type=Path, default=ROOT / DEFAULT_TRAINING_CONFIG)
     parser.add_argument("--preflight-only", action="store_true")
     parser.add_argument("--resume-checkpoint", type=Path)
     parser.add_argument("--max-updates", type=int)
@@ -987,7 +990,39 @@ def main(argv=None) -> int:
         "--resume-actor-lr-scale", type=float,
         help="Actor-stage resume only: scale the registered Actor LR by (0, 1]; defaults to checkpoint scale",
     )
+    parser.add_argument("--position-weight", type=float, help="Override the tracking PPO root-position weight")
     args = parser.parse_args(argv)
+    config = json.loads(args.config.read_text())
+    if config.get("trainer") == "tracking_ppo":
+        if any(v is not None for v in (args.resume_checkpoint, args.actor_end_update, args.resume_actor_lr_scale)):
+            parser.error("Tracking PPO checkpoints save actor weights only; use the configured parent for a new run")
+        profile = resolve_profile(config_path=args.config)
+        name = args.run_name if args.run_name is not None else time.strftime("b900-%Y%m%d-%H%M%S")
+        if not re.fullmatch(r"\w[\w.-]{0,95}", name):
+            parser.error("Invalid run name")
+        trainer = ROOT / "experiments/scratch-physics/ppo.py"
+        command = [sys.executable, "-u", str(trainer), "--parent", str(project_path(config["parent"])),
+                   "--parent-sha256", config["parent_sha256"], "--output", str(profile.output_root / name)]
+        params = dict(config["ppo"])
+        if args.position_weight is not None:
+            params["position_weight"] = args.position_weight
+        for key, value in params.items():
+            flag = "--" + key.replace("_", "-")
+            if isinstance(value, bool):
+                if value:
+                    command.append(flag)
+            else:
+                command.extend([flag, str(value)])
+        if args.max_updates is not None:
+            command.extend(["--max-updates", str(args.max_updates)])
+        if args.preflight_only:
+            command.append("--check")
+        env = dict(os.environ, OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1", MKL_NUM_THREADS="1")
+        return subprocess.run(command, env=env).returncode
+    if "trainer" in config:
+        parser.error(f"Unknown training backend: {config['trainer']}")
+    if args.position_weight is not None:
+        parser.error("--position-weight requires tracking PPO")
     if args.preflight_only:
         try:
             report = preflight(args.config)

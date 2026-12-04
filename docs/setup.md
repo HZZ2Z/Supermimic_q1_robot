@@ -31,17 +31,14 @@ python -m q1_supermimic.train --help
 
 ## 准备权重与开始训练
 
-按[资产与复现说明](pole-weaving.md)准备任务 7.7 warmup 文件、核对哈希，再运行：
+本分支的默认入口加载仓库自带的 PPO-05 学生权重，然后按 B 组配置训练。先激活环境并按首页设置 PYTHONPATH。
 
 ```bash
-# 只读预检查，不创建运行目录。
 python -m q1_supermimic.train --check
-
-# 一次更新的冒烟训练。
-python -m pole_task.training --config courses/pole-weaving/pole_task/config.json --max-updates 1
+python -m q1_supermimic.train
 ```
 
-正式训练、恢复和评估命令见[绕杆任务说明](../courses/pole-weaving/README.zh-CN.md)。模型和训练产物不随源码分发。缺少 warmup 时预检查应明确失败，不得用随机初始化或其他任务权重替代。
+预检查校验父权重哈希、训练参考和计算设备，不开始训练。输出路径和 A/B 对照见[训练记录](versions/1204-nowarmup/training.md)。
 
 ## 测试与常见问题
 

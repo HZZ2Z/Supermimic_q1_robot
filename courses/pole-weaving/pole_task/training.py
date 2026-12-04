@@ -710,10 +710,6 @@ def train(config_path: Path, resume_checkpoint: Path | None = None) -> Path:
 
 
 def main(argv=None):
-    # The pole-weaving profile trains the source-compatible 78/149 contract and
-    # starts strictly from the registered task 7.7 warmup checkpoint.  The
-    # legacy project-expert helpers above remain importable for their tests,
-    # but the entrypoint never dispatches to that checkpoint lineage.
     from .source_training import main as source_main
 
     return source_main(argv)

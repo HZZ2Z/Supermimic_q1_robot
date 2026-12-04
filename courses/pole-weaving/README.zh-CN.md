@@ -1,14 +1,22 @@
 # S 型绕杆
 
-当前主线默认采用V1的B采样方式。归档模型为B-2400，见[V1版本与恢复说明](../../docs/versions/V1.md)；下方旧演示仅保留作参考。旧模型需使用原配置恢复。
-
 [English](README.md) | 简体中文
 
-本课程提供基于 SuperMimic 世界模型框架的 Q1 三杆 S 型绕行基线，涵盖任务环境、观测与奖励设计，可用于复现基线和改进策略。
+## 训练 1204 B 组策略
 
-![S 型绕杆策略演示](../../docs/assets/demos/pole-weaving.gif)
+按[项目首页](../../README.md)激活环境并设置 PYTHONPATH。默认训练从分支自带的学生 PPO-05 权重开始，位置跟踪权重为 1.25，运行 1,000 次更新。发布权重是原实验入选的第 900 次检查点。
 
-## 首次体验前
+```bash
+python -m q1_supermimic.train --check
+python -m q1_supermimic.train
+```
+
+[A/B 对照与训练链](../../docs/versions/1204-nowarmup/training.md)
+
+<details>
+<summary>历史任务 7.7 / B2400 的训练与回放说明</summary>
+
+## 旧版环境
 
 先按[统一环境搭建指南](../../docs/setup.md)完成安装。训练配置默认使用 `cuda:0`，需要可用的 NVIDIA GPU 和至少 4 GB 空闲显存；评估和演示默认在 CPU 上运行。训练需要任务 7.7 warmup checkpoint；请下载[绕杆 warmup checkpoint](https://drive.google.com/file/d/1PmM1NoD09gKIwzqlj3-rCeQRdffVutjJ/view?usp=sharing)，并按[资产与复现说明](../../docs/pole-weaving.md)登记到指定路径。该权重不能用足球专家权重替代。另有可直接回放的[绕杆演示策略 checkpoint](https://drive.google.com/file/d/1bd2CDBAJr7fV_5Tpy5-2hrq3ZZIyg3so/view?usp=sharing)；课程模型不纳入 Git。
 
@@ -48,7 +56,7 @@ python -m pole_task.play \
   --case nominal-01 --gui --seed 20261103 --loops 5
 ```
 
-默认输出目录为 `logs/q1-pole-weaving/`。便捷入口 `python -m q1_supermimic.train` 也默认选择绕杆；`--check` 执行预检查，`--resume` 转发恢复用 checkpoint。仓库保留旧版绕杆适配器及其策略架构和配置依赖；本文中的训练、评估和回放命令使用源任务兼容的绕杆流程。
+显式选择旧版 config.json 时，输出目录为 `logs/q1-pole-weaving/`。
 
 ## 无头演示
 
@@ -69,3 +77,5 @@ python -m pole_task.play \
 ```
 
 课程模型不随代码提交。修改算法后，请保留独立的训练输出目录，并使用相同的任务配置进行评估。
+
+</details>
