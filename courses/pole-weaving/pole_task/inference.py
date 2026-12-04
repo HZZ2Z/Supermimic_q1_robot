@@ -2,7 +2,7 @@
 
 Playback and evaluation never search for a soccer checkpoint, the legacy expert
 checkpoint, or the source task 7.7 final actor.  A checkpoint is accepted only
-when it carries the pole profile's format, source-warmup lineage, robot/data
+when it carries the pole profile's format, corresponding initialization lineage, robot/data
 identity, and a strict source actor state dictionary.
 """
 
@@ -18,8 +18,10 @@ from . import COURSE_ROOT, ROOT, project_path
 from .source import source_robot_xml, verify_source_manifest
 from .source_profile import SourcePoleRobot
 from .source_recipe import resolve_source_recipe
-from .source_training import SOURCE_CHECKPOINT_FORMAT
+from q1_supermimic.profiles import SOURCE_CHECKPOINT_FORMAT, SCRATCH_CHECKPOINT_FORMAT
+from .source_training import validate_scratch_lineage
 from .models import build_source_models
+from .physics_student import TrackingResidualActor
 
 SOURCE_ACTOR_PARITY_TOLERANCE = 1e-6
 
@@ -52,7 +54,7 @@ def load_pole_actor(
             "Source task 7.7 checkpoint is a reference artifact, never a pole "
             "playback fallback; train the project pole profile first"
         )
-    if checkpoint_format != SOURCE_CHECKPOINT_FORMAT:
+    if checkpoint_format not in (SOURCE_CHECKPOINT_FORMAT, SCRATCH_CHECKPOINT_FORMAT):
         raise ValueError(
             f"Checkpoint format {checkpoint_format!r} is not a project-trained "
             f"pole policy ({SOURCE_CHECKPOINT_FORMAT!r})"
@@ -75,13 +77,16 @@ def load_pole_actor(
     source_manifest_path = project_path(config["source_manifest"]).resolve()
     report = verify_source_manifest(source_manifest_path, purpose="runtime")
     manifest = json.loads(source_manifest_path.read_text())
-    recipe = resolve_source_recipe(config_path, project_root=root, purpose="runtime")
-    if identity.get("source_warmup_checkpoint_sha256") != recipe.warmup_checkpoint_sha256:
-        raise ValueError("Pole checkpoint was initialized from a different source warmup")
-    if identity.get("source_revision") != recipe.source_revision:
+    if checkpoint_format == SCRATCH_CHECKPOINT_FORMAT:
+        validate_scratch_lineage(identity, saved.get("config", {}))
+    else:
+        recipe = resolve_source_recipe(config_path, project_root=root, purpose="runtime")
+        if identity.get("source_warmup_checkpoint_sha256") != recipe.warmup_checkpoint_sha256:
+            raise ValueError("Pole checkpoint was initialized from a different source warmup")
+        if identity.get("source_final_checkpoint_sha256") != recipe.final_checkpoint_sha256:
+            raise ValueError("Pole checkpoint records a different source final reference")
+    if identity.get("source_revision") != manifest["source_revision"]:
         raise ValueError("Pole checkpoint source revision differs from the registered target")
-    if identity.get("source_final_checkpoint_sha256") != recipe.final_checkpoint_sha256:
-        raise ValueError("Pole checkpoint records a different source final reference")
     if identity.get("robot_xml_sha256") != manifest["robot_contract"]["xml_sha256"]:
         raise ValueError("Pole checkpoint robot XML identity differs from the source contract")
     data_manifest = project_path(config["manifest"]).resolve()
@@ -90,14 +95,25 @@ def load_pole_actor(
 
     robot_xml = source_robot_xml(source_manifest_path)
     robot = SourcePoleRobot(robot_xml)
-    actor, _, _ = build_source_models(robot)
+    saved_config = saved.get("config", {})
+    architecture = saved_config.get("student_architecture", "source")
+    if architecture == "tracking_residual_v1" and checkpoint_format == SCRATCH_CHECKPOINT_FORMAT:
+        actor = TrackingResidualActor(goal_velocity=saved_config.get("use_goal_overlap_velocity", False))
+        if saved_config.get("standardize_tracking_inputs"):
+            actor.enable_standardization()
+    elif architecture == "source":
+        actor, _, _ = build_source_models(robot)
+        if saved_config.get("bounded_actions"):
+            actor.enable_bounded_actions()
+    else:
+        raise ValueError(f"Unsupported pole actor architecture {architecture!r}")
     try:
         actor.load_state_dict(saved["actor"], strict=True)
     except (KeyError, RuntimeError) as exc:
         raise ValueError(
             "Pole checkpoint actor state differs from the source profile contract"
         ) from exc
-    if actor.decoder[-1].out_features != 22:
+    if architecture == "source" and actor.decoder[-1].out_features != 22:
         raise ValueError("Pole checkpoint action dimension is not 22")
     actor.to(device).eval()
     provenance = dict(identity)
@@ -108,9 +124,10 @@ def load_pole_actor(
             "checkpoint_format": checkpoint_format,
             "source_manifest": str(source_manifest_path),
             "source_verified_artifacts": report["verified_artifacts"],
-            "source_actor_parity_tolerance": SOURCE_ACTOR_PARITY_TOLERANCE,
         }
     )
+    if checkpoint_format == SOURCE_CHECKPOINT_FORMAT:
+        provenance["source_actor_parity_tolerance"] = SOURCE_ACTOR_PARITY_TOLERANCE
     return actor, provenance
 
 

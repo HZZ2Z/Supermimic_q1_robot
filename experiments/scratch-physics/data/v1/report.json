@@ -1,0 +1,1781 @@
+{
+  "method": "reference_physics_shooting_v1",
+  "checkpoint_inputs": [],
+  "seed": 20261103,
+  "generator_sha256": "cf96243873829592c0acfd6afded2d3dd8a769436f9ddcca2eac7e1eb948937f",
+  "data_manifest_sha256": "e4b532f4ff6d34a21eb39d87492d0034b6b15f72164c1f6225ff16ea1c780b48",
+  "robot_xml_sha256": "d9442f0de18071b100d927e310bc58b04e7be305fea8f126893b2700e8c4bd3b",
+  "reference_sha256": {
+    "nominal-01": "6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "straight": "4002294f66aded795eecb04f2c943a1a86fd95e66dc0ff66075bdef040dc8485",
+    "left_turn": "43d19be7b0a63bd4ad47249b958c5fff6482dd5fd4a83872ff2008f3d61c462a",
+    "right_turn": "b5bb2403ee13810ae265e1c7495d537270c62fe2f94e1d4a690f4b8a3369aca7"
+  },
+  "episodes": [
+    {
+      "file": "nominal-01-0000.npz",
+      "sha256": "0057c217479ade2c62f6d525691d42adb78824406a73f839ba8c51a38e28678c",
+      "case": "nominal-01",
+      "start": 0,
+      "steps": 675,
+      "seconds": 145.81019815699983,
+      "result": {
+        "case_id": "nominal-01",
+        "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+        "steps": 675,
+        "endpoint_distance_m": 0.049548808371107506,
+        "route_completed": true,
+        "pole_collision": false,
+        "pole_contacts": [],
+        "fall": false,
+        "root_xy_rmse_m": 0.0210338475115407,
+        "foot_contact_time_s": [
+          9.327999999999784,
+          9.129999999999718
+        ],
+        "foot_slip_mean_m_s": 0.1406912055986899,
+        "foot_slip_rms_m_s": 0.36231906063535546,
+        "foot_slip_fraction": 0.28247914183551903,
+        "foot_slip_phases": {
+          "version": 1,
+          "transition_window_s": 0.04,
+          "max_contact_gap_s": 0.02,
+          "contact_force_threshold_n": 10.0,
+          "slip_speed_threshold_m_s": 0.05,
+          "velocity_timing": "pre_integration",
+          "sustained": {
+            "contact_time_s": [
+              8.43,
+              8.142
+            ],
+            "loaded_time_fraction": 0.897822082565825,
+            "slip_mean_m_s": 0.08574828765458398,
+            "slip_rms_m_s": 0.2235140299498378,
+            "slip_fraction": 0.23714699493120928
+          },
+          "touchdown": {
+            "contact_time_s": [
+              0.422,
+              0.47200000000000003
+            ],
+            "loaded_time_fraction": 0.04843428323762054,
+            "slip_mean_m_s": 0.9721033932698121,
+            "slip_rms_m_s": 1.1475301244013278,
+            "slip_fraction": 0.9507829977628635
+          },
+          "liftoff": {
+            "contact_time_s": [
+              0.41000000000000003,
+              0.47600000000000003
+            ],
+            "loaded_time_fraction": 0.04800086683280962,
+            "slip_mean_m_s": 0.3282869862771317,
+            "slip_rms_m_s": 0.677272484685708,
+            "slip_fraction": 0.4424379232505643
+          },
+          "boundary": {
+            "contact_time_s": [
+              0.066,
+              0.04
+            ],
+            "loaded_time_fraction": 0.005742767363744718,
+            "slip_mean_m_s": 0.150329684000326,
+            "slip_rms_m_s": 0.3295919092565233,
+            "slip_fraction": 0.3962264150943396
+          },
+          "sustained_continuity": {
+            "version": 1,
+            "reload_window_s": 0.01,
+            "reloading_events_by_foot": [
+              146,
+              148
+            ],
+            "continuous": {
+              "contact_time_s": [
+                7.7700000000000005,
+                7.384
+              ],
+              "loaded_time_fraction": 0.8209990248130891,
+              "slip_mean_m_s": 0.03548317981638345,
+              "slip_rms_m_s": 0.06999165298151089,
+              "slip_fraction": 0.16853636003695396
+            },
+            "reloading": {
+              "contact_time_s": [
+                0.66,
+                0.758
+              ],
+              "loaded_time_fraction": 0.07682305775273594,
+              "slip_mean_m_s": 0.6229256107717139,
+              "slip_rms_m_s": 0.7290446863422291,
+              "slip_fraction": 0.9703808180535964
+            },
+            "unknown_onset": {
+              "contact_time_s": [
+                0.0,
+                0.0
+              ],
+              "loaded_time_fraction": 0.0,
+              "slip_mean_m_s": null,
+              "slip_rms_m_s": null,
+              "slip_fraction": null
+            }
+          }
+        },
+        "route_success": true,
+        "success": false,
+        "arm_velocity_nrmse": [
+          1.3365259524373816,
+          1.2499153057844539
+        ],
+        "arm_velocity_joint_nrmse": [
+          [
+            0.3577965884874459,
+            1.648011943880812,
+            1.6160269585898497,
+            1.299885221609341
+          ],
+          [
+            0.3518285199072115,
+            1.611731764282874,
+            1.4979572514476998,
+            1.1330554143349454
+          ]
+        ],
+        "arm_velocity_worst_nrmse": 1.3365259524373816,
+        "arm_pitch_still_fraction": [
+          0.04819277108433735,
+          0.10130718954248366
+        ],
+        "arm_pitch_amplitude_ratio": [
+          0.980887770652771,
+          0.9964091777801514
+        ],
+        "arm_pitch_velocity_correlation": [
+          0.919763454116329,
+          0.7786891306788779
+        ],
+        "push_count": 0,
+        "post_push_steps": 0
+      }
+    },
+    {
+      "file": "nominal-01-0225.npz",
+      "sha256": "2237e34fe9e61b1f398cca5463e9a1333554040220697cc10a52eee8b9029e69",
+      "case": "nominal-01",
+      "start": 225,
+      "steps": 450,
+      "seconds": 95.7589942659979,
+      "result": {
+        "case_id": "nominal-01",
+        "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+        "steps": 450,
+        "endpoint_distance_m": 0.059504951315416485,
+        "route_completed": true,
+        "pole_collision": false,
+        "pole_contacts": [],
+        "fall": false,
+        "root_xy_rmse_m": 0.01576420057758468,
+        "foot_contact_time_s": [
+          6.211999999999538,
+          6.137999999999546
+        ],
+        "foot_slip_mean_m_s": 0.13745569263796362,
+        "foot_slip_rms_m_s": 0.3618776991406709,
+        "foot_slip_fraction": 0.23967611336034184,
+        "foot_slip_phases": {
+          "version": 1,
+          "transition_window_s": 0.04,
+          "max_contact_gap_s": 0.02,
+          "contact_force_threshold_n": 10.0,
+          "slip_speed_threshold_m_s": 0.05,
+          "velocity_timing": "pre_integration",
+          "sustained": {
+            "contact_time_s": [
+              5.598,
+              5.468
+            ],
+            "loaded_time_fraction": 0.8960323886639675,
+            "slip_mean_m_s": 0.08899821330459537,
+            "slip_rms_m_s": 0.2422238838091373,
+            "slip_fraction": 0.19663835170793426
+          },
+          "touchdown": {
+            "contact_time_s": [
+              0.262,
+              0.29
+            ],
+            "loaded_time_fraction": 0.04469635627530365,
+            "slip_mean_m_s": 0.9043300335956393,
+            "slip_rms_m_s": 1.105741544934551,
+            "slip_fraction": 0.9021739130434782
+          },
+          "liftoff": {
+            "contact_time_s": [
+              0.312,
+              0.338
+            ],
+            "loaded_time_fraction": 0.052631578947368425,
+            "slip_mean_m_s": 0.322099191555072,
+            "slip_rms_m_s": 0.6647486773049793,
+            "slip_fraction": 0.43692307692307697
+          },
+          "boundary": {
+            "contact_time_s": [
+              0.04,
+              0.042
+            ],
+            "loaded_time_fraction": 0.006639676113360324,
+            "slip_mean_m_s": 0.05084051944494258,
+            "slip_rms_m_s": 0.2680417783239929,
+            "slip_fraction": 0.024390243902439025
+          },
+          "sustained_continuity": {
+            "version": 1,
+            "reload_window_s": 0.01,
+            "reloading_events_by_foot": [
+              93,
+              113
+            ],
+            "continuous": {
+              "contact_time_s": [
+                5.186,
+                4.8340000000000005
+              ],
+              "loaded_time_fraction": 0.8113360323886639,
+              "slip_mean_m_s": 0.03217363741810952,
+              "slip_rms_m_s": 0.07409909375573052,
+              "slip_fraction": 0.11357285429141716
+            },
+            "reloading": {
+              "contact_time_s": [
+                0.41200000000000003,
+                0.634
+              ],
+              "loaded_time_fraction": 0.08469635627530366,
+              "slip_mean_m_s": 0.6333407088902413,
+              "slip_rms_m_s": 0.7537365920777448,
+              "slip_fraction": 0.9923518164435946
+            },
+            "unknown_onset": {
+              "contact_time_s": [
+                0.0,
+                0.0
+              ],
+              "loaded_time_fraction": 0.0,
+              "slip_mean_m_s": null,
+              "slip_rms_m_s": null,
+              "slip_fraction": null
+            }
+          }
+        },
+        "route_success": true,
+        "success": false,
+        "arm_velocity_nrmse": [
+          1.3845746703616653,
+          1.353497659166464
+        ],
+        "arm_velocity_joint_nrmse": [
+          [
+            0.3423324045062866,
+            1.6219212449248943,
+            1.8572636798155595,
+            1.2128230270540827
+          ],
+          [
+            0.3327874264732026,
+            1.6764712678085856,
+            1.7536621176980822,
+            1.153771835078614
+          ]
+        ],
+        "arm_velocity_worst_nrmse": 1.3845746703616653,
+        "arm_pitch_still_fraction": [
+          0.054878048780487805,
+          0.096045197740113
+        ],
+        "arm_pitch_amplitude_ratio": [
+          0.9859940409660339,
+          0.9928299188613892
+        ],
+        "arm_pitch_velocity_correlation": [
+          0.9289126926636339,
+          0.7916604497454257
+        ],
+        "push_count": 0,
+        "post_push_steps": 0
+      }
+    },
+    {
+      "file": "nominal-01-0450.npz",
+      "sha256": "a811370d1fb4ad5d450ccd4846ee0de1b801569d51f10c7bf73fc37de72ca08e",
+      "case": "nominal-01",
+      "start": 450,
+      "steps": 225,
+      "seconds": 49.44540825900185,
+      "result": {
+        "case_id": "nominal-01",
+        "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+        "steps": 225,
+        "endpoint_distance_m": 0.028744253708446552,
+        "route_completed": true,
+        "pole_collision": false,
+        "pole_contacts": [],
+        "fall": false,
+        "root_xy_rmse_m": 0.0266590513508399,
+        "foot_contact_time_s": [
+          3.273999999999861,
+          2.839999999999909
+        ],
+        "foot_slip_mean_m_s": 0.12870164985420546,
+        "foot_slip_rms_m_s": 0.3456128876125385,
+        "foot_slip_fraction": 0.2584232908079916,
+        "foot_slip_phases": {
+          "version": 1,
+          "transition_window_s": 0.04,
+          "max_contact_gap_s": 0.02,
+          "contact_force_threshold_n": 10.0,
+          "slip_speed_threshold_m_s": 0.05,
+          "velocity_timing": "pre_integration",
+          "sustained": {
+            "contact_time_s": [
+              2.976,
+              2.528
+            ],
+            "loaded_time_fraction": 0.9002289826627412,
+            "slip_mean_m_s": 0.0829943257078357,
+            "slip_rms_m_s": 0.22675447471836857,
+            "slip_fraction": 0.22056686046511628
+          },
+          "touchdown": {
+            "contact_time_s": [
+              0.154,
+              0.14
+            ],
+            "loaded_time_fraction": 0.048086359175662424,
+            "slip_mean_m_s": 0.7885979623057658,
+            "slip_rms_m_s": 1.0101808629906217,
+            "slip_fraction": 0.8503401360544216
+          },
+          "liftoff": {
+            "contact_time_s": [
+              0.14400000000000002,
+              0.132
+            ],
+            "loaded_time_fraction": 0.04514229636898921,
+            "slip_mean_m_s": 0.3521002190113148,
+            "slip_rms_m_s": 0.7303950439586021,
+            "slip_fraction": 0.42028985507246375
+          },
+          "boundary": {
+            "contact_time_s": [
+              0.0,
+              0.04
+            ],
+            "loaded_time_fraction": 0.006542361792607132,
+            "slip_mean_m_s": 0.026341428690943365,
+            "slip_rms_m_s": 0.034581517856007105,
+            "slip_fraction": 0.0
+          },
+          "sustained_continuity": {
+            "version": 1,
+            "reload_window_s": 0.01,
+            "reloading_events_by_foot": [
+              37,
+              56
+            ],
+            "continuous": {
+              "contact_time_s": [
+                2.7960000000000003,
+                2.2600000000000002
+              ],
+              "loaded_time_fraction": 0.8269545305855416,
+              "slip_mean_m_s": 0.03190168671633044,
+              "slip_rms_m_s": 0.058020731686598395,
+              "slip_fraction": 0.151503164556962
+            },
+            "reloading": {
+              "contact_time_s": [
+                0.18,
+                0.268
+              ],
+              "loaded_time_fraction": 0.07327445207719988,
+              "slip_mean_m_s": 0.6596112514691095,
+              "slip_rms_m_s": 0.7705255049160248,
+              "slip_fraction": 1.0
+            },
+            "unknown_onset": {
+              "contact_time_s": [
+                0.0,
+                0.0
+              ],
+              "loaded_time_fraction": 0.0,
+              "slip_mean_m_s": null,
+              "slip_rms_m_s": null,
+              "slip_fraction": null
+            }
+          }
+        },
+        "route_success": true,
+        "success": false,
+        "arm_velocity_nrmse": [
+          1.8196837188046289,
+          1.641485916095332
+        ],
+        "arm_velocity_joint_nrmse": [
+          [
+            0.44082910930551183,
+            2.0797533537077615,
+            2.636227176875805,
+            1.3325154040243616
+          ],
+          [
+            0.3708454622527017,
+            1.7903672694509958,
+            2.5308714937273824,
+            1.0147178015589466
+          ]
+        ],
+        "arm_velocity_worst_nrmse": 1.8196837188046289,
+        "arm_pitch_still_fraction": [
+          0.07878787878787878,
+          0.06086956521739131
+        ],
+        "arm_pitch_amplitude_ratio": [
+          0.9815284609794617,
+          0.9972831010818481
+        ],
+        "arm_pitch_velocity_correlation": [
+          0.878633424299495,
+          0.7482515660407048
+        ],
+        "push_count": 0,
+        "post_push_steps": 0
+      }
+    },
+    {
+      "file": "straight-0000.npz",
+      "sha256": "16c0e808b5fc77c0b2ae18f6a641f3be957358cab1e950e575ffdbc3d2203845",
+      "case": "straight",
+      "start": 0,
+      "steps": 198,
+      "seconds": 42.9876163839981,
+      "result": {
+        "case_id": "straight",
+        "reference_id": "straight:4002294f66aded795eecb04f2c943a1a86fd95e66dc0ff66075bdef040dc8485",
+        "steps": 198,
+        "endpoint_distance_m": 0.029413596923092818,
+        "route_completed": true,
+        "pole_collision": false,
+        "pole_contacts": [],
+        "fall": false,
+        "root_xy_rmse_m": 0.03139245406820964,
+        "foot_contact_time_s": [
+          2.427999999999954,
+          2.703999999999924
+        ],
+        "foot_slip_mean_m_s": 0.11219380380835031,
+        "foot_slip_rms_m_s": 0.308977226316765,
+        "foot_slip_fraction": 0.2622759158222979,
+        "foot_slip_phases": {
+          "version": 1,
+          "transition_window_s": 0.04,
+          "max_contact_gap_s": 0.02,
+          "contact_force_threshold_n": 10.0,
+          "slip_speed_threshold_m_s": 0.05,
+          "velocity_timing": "pre_integration",
+          "sustained": {
+            "contact_time_s": [
+              2.036,
+              2.354
+            ],
+            "loaded_time_fraction": 0.8554169914263446,
+            "slip_mean_m_s": 0.05690854605724328,
+            "slip_rms_m_s": 0.14930539881757215,
+            "slip_fraction": 0.19635535307517082
+          },
+          "touchdown": {
+            "contact_time_s": [
+              0.176,
+              0.19
+            ],
+            "loaded_time_fraction": 0.07131722525331255,
+            "slip_mean_m_s": 0.6591891098241159,
+            "slip_rms_m_s": 0.9021648116569196,
+            "slip_fraction": 0.8579234972677596
+          },
+          "liftoff": {
+            "contact_time_s": [
+              0.198,
+              0.12
+            ],
+            "loaded_time_fraction": 0.06196414653156664,
+            "slip_mean_m_s": 0.24276810084908715,
+            "slip_rms_m_s": 0.5354432065877649,
+            "slip_fraction": 0.4779874213836478
+          },
+          "boundary": {
+            "contact_time_s": [
+              0.018000000000000002,
+              0.04
+            ],
+            "loaded_time_fraction": 0.011301636788776307,
+            "slip_mean_m_s": 0.12907954633630003,
+            "slip_rms_m_s": 0.22802097682136463,
+            "slip_fraction": 0.3103448275862069
+          },
+          "sustained_continuity": {
+            "version": 1,
+            "reload_window_s": 0.01,
+            "reloading_events_by_foot": [
+              17,
+              9
+            ],
+            "continuous": {
+              "contact_time_s": [
+                1.9120000000000001,
+                2.2720000000000002
+              ],
+              "loaded_time_fraction": 0.8152766952455184,
+              "slip_mean_m_s": 0.037304257503937545,
+              "slip_rms_m_s": 0.07643142600063982,
+              "slip_fraction": 0.1591778202676864
+            },
+            "reloading": {
+              "contact_time_s": [
+                0.124,
+                0.082
+              ],
+              "loaded_time_fraction": 0.04014029618082619,
+              "slip_mean_m_s": 0.4550849698777846,
+              "slip_rms_m_s": 0.5970005626739087,
+              "slip_fraction": 0.9514563106796116
+            },
+            "unknown_onset": {
+              "contact_time_s": [
+                0.0,
+                0.0
+              ],
+              "loaded_time_fraction": 0.0,
+              "slip_mean_m_s": null,
+              "slip_rms_m_s": null,
+              "slip_fraction": null
+            }
+          }
+        },
+        "route_success": true,
+        "success": false,
+        "arm_velocity_nrmse": [
+          0.8387184765174314,
+          0.8093005149665099
+        ],
+        "arm_velocity_joint_nrmse": [
+          [
+            0.4474806077158629,
+            0.20629458817130678,
+            1.2654358751885977,
+            0.9847184500160555
+          ],
+          [
+            0.35621493654862146,
+            0.28264268158001266,
+            1.0291669790428506,
+            1.1635758062442534
+          ]
+        ],
+        "arm_velocity_worst_nrmse": 0.8387184765174314,
+        "arm_pitch_still_fraction": [
+          0.01744186046511628,
+          0.05755395683453238
+        ],
+        "arm_pitch_amplitude_ratio": [
+          0.9803321957588196,
+          0.9887502193450928
+        ],
+        "arm_pitch_velocity_correlation": [
+          0.951139197972093,
+          0.9221144648808124
+        ],
+        "push_count": 0,
+        "post_push_steps": 0
+      }
+    },
+    {
+      "file": "straight-0066.npz",
+      "sha256": "9af20d4693f146574525ccee9f69de70436bcd40da3c92fc101ea521a93bc419",
+      "case": "straight",
+      "start": 66,
+      "steps": 132,
+      "seconds": 27.374526306997723,
+      "result": {
+        "case_id": "straight",
+        "reference_id": "straight:4002294f66aded795eecb04f2c943a1a86fd95e66dc0ff66075bdef040dc8485",
+        "steps": 132,
+        "endpoint_distance_m": 0.1345510215725352,
+        "route_completed": true,
+        "pole_collision": false,
+        "pole_contacts": [],
+        "fall": false,
+        "root_xy_rmse_m": 0.045151751798986096,
+        "foot_contact_time_s": [
+          1.5780000000000012,
+          1.5160000000000011
+        ],
+        "foot_slip_mean_m_s": 0.07835706831337289,
+        "foot_slip_rms_m_s": 0.2735116246074775,
+        "foot_slip_fraction": 0.14479638009049772,
+        "foot_slip_phases": {
+          "version": 1,
+          "transition_window_s": 0.04,
+          "max_contact_gap_s": 0.02,
+          "contact_force_threshold_n": 10.0,
+          "slip_speed_threshold_m_s": 0.05,
+          "velocity_timing": "pre_integration",
+          "sustained": {
+            "contact_time_s": [
+              1.32,
+              1.348
+            ],
+            "loaded_time_fraction": 0.8623141564318035,
+            "slip_mean_m_s": 0.03409337972589232,
+            "slip_rms_m_s": 0.16018506464197413,
+            "slip_fraction": 0.06521739130434782
+          },
+          "touchdown": {
+            "contact_time_s": [
+              0.146,
+              0.096
+            ],
+            "loaded_time_fraction": 0.07821590174531351,
+            "slip_mean_m_s": 0.3799704831271679,
+            "slip_rms_m_s": 0.6245601441693777,
+            "slip_fraction": 0.7107438016528925
+          },
+          "liftoff": {
+            "contact_time_s": [
+              0.07200000000000001,
+              0.07200000000000001
+            ],
+            "loaded_time_fraction": 0.04654169360051714,
+            "slip_mean_m_s": 0.41142134600948055,
+            "slip_rms_m_s": 0.6902022651942333,
+            "slip_fraction": 0.7083333333333333
+          },
+          "boundary": {
+            "contact_time_s": [
+              0.04,
+              0.0
+            ],
+            "loaded_time_fraction": 0.01292824822236587,
+            "slip_mean_m_s": 0.006952537768886108,
+            "slip_rms_m_s": 0.007250837586408927,
+            "slip_fraction": 0.0
+          },
+          "sustained_continuity": {
+            "version": 1,
+            "reload_window_s": 0.01,
+            "reloading_events_by_foot": [
+              5,
+              9
+            ],
+            "continuous": {
+              "contact_time_s": [
+                1.3,
+                1.33
+              ],
+              "loaded_time_fraction": 0.8500323206205559,
+              "slip_mean_m_s": 0.018848367967454597,
+              "slip_rms_m_s": 0.02965105498120973,
+              "slip_fraction": 0.05171102661596959
+            },
+            "reloading": {
+              "contact_time_s": [
+                0.02,
+                0.018000000000000002
+              ],
+              "loaded_time_fraction": 0.01228183581124758,
+              "slip_mean_m_s": 1.0892086672177652,
+              "slip_rms_m_s": 1.3193562570347206,
+              "slip_fraction": 1.0
+            },
+            "unknown_onset": {
+              "contact_time_s": [
+                0.0,
+                0.0
+              ],
+              "loaded_time_fraction": 0.0,
+              "slip_mean_m_s": null,
+              "slip_rms_m_s": null,
+              "slip_fraction": null
+            }
+          }
+        },
+        "route_success": true,
+        "success": true,
+        "arm_velocity_nrmse": [
+          1.0212329581705155,
+          0.9460577644908841
+        ],
+        "arm_velocity_joint_nrmse": [
+          [
+            0.5186686457861602,
+            0.16420237501254448,
+            1.6292918812653336,
+            1.1050318551862028
+          ],
+          [
+            0.4089194778848829,
+            0.21271608993783708,
+            1.1399860396102253,
+            1.4380784854087971
+          ]
+        ],
+        "arm_velocity_worst_nrmse": 1.0212329581705155,
+        "arm_pitch_still_fraction": [
+          0.01680672268907563,
+          0.05952380952380952
+        ],
+        "arm_pitch_amplitude_ratio": [
+          0.9826421141624451,
+          1.0000855922698975
+        ],
+        "arm_pitch_velocity_correlation": [
+          0.9441961209941608,
+          0.8523050473428526
+        ],
+        "push_count": 0,
+        "post_push_steps": 0
+      }
+    },
+    {
+      "file": "straight-0132.npz",
+      "sha256": "ce51fc1b24ab2eee8607dfab2916aff6141636f1f5b4cc8c02feef4d3e74368a",
+      "case": "straight",
+      "start": 132,
+      "steps": 66,
+      "seconds": 14.596503921002295,
+      "result": {
+        "case_id": "straight",
+        "reference_id": "straight:4002294f66aded795eecb04f2c943a1a86fd95e66dc0ff66075bdef040dc8485",
+        "steps": 66,
+        "endpoint_distance_m": 0.047267669914414244,
+        "route_completed": true,
+        "pole_collision": false,
+        "pole_contacts": [],
+        "fall": false,
+        "root_xy_rmse_m": 0.012305907386878269,
+        "foot_contact_time_s": [
+          0.8720000000000007,
+          0.8660000000000007
+        ],
+        "foot_slip_mean_m_s": 0.0914940734257709,
+        "foot_slip_rms_m_s": 0.3066216971977406,
+        "foot_slip_fraction": 0.16455696202531644,
+        "foot_slip_phases": {
+          "version": 1,
+          "transition_window_s": 0.04,
+          "max_contact_gap_s": 0.02,
+          "contact_force_threshold_n": 10.0,
+          "slip_speed_threshold_m_s": 0.05,
+          "velocity_timing": "pre_integration",
+          "sustained": {
+            "contact_time_s": [
+              0.744,
+              0.682
+            ],
+            "loaded_time_fraction": 0.8204833141542003,
+            "slip_mean_m_s": 0.054705325049566024,
+            "slip_rms_m_s": 0.22934130481317838,
+            "slip_fraction": 0.10378681626928471
+          },
+          "touchdown": {
+            "contact_time_s": [
+              0.04,
+              0.096
+            ],
+            "loaded_time_fraction": 0.07825086306098965,
+            "slip_mean_m_s": 0.37608474613180704,
+            "slip_rms_m_s": 0.5961257116002013,
+            "slip_fraction": 0.7352941176470588
+          },
+          "liftoff": {
+            "contact_time_s": [
+              0.008,
+              0.048
+            ],
+            "loaded_time_fraction": 0.03222094361334868,
+            "slip_mean_m_s": 0.5130907265551187,
+            "slip_rms_m_s": 0.8457408049862299,
+            "slip_fraction": 0.6785714285714285
+          },
+          "boundary": {
+            "contact_time_s": [
+              0.08,
+              0.04
+            ],
+            "loaded_time_fraction": 0.06904487917146145,
+            "slip_mean_m_s": 0.009385832769137592,
+            "slip_rms_m_s": 0.010030230464735043,
+            "slip_fraction": 0.0
+          },
+          "sustained_continuity": {
+            "version": 1,
+            "reload_window_s": 0.01,
+            "reloading_events_by_foot": [
+              13,
+              0
+            ],
+            "continuous": {
+              "contact_time_s": [
+                0.68,
+                0.682
+              ],
+              "loaded_time_fraction": 0.7836593785960875,
+              "slip_mean_m_s": 0.01829634471639485,
+              "slip_rms_m_s": 0.028580492796138144,
+              "slip_fraction": 0.061674008810572674
+            },
+            "reloading": {
+              "contact_time_s": [
+                0.064,
+                0.0
+              ],
+              "loaded_time_fraction": 0.03682393555811277,
+              "slip_mean_m_s": 0.8295339377648653,
+              "slip_rms_m_s": 1.0745013284873435,
+              "slip_fraction": 1.0
+            },
+            "unknown_onset": {
+              "contact_time_s": [
+                0.0,
+                0.0
+              ],
+              "loaded_time_fraction": 0.0,
+              "slip_mean_m_s": null,
+              "slip_rms_m_s": null,
+              "slip_fraction": null
+            }
+          }
+        },
+        "route_success": true,
+        "success": true,
+        "arm_velocity_nrmse": [
+          1.2278806950158576,
+          1.3551895979482778
+        ],
+        "arm_velocity_joint_nrmse": [
+          [
+            0.5915671931708292,
+            0.18332395811492935,
+            1.8509588030261368,
+            1.4903543527012664
+          ],
+          [
+            0.530532129758801,
+            0.2504018776646226,
+            1.6657982623004381,
+            2.0559927270837606
+          ]
+        ],
+        "arm_velocity_worst_nrmse": 1.3551895979482778,
+        "arm_pitch_still_fraction": [
+          0.03333333333333333,
+          0.027777777777777776
+        ],
+        "arm_pitch_amplitude_ratio": [
+          0.9891396164894104,
+          0.9737567901611328
+        ],
+        "arm_pitch_velocity_correlation": [
+          0.9428892243391975,
+          0.7227189143815105
+        ],
+        "push_count": 0,
+        "post_push_steps": 0
+      }
+    },
+    {
+      "file": "left_turn-0000.npz",
+      "sha256": "c6c6e9f75d0b13548d627d5048133b99e5f0fd53ec406b7c6913be9bb757e283",
+      "case": "left_turn",
+      "start": 0,
+      "steps": 104,
+      "seconds": 23.18234167799892,
+      "result": {
+        "case_id": "left_turn",
+        "reference_id": "left_turn:43d19be7b0a63bd4ad47249b958c5fff6482dd5fd4a83872ff2008f3d61c462a",
+        "steps": 104,
+        "endpoint_distance_m": 1.3133510611092254,
+        "route_completed": false,
+        "pole_collision": false,
+        "pole_contacts": [],
+        "fall": true,
+        "root_xy_rmse_m": 0.11571898052485029,
+        "foot_contact_time_s": [
+          1.1460000000000008,
+          1.316000000000001
+        ],
+        "foot_slip_mean_m_s": 0.11287791067611973,
+        "foot_slip_rms_m_s": 0.31898216172050403,
+        "foot_slip_fraction": 0.3192526401299757,
+        "foot_slip_phases": {
+          "version": 1,
+          "transition_window_s": 0.04,
+          "max_contact_gap_s": 0.02,
+          "contact_force_threshold_n": 10.0,
+          "slip_speed_threshold_m_s": 0.05,
+          "velocity_timing": "pre_integration",
+          "sustained": {
+            "contact_time_s": [
+              0.9380000000000001,
+              1.1380000000000001
+            ],
+            "loaded_time_fraction": 0.843216896831844,
+            "slip_mean_m_s": 0.07323011857976836,
+            "slip_rms_m_s": 0.21973286313998136,
+            "slip_fraction": 0.2398843930635838
+          },
+          "touchdown": {
+            "contact_time_s": [
+              0.12,
+              0.068
+            ],
+            "loaded_time_fraction": 0.07636068237205523,
+            "slip_mean_m_s": 0.3107467166829832,
+            "slip_rms_m_s": 0.5289591831196775,
+            "slip_fraction": 0.851063829787234
+          },
+          "liftoff": {
+            "contact_time_s": [
+              0.088,
+              0.07
+            ],
+            "loaded_time_fraction": 0.06417546709991877,
+            "slip_mean_m_s": 0.41377540948032826,
+            "slip_rms_m_s": 0.7856674349565329,
+            "slip_fraction": 0.7468354430379748
+          },
+          "boundary": {
+            "contact_time_s": [
+              0.0,
+              0.04
+            ],
+            "loaded_time_fraction": 0.016246953696181964,
+            "slip_mean_m_s": 0.05206981196788993,
+            "slip_rms_m_s": 0.05955135863870369,
+            "slip_fraction": 0.25
+          },
+          "sustained_continuity": {
+            "version": 1,
+            "reload_window_s": 0.01,
+            "reloading_events_by_foot": [
+              8,
+              9
+            ],
+            "continuous": {
+              "contact_time_s": [
+                0.862,
+                1.088
+              ],
+              "loaded_time_fraction": 0.7920389926888709,
+              "slip_mean_m_s": 0.0396793586257154,
+              "slip_rms_m_s": 0.06961707097059268,
+              "slip_fraction": 0.19487179487179485
+            },
+            "reloading": {
+              "contact_time_s": [
+                0.076,
+                0.05
+              ],
+              "loaded_time_fraction": 0.05117790414297319,
+              "slip_mean_m_s": 0.5924680702496349,
+              "slip_rms_m_s": 0.8488263996135115,
+              "slip_fraction": 0.9365079365079365
+            },
+            "unknown_onset": {
+              "contact_time_s": [
+                0.0,
+                0.0
+              ],
+              "loaded_time_fraction": 0.0,
+              "slip_mean_m_s": null,
+              "slip_rms_m_s": null,
+              "slip_fraction": null
+            }
+          }
+        },
+        "route_success": false,
+        "success": false,
+        "arm_velocity_nrmse": [
+          1.3112010593676044,
+          1.142909488099305
+        ],
+        "arm_velocity_joint_nrmse": [
+          [
+            0.8714099714926595,
+            1.3322729649793914,
+            1.26034410340164,
+            1.659583990563841
+          ],
+          [
+            0.556059985494069,
+            0.26880969594378973,
+            2.0573890246604796,
+            0.7814457326361215
+          ]
+        ],
+        "arm_velocity_worst_nrmse": 1.3112010593676044,
+        "arm_pitch_still_fraction": [
+          0.022222222222222223,
+          0.10714285714285714
+        ],
+        "arm_pitch_amplitude_ratio": [
+          1.0540374517440796,
+          0.9783037304878235
+        ],
+        "arm_pitch_velocity_correlation": [
+          0.7456069007504231,
+          0.7319469974212338
+        ],
+        "push_count": 0,
+        "post_push_steps": 0
+      }
+    },
+    {
+      "file": "left_turn-0099.npz",
+      "sha256": "b975cca22d03da006e18427ad9049e98da16be2700c631b79916b4ab22ee3578",
+      "case": "left_turn",
+      "start": 99,
+      "steps": 199,
+      "seconds": 41.51818776200162,
+      "result": {
+        "case_id": "left_turn",
+        "reference_id": "left_turn:43d19be7b0a63bd4ad47249b958c5fff6482dd5fd4a83872ff2008f3d61c462a",
+        "steps": 199,
+        "endpoint_distance_m": 0.04413183633524125,
+        "route_completed": true,
+        "pole_collision": false,
+        "pole_contacts": [],
+        "fall": false,
+        "root_xy_rmse_m": 0.03277973668767008,
+        "foot_contact_time_s": [
+          3.1219999999998778,
+          2.627999999999932
+        ],
+        "foot_slip_mean_m_s": 0.061482184624991366,
+        "foot_slip_rms_m_s": 0.20552649656432995,
+        "foot_slip_fraction": 0.14121739130435257,
+        "foot_slip_phases": {
+          "version": 1,
+          "transition_window_s": 0.04,
+          "max_contact_gap_s": 0.02,
+          "contact_force_threshold_n": 10.0,
+          "slip_speed_threshold_m_s": 0.05,
+          "velocity_timing": "pre_integration",
+          "sustained": {
+            "contact_time_s": [
+              2.824,
+              2.352
+            ],
+            "loaded_time_fraction": 0.9001739130434783,
+            "slip_mean_m_s": 0.02993309716264845,
+            "slip_rms_m_s": 0.09149214212398747,
+            "slip_fraction": 0.08809891808346214
+          },
+          "touchdown": {
+            "contact_time_s": [
+              0.164,
+              0.162
+            ],
+            "loaded_time_fraction": 0.05669565217391304,
+            "slip_mean_m_s": 0.41157865729769344,
+            "slip_rms_m_s": 0.6656564633094518,
+            "slip_fraction": 0.6871165644171779
+          },
+          "liftoff": {
+            "contact_time_s": [
+              0.134,
+              0.074
+            ],
+            "loaded_time_fraction": 0.036173913043478265,
+            "slip_mean_m_s": 0.3086882780982528,
+            "slip_rms_m_s": 0.5147254996776358,
+            "slip_fraction": 0.6346153846153846
+          },
+          "boundary": {
+            "contact_time_s": [
+              0.0,
+              0.04
+            ],
+            "loaded_time_fraction": 0.006956521739130435,
+            "slip_mean_m_s": 0.005176163908388029,
+            "slip_rms_m_s": 0.005267097522731104,
+            "slip_fraction": 0.0
+          },
+          "sustained_continuity": {
+            "version": 1,
+            "reload_window_s": 0.01,
+            "reloading_events_by_foot": [
+              13,
+              8
+            ],
+            "continuous": {
+              "contact_time_s": [
+                2.7920000000000003,
+                2.2720000000000002
+              ],
+              "loaded_time_fraction": 0.8806956521739131,
+              "slip_mean_m_s": 0.021494259424487714,
+              "slip_rms_m_s": 0.033433561401958384,
+              "slip_fraction": 0.06793048973143759
+            },
+            "reloading": {
+              "contact_time_s": [
+                0.032,
+                0.08
+              ],
+              "loaded_time_fraction": 0.01947826086956522,
+              "slip_mean_m_s": 0.4114891177523457,
+              "slip_rms_m_s": 0.5799227838278074,
+              "slip_fraction": 1.0
+            },
+            "unknown_onset": {
+              "contact_time_s": [
+                0.0,
+                0.0
+              ],
+              "loaded_time_fraction": 0.0,
+              "slip_mean_m_s": null,
+              "slip_rms_m_s": null,
+              "slip_fraction": null
+            }
+          }
+        },
+        "route_success": true,
+        "success": true,
+        "arm_velocity_nrmse": [
+          0.8177331322835424,
+          0.6435339803130288
+        ],
+        "arm_velocity_joint_nrmse": [
+          [
+            0.330481481231446,
+            0.167902070312439,
+            1.3181169512089608,
+            0.8943760343504696
+          ],
+          [
+            0.31463623149709435,
+            0.17910451886685844,
+            0.7996506805205159,
+            0.9412907826829978
+          ]
+        ],
+        "arm_velocity_worst_nrmse": 0.8177331322835424,
+        "arm_pitch_still_fraction": [
+          0.04424778761061947,
+          0.06818181818181818
+        ],
+        "arm_pitch_amplitude_ratio": [
+          0.982734739780426,
+          0.9976030588150024
+        ],
+        "arm_pitch_velocity_correlation": [
+          0.9011442462595184,
+          0.7903821454223873
+        ],
+        "push_count": 0,
+        "post_push_steps": 0
+      }
+    },
+    {
+      "file": "left_turn-0198.npz",
+      "sha256": "a146cae75a25be94569c2b8307ee978202b003c556f0cd31586499fc67de208b",
+      "case": "left_turn",
+      "start": 198,
+      "steps": 100,
+      "seconds": 20.025192582997988,
+      "result": {
+        "case_id": "left_turn",
+        "reference_id": "left_turn:43d19be7b0a63bd4ad47249b958c5fff6482dd5fd4a83872ff2008f3d61c462a",
+        "steps": 100,
+        "endpoint_distance_m": 0.057775769746842266,
+        "route_completed": true,
+        "pole_collision": false,
+        "pole_contacts": [],
+        "fall": false,
+        "root_xy_rmse_m": 0.03918974462524973,
+        "foot_contact_time_s": [
+          1.5480000000000012,
+          1.260000000000001
+        ],
+        "foot_slip_mean_m_s": 0.0760405114036511,
+        "foot_slip_rms_m_s": 0.19650647864144744,
+        "foot_slip_fraction": 0.22934472934472935,
+        "foot_slip_phases": {
+          "version": 1,
+          "transition_window_s": 0.04,
+          "max_contact_gap_s": 0.02,
+          "contact_force_threshold_n": 10.0,
+          "slip_speed_threshold_m_s": 0.05,
+          "velocity_timing": "pre_integration",
+          "sustained": {
+            "contact_time_s": [
+              1.356,
+              1.104
+            ],
+            "loaded_time_fraction": 0.876068376068376,
+            "slip_mean_m_s": 0.06419396806868105,
+            "slip_rms_m_s": 0.1664479067199186,
+            "slip_fraction": 0.17886178861788618
+          },
+          "touchdown": {
+            "contact_time_s": [
+              0.04,
+              0.08
+            ],
+            "loaded_time_fraction": 0.04273504273504273,
+            "slip_mean_m_s": 0.35554469455495696,
+            "slip_rms_m_s": 0.5678893584850582,
+            "slip_fraction": 0.8
+          },
+          "liftoff": {
+            "contact_time_s": [
+              0.112,
+              0.036000000000000004
+            ],
+            "loaded_time_fraction": 0.05270655270655271,
+            "slip_mean_m_s": 0.059326914071864384,
+            "slip_rms_m_s": 0.08417331554571242,
+            "slip_fraction": 0.48648648648648646
+          },
+          "boundary": {
+            "contact_time_s": [
+              0.04,
+              0.04
+            ],
+            "loaded_time_fraction": 0.028490028490028487,
+            "slip_mean_m_s": 0.05198559929082948,
+            "slip_rms_m_s": 0.08123108242429197,
+            "slip_fraction": 0.45000000000000007
+          },
+          "sustained_continuity": {
+            "version": 1,
+            "reload_window_s": 0.01,
+            "reloading_events_by_foot": [
+              37,
+              1
+            ],
+            "continuous": {
+              "contact_time_s": [
+                1.176,
+                1.094
+              ],
+              "loaded_time_fraction": 0.8084045584045584,
+              "slip_mean_m_s": 0.02875331163063284,
+              "slip_rms_m_s": 0.03897738787092854,
+              "slip_fraction": 0.11365638766519824
+            },
+            "reloading": {
+              "contact_time_s": [
+                0.18,
+                0.01
+              ],
+              "loaded_time_fraction": 0.06766381766381765,
+              "slip_mean_m_s": 0.4876165476179932,
+              "slip_rms_m_s": 0.5835706805405768,
+              "slip_fraction": 0.9578947368421054
+            },
+            "unknown_onset": {
+              "contact_time_s": [
+                0.0,
+                0.0
+              ],
+              "loaded_time_fraction": 0.0,
+              "slip_mean_m_s": null,
+              "slip_rms_m_s": null,
+              "slip_fraction": null
+            }
+          }
+        },
+        "route_success": true,
+        "success": false,
+        "arm_velocity_nrmse": [
+          0.970248274728051,
+          0.8361958850943711
+        ],
+        "arm_velocity_joint_nrmse": [
+          [
+            0.4191884889229561,
+            0.2397039047029994,
+            1.4496867237867856,
+            1.1961430976902374
+          ],
+          [
+            0.3276279020751516,
+            0.19054292833359118,
+            0.8613607426235572,
+            1.382499639893596
+          ]
+        ],
+        "arm_velocity_worst_nrmse": 0.970248274728051,
+        "arm_pitch_still_fraction": [
+          0.043478260869565216,
+          0.0784313725490196
+        ],
+        "arm_pitch_amplitude_ratio": [
+          0.9642300009727478,
+          1.0156259536743164
+        ],
+        "arm_pitch_velocity_correlation": [
+          0.7999819094446378,
+          0.8080322078077122
+        ],
+        "push_count": 0,
+        "post_push_steps": 0
+      }
+    },
+    {
+      "file": "right_turn-0000.npz",
+      "sha256": "38c6c6e612a8fac53e9bb70ca6476df9b569c4cee7993fdc11fbf1b7d98a3eb9",
+      "case": "right_turn",
+      "start": 0,
+      "steps": 298,
+      "seconds": 63.45864889600125,
+      "result": {
+        "case_id": "right_turn",
+        "reference_id": "right_turn:b5bb2403ee13810ae265e1c7495d537270c62fe2f94e1d4a690f4b8a3369aca7",
+        "steps": 298,
+        "endpoint_distance_m": 0.03404455310643193,
+        "route_completed": true,
+        "pole_collision": false,
+        "pole_contacts": [],
+        "fall": false,
+        "root_xy_rmse_m": 0.027643514729516615,
+        "foot_contact_time_s": [
+          4.4359999999997335,
+          4.321999999999746
+        ],
+        "foot_slip_mean_m_s": 0.08098744222533259,
+        "foot_slip_rms_m_s": 0.24210931735910612,
+        "foot_slip_fraction": 0.17926467229962256,
+        "foot_slip_phases": {
+          "version": 1,
+          "transition_window_s": 0.04,
+          "max_contact_gap_s": 0.02,
+          "contact_force_threshold_n": 10.0,
+          "slip_speed_threshold_m_s": 0.05,
+          "velocity_timing": "pre_integration",
+          "sustained": {
+            "contact_time_s": [
+              4.108,
+              3.998
+            ],
+            "loaded_time_fraction": 0.9255537794016898,
+            "slip_mean_m_s": 0.059935294451790425,
+            "slip_rms_m_s": 0.18336472457519373,
+            "slip_fraction": 0.14951887490747595
+          },
+          "touchdown": {
+            "contact_time_s": [
+              0.17,
+              0.178
+            ],
+            "loaded_time_fraction": 0.03973509933774834,
+            "slip_mean_m_s": 0.49002990522046325,
+            "slip_rms_m_s": 0.7138610607005327,
+            "slip_fraction": 0.8333333333333335
+          },
+          "liftoff": {
+            "contact_time_s": [
+              0.11800000000000001,
+              0.106
+            ],
+            "loaded_time_fraction": 0.025576615665677094,
+            "slip_mean_m_s": 0.22813948595891512,
+            "slip_rms_m_s": 0.5318482499314268,
+            "slip_fraction": 0.25
+          },
+          "boundary": {
+            "contact_time_s": [
+              0.04,
+              0.04
+            ],
+            "loaded_time_fraction": 0.009134505594884676,
+            "slip_mean_m_s": 0.022735878896109125,
+            "slip_rms_m_s": 0.038865140097859,
+            "slip_fraction": 0.15
+          },
+          "sustained_continuity": {
+            "version": 1,
+            "reload_window_s": 0.01,
+            "reloading_events_by_foot": [
+              59,
+              74
+            ],
+            "continuous": {
+              "contact_time_s": [
+                3.874,
+                3.666
+              ],
+              "loaded_time_fraction": 0.8609271523178808,
+              "slip_mean_m_s": 0.02313469437483189,
+              "slip_rms_m_s": 0.04198954144080904,
+              "slip_fraction": 0.08859416445623342
+            },
+            "reloading": {
+              "contact_time_s": [
+                0.234,
+                0.332
+              ],
+              "loaded_time_fraction": 0.06462662708380909,
+              "slip_mean_m_s": 0.5501765039575631,
+              "slip_rms_m_s": 0.6767870453777283,
+              "slip_fraction": 0.9611307420494699
+            },
+            "unknown_onset": {
+              "contact_time_s": [
+                0.0,
+                0.0
+              ],
+              "loaded_time_fraction": 0.0,
+              "slip_mean_m_s": null,
+              "slip_rms_m_s": null,
+              "slip_fraction": null
+            }
+          }
+        },
+        "route_success": true,
+        "success": true,
+        "arm_velocity_nrmse": [
+          0.7135770424597256,
+          0.5426048187064925
+        ],
+        "arm_velocity_joint_nrmse": [
+          [
+            0.30268003393349024,
+            0.18602381610421515,
+            1.0779724296680535,
+            0.8651729075033904
+          ],
+          [
+            0.2072434415959496,
+            0.1594420647827955,
+            0.8958432221323352,
+            0.553871160457774
+          ]
+        ],
+        "arm_velocity_worst_nrmse": 0.7135770424597256,
+        "arm_pitch_still_fraction": [
+          0.038135593220338986,
+          0.028985507246376812
+        ],
+        "arm_pitch_amplitude_ratio": [
+          0.9874821305274963,
+          0.9843900799751282
+        ],
+        "arm_pitch_velocity_correlation": [
+          0.9631921451983012,
+          0.9384111271670861
+        ],
+        "push_count": 0,
+        "post_push_steps": 0
+      }
+    },
+    {
+      "file": "right_turn-0099.npz",
+      "sha256": "47ace6cde02210efd0e89013073c26f81932030fe91728ace273dcd880a44ee2",
+      "case": "right_turn",
+      "start": 99,
+      "steps": 134,
+      "seconds": 28.615972645999136,
+      "result": {
+        "case_id": "right_turn",
+        "reference_id": "right_turn:b5bb2403ee13810ae265e1c7495d537270c62fe2f94e1d4a690f4b8a3369aca7",
+        "steps": 134,
+        "endpoint_distance_m": 0.361516384356207,
+        "route_completed": false,
+        "pole_collision": false,
+        "pole_contacts": [],
+        "fall": true,
+        "root_xy_rmse_m": 0.037911427266733196,
+        "foot_contact_time_s": [
+          2.121999999999988,
+          2.365999999999961
+        ],
+        "foot_slip_mean_m_s": 0.07742220356477252,
+        "foot_slip_rms_m_s": 0.2558127328001312,
+        "foot_slip_fraction": 0.18850267379679372,
+        "foot_slip_phases": {
+          "version": 1,
+          "transition_window_s": 0.04,
+          "max_contact_gap_s": 0.02,
+          "contact_force_threshold_n": 10.0,
+          "slip_speed_threshold_m_s": 0.05,
+          "velocity_timing": "pre_integration",
+          "sustained": {
+            "contact_time_s": [
+              1.976,
+              2.194
+            ],
+            "loaded_time_fraction": 0.9291443850267379,
+            "slip_mean_m_s": 0.04545754034660846,
+            "slip_rms_m_s": 0.14926476297882055,
+            "slip_fraction": 0.14436450839328538
+          },
+          "touchdown": {
+            "contact_time_s": [
+              0.078,
+              0.054
+            ],
+            "loaded_time_fraction": 0.029411764705882353,
+            "slip_mean_m_s": 0.6935682486163905,
+            "slip_rms_m_s": 1.010448654907669,
+            "slip_fraction": 0.8181818181818182
+          },
+          "liftoff": {
+            "contact_time_s": [
+              0.064,
+              0.04
+            ],
+            "loaded_time_fraction": 0.023172905525846704,
+            "slip_mean_m_s": 0.4379087275732358,
+            "slip_rms_m_s": 0.6877961563520617,
+            "slip_fraction": 0.6538461538461539
+          },
+          "boundary": {
+            "contact_time_s": [
+              0.004,
+              0.078
+            ],
+            "loaded_time_fraction": 0.018270944741532975,
+            "slip_mean_m_s": 0.25389499839461066,
+            "slip_rms_m_s": 0.4528564390230468,
+            "slip_fraction": 0.8292682926829269
+          },
+          "sustained_continuity": {
+            "version": 1,
+            "reload_window_s": 0.01,
+            "reloading_events_by_foot": [
+              19,
+              9
+            ],
+            "continuous": {
+              "contact_time_s": [
+                1.846,
+                2.116
+              ],
+              "loaded_time_fraction": 0.8827985739750445,
+              "slip_mean_m_s": 0.026285617853802942,
+              "slip_rms_m_s": 0.06658400829931439,
+              "slip_fraction": 0.10045431600201918
+            },
+            "reloading": {
+              "contact_time_s": [
+                0.13,
+                0.078
+              ],
+              "loaded_time_fraction": 0.04634581105169341,
+              "slip_mean_m_s": 0.4106457947528371,
+              "slip_rms_m_s": 0.6018490034693164,
+              "slip_fraction": 0.9807692307692307
+            },
+            "unknown_onset": {
+              "contact_time_s": [
+                0.0,
+                0.0
+              ],
+              "loaded_time_fraction": 0.0,
+              "slip_mean_m_s": null,
+              "slip_rms_m_s": null,
+              "slip_fraction": null
+            }
+          }
+        },
+        "route_success": false,
+        "success": false,
+        "arm_velocity_nrmse": [
+          1.0861207912777193,
+          0.7372623264253172
+        ],
+        "arm_velocity_joint_nrmse": [
+          [
+            0.41043839828607775,
+            0.2862533291717622,
+            1.7133169829500878,
+            1.238054022112204
+          ],
+          [
+            0.3332072798415294,
+            0.21708772695863002,
+            0.7351970115439627,
+            1.2147238918971066
+          ]
+        ],
+        "arm_velocity_worst_nrmse": 1.0861207912777193,
+        "arm_pitch_still_fraction": [
+          0.039603960396039604,
+          0.04
+        ],
+        "arm_pitch_amplitude_ratio": [
+          0.9897497892379761,
+          0.9926866292953491
+        ],
+        "arm_pitch_velocity_correlation": [
+          0.9022850211095254,
+          0.7994379333926229
+        ],
+        "push_count": 0,
+        "post_push_steps": 0
+      }
+    },
+    {
+      "file": "right_turn-0198.npz",
+      "sha256": "5c25f994e9db84a1a70fb240282c030bffdf8aaec5d96b5f9e792a8947461304",
+      "case": "right_turn",
+      "start": 198,
+      "steps": 100,
+      "seconds": 21.92523107499801,
+      "result": {
+        "case_id": "right_turn",
+        "reference_id": "right_turn:b5bb2403ee13810ae265e1c7495d537270c62fe2f94e1d4a690f4b8a3369aca7",
+        "steps": 100,
+        "endpoint_distance_m": 0.03460267641923031,
+        "route_completed": true,
+        "pole_collision": false,
+        "pole_contacts": [],
+        "fall": false,
+        "root_xy_rmse_m": 0.012323282761528831,
+        "foot_contact_time_s": [
+          1.452000000000001,
+          1.6200000000000012
+        ],
+        "foot_slip_mean_m_s": 0.09062722687947859,
+        "foot_slip_rms_m_s": 0.2815514575194166,
+        "foot_slip_fraction": 0.173828125,
+        "foot_slip_phases": {
+          "version": 1,
+          "transition_window_s": 0.04,
+          "max_contact_gap_s": 0.02,
+          "contact_force_threshold_n": 10.0,
+          "slip_speed_threshold_m_s": 0.05,
+          "velocity_timing": "pre_integration",
+          "sustained": {
+            "contact_time_s": [
+              1.334,
+              1.454
+            ],
+            "loaded_time_fraction": 0.9075520833333334,
+            "slip_mean_m_s": 0.062129771537229164,
+            "slip_rms_m_s": 0.19251101128666684,
+            "slip_fraction": 0.15566714490674316
+          },
+          "touchdown": {
+            "contact_time_s": [
+              0.07,
+              0.07200000000000001
+            ],
+            "loaded_time_fraction": 0.046223958333333336,
+            "slip_mean_m_s": 0.4797436071986353,
+            "slip_rms_m_s": 0.7878275497334688,
+            "slip_fraction": 0.5070422535211268
+          },
+          "liftoff": {
+            "contact_time_s": [
+              0.008,
+              0.054
+            ],
+            "loaded_time_fraction": 0.020182291666666668,
+            "slip_mean_m_s": 0.580369844289286,
+            "slip_rms_m_s": 0.9161366393509487,
+            "slip_fraction": 0.45161290322580644
+          },
+          "boundary": {
+            "contact_time_s": [
+              0.04,
+              0.04
+            ],
+            "loaded_time_fraction": 0.026041666666666668,
+            "slip_mean_m_s": 0.013531441997767483,
+            "slip_rms_m_s": 0.017356806717209166,
+            "slip_fraction": 0.0
+          },
+          "sustained_continuity": {
+            "version": 1,
+            "reload_window_s": 0.01,
+            "reloading_events_by_foot": [
+              32,
+              7
+            ],
+            "continuous": {
+              "contact_time_s": [
+                1.206,
+                1.418
+              ],
+              "loaded_time_fraction": 0.8541666666666665,
+              "slip_mean_m_s": 0.026767166386870798,
+              "slip_rms_m_s": 0.059933779492898465,
+              "slip_fraction": 0.10518292682926832
+            },
+            "reloading": {
+              "contact_time_s": [
+                0.128,
+                0.036000000000000004
+              ],
+              "loaded_time_fraction": 0.053385416666666664,
+              "slip_mean_m_s": 0.6279314539429631,
+              "slip_rms_m_s": 0.756673902116099,
+              "slip_fraction": 0.9634146341463414
+            },
+            "unknown_onset": {
+              "contact_time_s": [
+                0.0,
+                0.0
+              ],
+              "loaded_time_fraction": 0.0,
+              "slip_mean_m_s": null,
+              "slip_rms_m_s": null,
+              "slip_fraction": null
+            }
+          }
+        },
+        "route_success": true,
+        "success": true,
+        "arm_velocity_nrmse": [
+          1.230759774708674,
+          0.8644135325922406
+        ],
+        "arm_velocity_joint_nrmse": [
+          [
+            0.4986296064782836,
+            0.21184719026590393,
+            1.3532268860571546,
+            1.983518280867508
+          ],
+          [
+            0.3070285421795246,
+            0.21816933416925346,
+            1.0897763000057572,
+            1.2881639077289069
+          ]
+        ],
+        "arm_velocity_worst_nrmse": 1.230759774708674,
+        "arm_pitch_still_fraction": [
+          0.011904761904761904,
+          0.03571428571428571
+        ],
+        "arm_pitch_amplitude_ratio": [
+          0.9747557640075684,
+          0.9723696112632751
+        ],
+        "arm_pitch_velocity_correlation": [
+          0.9076605178274342,
+          0.8051460417768264
+        ],
+        "push_count": 0,
+        "post_push_steps": 0
+      }
+    }
+  ],
+  "completed": true
+}

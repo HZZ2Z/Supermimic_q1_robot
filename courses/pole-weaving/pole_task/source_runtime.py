@@ -209,6 +209,9 @@ def run_source_episode(
     if not 0 <= start_frame <= last_frame:
         raise ValueError(f"Start frame {start_frame} is outside {case.case_id}")
 
+    reset_policy = getattr(actor, "reset", None)
+    if callable(reset_policy):
+        reset_policy(seed)
     state_np = environment.reset(start_frame)
     frame = start_frame
     poles = torch.as_tensor(case.poles_xy, dtype=torch.float32, device=device).unsqueeze(0)
@@ -247,7 +250,9 @@ def run_source_episode(
                 raise ValueError("Source actor must output 22 actions")
             executed = action
             if action_noise:
-                executed = action + rng.normal(0.0, action_noise, 22).astype(np.float32)
+                executed = action + action.new_tensor(rng.normal(0.0, action_noise, SOURCE_ACTION_DIM))
+                if hasattr(actor, "action_bound"):
+                    executed = executed.clamp(-1, 1)
             reward_action = action if clean_policy_actions else executed
             replay_context = context.clone()
             next_state_np, transition = environment.step(executed[0].cpu().numpy())

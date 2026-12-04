@@ -18,12 +18,24 @@ class TrainingProfile:
     checkpoint_format: str
 
 
+SOURCE_CHECKPOINT_FORMAT = "supermimic_pole_weaving_profile_v1"
+SCRATCH_CHECKPOINT_FORMAT = "supermimic_pole_weaving_scratch_v1"
+
+
+def checkpoint_format(config: dict) -> str:
+    initialization = config.get("initialization", "source_warmup")
+    if initialization == "random":
+        return SCRATCH_CHECKPOINT_FORMAT
+    if initialization == "source_warmup":
+        return SOURCE_CHECKPOINT_FORMAT
+    raise ValueError(f"Unknown pole initialization: {initialization!r}")
+
+
 _PROFILE_DEFAULTS = {
     "pole-weaving": {
         "config": "courses/pole-weaving/pole_task/config.json",
         "output_key": "output_root",
         "model_contract": "source-q1-course-v1",
-        "checkpoint_format": "supermimic_pole_weaving_profile_v1",
     },
 }
 
@@ -61,5 +73,5 @@ def resolve_profile(
         config_path=resolved_config,
         output_root=output_root,
         model_contract=defaults["model_contract"],
-        checkpoint_format=defaults["checkpoint_format"],
+        checkpoint_format=checkpoint_format(config),
     )

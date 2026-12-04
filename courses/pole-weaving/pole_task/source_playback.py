@@ -17,6 +17,7 @@ def load_course_bundle(
     reference_dir: Path | None = None,
     *,
     device: str = "cpu",
+    cache_dir: Path | None = None,
 ) -> tuple[SourcePoleRobot, PoleMotions, dict[str, CourseCase], dict]:
     """Load the registered paired references without any policy weights."""
     config_path = Path(config_path).resolve()
@@ -34,6 +35,8 @@ def load_course_bundle(
         for case in all_cases
     ]
     motions = PoleMotions(robot, all_cases, paths, device=device)
+    if cache_dir is not None:
+        motions.base.cache_dir = cache_dir
     motions.prepare()
     cases = {case.case_id: case for case in all_cases}
     return robot, motions, cases, config

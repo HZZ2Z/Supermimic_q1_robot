@@ -1,0 +1,1404 @@
+{
+  "checkpoint": {
+    "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+    "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+    "policy_entry": "course_policy:load",
+    "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+    "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+  },
+  "config": {
+    "duration_s": null,
+    "episodes": 40,
+    "position_jitter_m": 0.05,
+    "yaw_jitter_deg": 5.0
+  },
+  "episodes": [
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.003991557775116891,
+      "episode": 0,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.03044956484243033,
+          -0.03519483075056541
+        ],
+        "yaw_offset_deg": -1.3159599116598795
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.013948250912997184,
+      "route_completed": true,
+      "seed": 20261103,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.006522798917466313,
+      "episode": 1,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.012529074887174533,
+          -0.047470941030795466
+        ],
+        "yaw_offset_deg": 0.6987099253719551
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.013673276726284501,
+      "route_completed": true,
+      "seed": 20261104,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.006831335986932872,
+      "episode": 2,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.0037752498048792623,
+          -0.04884159584182236
+        ],
+        "yaw_offset_deg": 4.400905612689481
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.013394969900507881,
+      "route_completed": true,
+      "seed": 20261105,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.0045000175873230654,
+      "episode": 3,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.0337934417373975,
+          0.020308552187562293
+        ],
+        "yaw_offset_deg": -2.536715184340431
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.013371159202338579,
+      "route_completed": true,
+      "seed": 20261106,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.006368059760407351,
+      "episode": 4,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.009183602695591236,
+          -0.04043869827928144
+        ],
+        "yaw_offset_deg": -3.533284218488494
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.014025777748890151,
+      "route_completed": true,
+      "seed": 20261107,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.00435958696065255,
+      "episode": 5,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.007229833127249023,
+          -0.01769491151956851
+        ],
+        "yaw_offset_deg": -0.8113876882484021
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.012217901510118109,
+      "route_completed": true,
+      "seed": 20261108,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.006017069418603115,
+      "episode": 6,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.016588553321601314,
+          0.04034381762529668
+        ],
+        "yaw_offset_deg": 4.943799147652342
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.015436168116936187,
+      "route_completed": true,
+      "seed": 20261109,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.00430528728559746,
+      "episode": 7,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.013237796606131242,
+          -0.013418491461648483
+        ],
+        "yaw_offset_deg": 1.3773648515865968
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.012904289905276842,
+      "route_completed": true,
+      "seed": 20261110,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.004494441339069008,
+      "episode": 8,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.049614430603224936,
+          0.0024494007829584867
+        ],
+        "yaw_offset_deg": 3.426597900392883
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.014733688360288974,
+      "route_completed": true,
+      "seed": 20261111,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.003166209367725589,
+      "episode": 9,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.011137947239132072,
+          -0.011192134780797579
+        ],
+        "yaw_offset_deg": -1.5613071574074922
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.01210977459517844,
+      "route_completed": true,
+      "seed": 20261112,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.0044447843435601875,
+      "episode": 10,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.018436750740681847,
+          0.04188229892506492
+        ],
+        "yaw_offset_deg": -2.892615562857672
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.014509202933277305,
+      "route_completed": true,
+      "seed": 20261113,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.005945674671717366,
+      "episode": 11,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.01938490667508388,
+          -0.006318452486399585
+        ],
+        "yaw_offset_deg": -1.0644126473629099
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.012822578626155146,
+      "route_completed": true,
+      "seed": 20261114,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.0060162572217470536,
+      "episode": 12,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.028347596672382385,
+          -0.0003362079449892326
+        ],
+        "yaw_offset_deg": 0.8688600823063295
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.013632127123715648,
+      "route_completed": true,
+      "seed": 20261115,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.005556033585486821,
+      "episode": 13,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.010847095298938701,
+          0.030463914042872933
+        ],
+        "yaw_offset_deg": -2.591691592671853
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.013645218849445192,
+      "route_completed": true,
+      "seed": 20261116,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.005074327031842345,
+      "episode": 14,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.00396776568283334,
+          0.04435038920198422
+        ],
+        "yaw_offset_deg": 3.0097723548637383
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.01447786072527712,
+      "route_completed": true,
+      "seed": 20261117,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.00456083812821973,
+      "episode": 15,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.023368751692324167,
+          0.0283600815383656
+        ],
+        "yaw_offset_deg": -1.1293699812583213
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.013740885409872646,
+      "route_completed": true,
+      "seed": 20261118,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.006144272398035164,
+      "episode": 16,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.022641232782957092,
+          0.014634160466759416
+        ],
+        "yaw_offset_deg": 0.7035811997569237
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.013637111012912092,
+      "route_completed": true,
+      "seed": 20261119,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.0043188963872471614,
+      "episode": 17,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.0015748939458878855,
+          -0.019290096936926605
+        ],
+        "yaw_offset_deg": 3.3342888402152244
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.013089072891974696,
+      "route_completed": true,
+      "seed": 20261120,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.005674377619698307,
+      "episode": 18,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.03201467497863022,
+          -0.03727924078681243
+        ],
+        "yaw_offset_deg": 2.7757266116906445
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.013156219726020216,
+      "route_completed": true,
+      "seed": 20261121,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.0058998819995605325,
+      "episode": 19,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.039204038446000435,
+          0.0010252067301141426
+        ],
+        "yaw_offset_deg": 4.839937905375439
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.013982386622978519,
+      "route_completed": true,
+      "seed": 20261122,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.0038449145174486027,
+      "episode": 20,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.023399514642473612,
+          0.0066551024708805095
+        ],
+        "yaw_offset_deg": -4.340987967118194
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.012728407239656537,
+      "route_completed": true,
+      "seed": 20261123,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.0064843752912416746,
+      "episode": 21,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.04758096221503219,
+          -0.011987688452821629
+        ],
+        "yaw_offset_deg": -3.742092285454631
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.014559226551702385,
+      "route_completed": true,
+      "seed": 20261124,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.0064074952990497164,
+      "episode": 22,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.005910060959418985,
+          0.007617506353703063
+        ],
+        "yaw_offset_deg": -1.9051030188152964
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.01288800603977416,
+      "route_completed": true,
+      "seed": 20261125,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.003897036131127153,
+      "episode": 23,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.006098771931720699,
+          -0.004544196694705331
+        ],
+        "yaw_offset_deg": -0.34320104751584335
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.012279373537611238,
+      "route_completed": true,
+      "seed": 20261126,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.005233925050680457,
+      "episode": 24,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.0136180945876632,
+          0.0146572675514877
+        ],
+        "yaw_offset_deg": -0.14281677129492376
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.013189509917898997,
+      "route_completed": true,
+      "seed": 20261127,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.005150152314031603,
+      "episode": 25,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.03433781920528246,
+          -0.02260447078802436
+        ],
+        "yaw_offset_deg": 1.7048453538976016
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.01367699973082361,
+      "route_completed": true,
+      "seed": 20261128,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.004141932781655376,
+      "episode": 26,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.003650516952067536,
+          0.01965958838041533
+        ],
+        "yaw_offset_deg": -2.2711364100542486
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.01293921532641874,
+      "route_completed": true,
+      "seed": 20261129,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.00687465768038609,
+      "episode": 27,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.015944678882452604,
+          -0.023511962672730483
+        ],
+        "yaw_offset_deg": -0.1825635719439358
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.013609838059663688,
+      "route_completed": true,
+      "seed": 20261130,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.004835588505764204,
+      "episode": 28,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.03691815239809354,
+          0.018453983718083117
+        ],
+        "yaw_offset_deg": 0.9005794369836986
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.013506025994042388,
+      "route_completed": true,
+      "seed": 20261131,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.007410933866460833,
+      "episode": 29,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.046323584769977146,
+          0.009419464907312592
+        ],
+        "yaw_offset_deg": -0.8573934000685224
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.014345698739414665,
+      "route_completed": true,
+      "seed": 20261132,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.005843126522735839,
+      "episode": 30,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.007767315774525426,
+          -0.04371096565420872
+        ],
+        "yaw_offset_deg": 2.7802382536533052
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.013581287931910654,
+      "route_completed": true,
+      "seed": 20261133,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.004884585654879867,
+      "episode": 31,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.005473603602945217,
+          0.04465205295703354
+        ],
+        "yaw_offset_deg": -2.429254868936659
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.014483048564988447,
+      "route_completed": true,
+      "seed": 20261134,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.004993534507271705,
+      "episode": 32,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.011649529192434373,
+          0.013148939405806621
+        ],
+        "yaw_offset_deg": -0.3169431075229623
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.012895703872783312,
+      "route_completed": true,
+      "seed": 20261135,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.005860607325468289,
+      "episode": 33,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.022844799363694893,
+          0.02121877614424552
+        ],
+        "yaw_offset_deg": 2.932949013447704
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.01395892452418922,
+      "route_completed": true,
+      "seed": 20261136,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.006141563346790897,
+      "episode": 34,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.023035161448086722,
+          -0.02813165369046221
+        ],
+        "yaw_offset_deg": -3.1873877237286576
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.013894021573628157,
+      "route_completed": true,
+      "seed": 20261137,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.006428426063333282,
+      "episode": 35,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.04340948741553793,
+          0.009340740255953604
+        ],
+        "yaw_offset_deg": 4.717123183903141
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.014294312226221169,
+      "route_completed": true,
+      "seed": 20261138,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.006891472086797351,
+      "episode": 36,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.03697316678199838,
+          -0.02233411304804854
+        ],
+        "yaw_offset_deg": -4.486622562234482
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.014241596386189184,
+      "route_completed": true,
+      "seed": 20261139,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.006419745846976387,
+      "episode": 37,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.008398505021973212,
+          -0.026843417357786625
+        ],
+        "yaw_offset_deg": -4.704434167046937
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.013291405087908189,
+      "route_completed": true,
+      "seed": 20261140,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.007004639369721517,
+      "episode": 38,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.04442539504827048,
+          -0.016288008348955118
+        ],
+        "yaw_offset_deg": 3.8450655399858658
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.01420823121988955,
+      "route_completed": true,
+      "seed": 20261141,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+        "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+        "policy_entry": "course_policy:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/scratch-physics/course_policy.py",
+        "policy_source_sha256": "08a76e3a2b3f71b00dcdb97cb63643f26f46fade961bb520b6d56cf2fb76d1c7"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.005951690094858483,
+      "episode": 39,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.019781121626561808,
+          0.02295515882431511
+        ],
+        "yaw_offset_deg": -1.7450479016130593
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.013419263835086055,
+      "route_completed": true,
+      "seed": 20261142,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    }
+  ],
+  "mode": "self_assessment",
+  "overall": {
+    "diagnostic_means": {
+      "endpoint_distance_m": 0.005472302751067204,
+      "poles_correctly_passed": 3.0,
+      "root_xy_rmse_m": 0.013612450431506145
+    },
+    "episodes": 40,
+    "event_counts": {
+      "fall": 0,
+      "pole_collision": 0
+    },
+    "failure_causes": {},
+    "mean_progress": 1.0,
+    "mean_successful_completion_time_s": 13.5,
+    "success_rate": 1.0,
+    "success_rate_ci95_wilson": [
+      0.9123783988027135,
+      1.0
+    ],
+    "successes": 40,
+    "successful_completion_time_count": 40
+  },
+  "protocol": "q1-course-evaluation-v3",
+  "statistics_method": "Wilson 95% score interval",
+  "task": "pole-weaving",
+  "task_score_out_of_15": 15.0
+}

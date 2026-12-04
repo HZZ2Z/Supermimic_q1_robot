@@ -1,0 +1,605 @@
+{
+  "parent": {
+    "path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/physics-ppo-05/best.pt",
+    "sha256": "74963d11fad97c20d33bea601f1c923a242a6c494550439620688bd224780865",
+    "completed": 13,
+    "starts": [
+      {
+        "seed": 83101,
+        "offset_xy": [
+          -0.049152757941060145,
+          0.0044651875042237225
+        ],
+        "yaw_deg": 4.153675664578696,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.016095351880201,
+        "fall": false
+      },
+      {
+        "seed": 83102,
+        "offset_xy": [
+          0.03865182076516658,
+          -0.008223116103657013
+        ],
+        "yaw_deg": -4.48127075401905,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.01576591866836378,
+        "fall": false
+      },
+      {
+        "seed": 83103,
+        "offset_xy": [
+          -0.009094408971183247,
+          -0.0038018059989640804
+        ],
+        "yaw_deg": -4.7084660976242905,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.013883362380317217,
+        "fall": false
+      },
+      {
+        "seed": 83104,
+        "offset_xy": [
+          -0.02132398012839577,
+          -0.042926889863027576
+        ],
+        "yaw_deg": -4.070379138718985,
+        "route_success": false,
+        "steps": 176,
+        "root_xy_rmse_m": 0.0960853406525249,
+        "fall": true
+      },
+      {
+        "seed": 83105,
+        "offset_xy": [
+          -0.027457812853449903,
+          0.03348563260152955
+        ],
+        "yaw_deg": 3.7174665384445067,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.017071230600064765,
+        "fall": false
+      },
+      {
+        "seed": 83106,
+        "offset_xy": [
+          0.0483505120289272,
+          0.0009476649460239752
+        ],
+        "yaw_deg": -2.1166070760765674,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.015900647253243753,
+        "fall": false
+      },
+      {
+        "seed": 83107,
+        "offset_xy": [
+          0.014363815314882395,
+          0.012886333572122556
+        ],
+        "yaw_deg": -3.7378309863441626,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.014666861057553207,
+        "fall": false
+      },
+      {
+        "seed": 83108,
+        "offset_xy": [
+          0.011857110241646311,
+          -0.0002842519791932501
+        ],
+        "yaw_deg": -2.589658683580028,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.014709364354852678,
+        "fall": false
+      },
+      {
+        "seed": 83109,
+        "offset_xy": [
+          -0.012424985733543826,
+          0.04713646616736296
+        ],
+        "yaw_deg": -1.0833655559408895,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.019222414586649587,
+        "fall": false
+      },
+      {
+        "seed": 83110,
+        "offset_xy": [
+          0.02616241955909853,
+          -0.035814514382567116
+        ],
+        "yaw_deg": 0.017448037004577976,
+        "route_success": false,
+        "steps": 180,
+        "root_xy_rmse_m": 0.03277989935243669,
+        "fall": true
+      },
+      {
+        "seed": 83111,
+        "offset_xy": [
+          0.03985098923719749,
+          0.012117531641874252
+        ],
+        "yaw_deg": -0.799967892202269,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.015175523761582837,
+        "fall": false
+      },
+      {
+        "seed": 83112,
+        "offset_xy": [
+          -0.029408672843566786,
+          0.025821913559302117
+        ],
+        "yaw_deg": 4.4014895152943225,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.01705385073159166,
+        "fall": false
+      },
+      {
+        "seed": 83113,
+        "offset_xy": [
+          0.0005229109623364436,
+          0.035451258479683875
+        ],
+        "yaw_deg": -0.028502564977712197,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.017281198994028336,
+        "fall": false
+      },
+      {
+        "seed": 83114,
+        "offset_xy": [
+          0.027960153530340915,
+          -0.0022606384688665655
+        ],
+        "yaw_deg": -1.9740308431149733,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.015280806238536187,
+        "fall": false
+      },
+      {
+        "seed": 83115,
+        "offset_xy": [
+          -0.016455177594652523,
+          -0.04457201208020122
+        ],
+        "yaw_deg": -3.8156380185417493,
+        "route_success": false,
+        "steps": 189,
+        "root_xy_rmse_m": 0.10385629318932868,
+        "fall": false
+      },
+      {
+        "seed": 83116,
+        "offset_xy": [
+          0.024677861468024195,
+          0.030206654074426277
+        ],
+        "yaw_deg": -3.0219934314324903,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.01690774473241582,
+        "fall": false
+      }
+    ]
+  },
+  "A": {
+    "path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-a/best.pt",
+    "sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+    "completed": 16,
+    "starts": [
+      {
+        "seed": 83101,
+        "offset_xy": [
+          -0.049152757941060145,
+          0.0044651875042237225
+        ],
+        "yaw_deg": 4.153675664578696,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.01477660870435756,
+        "fall": false
+      },
+      {
+        "seed": 83102,
+        "offset_xy": [
+          0.03865182076516658,
+          -0.008223116103657013
+        ],
+        "yaw_deg": -4.48127075401905,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.01400842086263053,
+        "fall": false
+      },
+      {
+        "seed": 83103,
+        "offset_xy": [
+          -0.009094408971183247,
+          -0.0038018059989640804
+        ],
+        "yaw_deg": -4.7084660976242905,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.01229733184832343,
+        "fall": false
+      },
+      {
+        "seed": 83104,
+        "offset_xy": [
+          -0.02132398012839577,
+          -0.042926889863027576
+        ],
+        "yaw_deg": -4.070379138718985,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.013897433936178157,
+        "fall": false
+      },
+      {
+        "seed": 83105,
+        "offset_xy": [
+          -0.027457812853449903,
+          0.03348563260152955
+        ],
+        "yaw_deg": 3.7174665384445067,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.015131667973666215,
+        "fall": false
+      },
+      {
+        "seed": 83106,
+        "offset_xy": [
+          0.0483505120289272,
+          0.0009476649460239752
+        ],
+        "yaw_deg": -2.1166070760765674,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.014234294972572411,
+        "fall": false
+      },
+      {
+        "seed": 83107,
+        "offset_xy": [
+          0.014363815314882395,
+          0.012886333572122556
+        ],
+        "yaw_deg": -3.7378309863441626,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.012735229189429294,
+        "fall": false
+      },
+      {
+        "seed": 83108,
+        "offset_xy": [
+          0.011857110241646311,
+          -0.0002842519791932501
+        ],
+        "yaw_deg": -2.589658683580028,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.012455670821822471,
+        "fall": false
+      },
+      {
+        "seed": 83109,
+        "offset_xy": [
+          -0.012424985733543826,
+          0.04713646616736296
+        ],
+        "yaw_deg": -1.0833655559408895,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.01452330944411177,
+        "fall": false
+      },
+      {
+        "seed": 83110,
+        "offset_xy": [
+          0.02616241955909853,
+          -0.035814514382567116
+        ],
+        "yaw_deg": 0.017448037004577976,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.013900970192133292,
+        "fall": false
+      },
+      {
+        "seed": 83111,
+        "offset_xy": [
+          0.03985098923719749,
+          0.012117531641874252
+        ],
+        "yaw_deg": -0.799967892202269,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.01350792970199786,
+        "fall": false
+      },
+      {
+        "seed": 83112,
+        "offset_xy": [
+          -0.029408672843566786,
+          0.025821913559302117
+        ],
+        "yaw_deg": 4.4014895152943225,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.014998838766896118,
+        "fall": false
+      },
+      {
+        "seed": 83113,
+        "offset_xy": [
+          0.0005229109623364436,
+          0.035451258479683875
+        ],
+        "yaw_deg": -0.028502564977712197,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.01398359179217683,
+        "fall": false
+      },
+      {
+        "seed": 83114,
+        "offset_xy": [
+          0.027960153530340915,
+          -0.0022606384688665655
+        ],
+        "yaw_deg": -1.9740308431149733,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.012654126840422046,
+        "fall": false
+      },
+      {
+        "seed": 83115,
+        "offset_xy": [
+          -0.016455177594652523,
+          -0.04457201208020122
+        ],
+        "yaw_deg": -3.8156380185417493,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.013515258025463474,
+        "fall": false
+      },
+      {
+        "seed": 83116,
+        "offset_xy": [
+          0.024677861468024195,
+          0.030206654074426277
+        ],
+        "yaw_deg": -3.0219934314324903,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.013764668742435386,
+        "fall": false
+      }
+    ]
+  },
+  "B": {
+    "path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/start-tracking-b/best.pt",
+    "sha256": "b23192215114bb14108659ad9eb3cf91bce0d925f1e96d8dbd1a20f302d6c41e",
+    "completed": 16,
+    "starts": [
+      {
+        "seed": 83101,
+        "offset_xy": [
+          -0.049152757941060145,
+          0.0044651875042237225
+        ],
+        "yaw_deg": 4.153675664578696,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.014040791553203705,
+        "fall": false
+      },
+      {
+        "seed": 83102,
+        "offset_xy": [
+          0.03865182076516658,
+          -0.008223116103657013
+        ],
+        "yaw_deg": -4.48127075401905,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.013415661330133366,
+        "fall": false
+      },
+      {
+        "seed": 83103,
+        "offset_xy": [
+          -0.009094408971183247,
+          -0.0038018059989640804
+        ],
+        "yaw_deg": -4.7084660976242905,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.01249930057318181,
+        "fall": false
+      },
+      {
+        "seed": 83104,
+        "offset_xy": [
+          -0.02132398012839577,
+          -0.042926889863027576
+        ],
+        "yaw_deg": -4.070379138718985,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.013139014283490775,
+        "fall": false
+      },
+      {
+        "seed": 83105,
+        "offset_xy": [
+          -0.027457812853449903,
+          0.03348563260152955
+        ],
+        "yaw_deg": 3.7174665384445067,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.01425383833653668,
+        "fall": false
+      },
+      {
+        "seed": 83106,
+        "offset_xy": [
+          0.0483505120289272,
+          0.0009476649460239752
+        ],
+        "yaw_deg": -2.1166070760765674,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.013760414903343872,
+        "fall": false
+      },
+      {
+        "seed": 83107,
+        "offset_xy": [
+          0.014363815314882395,
+          0.012886333572122556
+        ],
+        "yaw_deg": -3.7378309863441626,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.013008271344372225,
+        "fall": false
+      },
+      {
+        "seed": 83108,
+        "offset_xy": [
+          0.011857110241646311,
+          -0.0002842519791932501
+        ],
+        "yaw_deg": -2.589658683580028,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.012833332379072382,
+        "fall": false
+      },
+      {
+        "seed": 83109,
+        "offset_xy": [
+          -0.012424985733543826,
+          0.04713646616736296
+        ],
+        "yaw_deg": -1.0833655559408895,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.01404321009372586,
+        "fall": false
+      },
+      {
+        "seed": 83110,
+        "offset_xy": [
+          0.02616241955909853,
+          -0.035814514382567116
+        ],
+        "yaw_deg": 0.017448037004577976,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.01445565393263063,
+        "fall": false
+      },
+      {
+        "seed": 83111,
+        "offset_xy": [
+          0.03985098923719749,
+          0.012117531641874252
+        ],
+        "yaw_deg": -0.799967892202269,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.013498530242848156,
+        "fall": false
+      },
+      {
+        "seed": 83112,
+        "offset_xy": [
+          -0.029408672843566786,
+          0.025821913559302117
+        ],
+        "yaw_deg": 4.4014895152943225,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.013901033778204607,
+        "fall": false
+      },
+      {
+        "seed": 83113,
+        "offset_xy": [
+          0.0005229109623364436,
+          0.035451258479683875
+        ],
+        "yaw_deg": -0.028502564977712197,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.014488678432635805,
+        "fall": false
+      },
+      {
+        "seed": 83114,
+        "offset_xy": [
+          0.027960153530340915,
+          -0.0022606384688665655
+        ],
+        "yaw_deg": -1.9740308431149733,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.012906967438476642,
+        "fall": false
+      },
+      {
+        "seed": 83115,
+        "offset_xy": [
+          -0.016455177594652523,
+          -0.04457201208020122
+        ],
+        "yaw_deg": -3.8156380185417493,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.012975096358154567,
+        "fall": false
+      },
+      {
+        "seed": 83116,
+        "offset_xy": [
+          0.024677861468024195,
+          0.030206654074426277
+        ],
+        "yaw_deg": -3.0219934314324903,
+        "route_success": true,
+        "steps": 675,
+        "root_xy_rmse_m": 0.013761122620505642,
+        "fall": false
+      }
+    ]
+  },
+  "paired_outcomes": {
+    "both": 16,
+    "only_A": 0,
+    "only_B": 0,
+    "neither": 0
+  }
+}

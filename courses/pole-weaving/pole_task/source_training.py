@@ -54,7 +54,7 @@ from .source_runtime import (
     run_source_episode,
 )
 
-SOURCE_CHECKPOINT_FORMAT = "supermimic_pole_weaving_profile_v1"
+from q1_supermimic.profiles import SOURCE_CHECKPOINT_FORMAT, SCRATCH_CHECKPOINT_FORMAT
 
 
 def digest(path: Path) -> str:
@@ -249,6 +249,15 @@ def _runtime_recipe(
     return replace(recipe, stages=(warmup, replace(
         actor, updates=end - actor.start_update + 1, end_update=end,
     )))
+
+
+def validate_scratch_lineage(identity: dict, config: dict) -> None:
+    if (identity.get("initialization") != "random" or config.get("initialization") != "random"
+            or identity.get("format") != SCRATCH_CHECKPOINT_FORMAT
+            or identity.get("source_final_checkpoint_loaded") is not False
+            or identity.get("source_warmup_checkpoint_sha256", "missing") is not None
+            or identity.get("source_warmup_checkpoint_path", "missing") is not None):
+        raise ValueError("Scratch checkpoint must record random initialization without source weights")
 
 
 def validate_resume_payload(

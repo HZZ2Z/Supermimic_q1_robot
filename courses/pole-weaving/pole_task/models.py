@@ -39,6 +39,14 @@ class SourcePoleActor(MotionPolicy):
         self.obs_scale = torch.cat((self.obs_scale, self.obs_scale.new_ones(6)))
 
 
+    def enable_bounded_actions(self):
+        self.register_buffer("action_bound", torch.ones(()))
+
+    def decode(self, history, encoding):
+        action = super().decode(history, encoding)
+        return action.tanh() if hasattr(self, "action_bound") else action
+
+
 class SourcePoleWorldModel(WorldModel):
     """Vendor world model configured to the source task's heading contract."""
 

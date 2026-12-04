@@ -1,0 +1,111 @@
+{
+  "course_commit": "2fe66a5867559ad4799e2fab62c4d0431354c37a",
+  "selected_updates": {
+    "A": 700,
+    "B": 900
+  },
+  "development_16": {
+    "parent": 13,
+    "A": 16,
+    "B": 16
+  },
+  "course_failure_seeds": {
+    "PPO-05": [
+      20261104,
+      20261105,
+      20261112,
+      20261113,
+      20261114,
+      20261120,
+      20261121,
+      20261133,
+      20261137,
+      20261140
+    ],
+    "B2400": [],
+    "A": [],
+    "B": []
+  },
+  "models": {
+    "PPO-05": {
+      "checkpoint_sha256": "74963d11fad97c20d33bea601f1c923a242a6c494550439620688bd224780865",
+      "official_successes": 30,
+      "official_grade": 11.541666666666666,
+      "official_events": {
+        "fall": 10,
+        "pole_collision": 0
+      },
+      "official_means": {
+        "endpoint_distance_m": 1.249530434519571,
+        "poles_correctly_passed": 2.425,
+        "root_xy_rmse_m": 0.028437598805681585
+      },
+      "local_score": 0.9273369864371543,
+      "local_mean": {
+        "root_xy_rmse_m": 0.01781350561971978,
+        "foot_slip_mean_m_s": 0.03690360058237283,
+        "foot_slip_fraction": 0.10138055966383441
+      }
+    },
+    "B2400": {
+      "checkpoint_sha256": "575cc1fd81cf56f1258e61b4e7b2bddc05681922541146a7051a13442b042c05",
+      "official_successes": 40,
+      "official_grade": 15.0,
+      "official_events": {
+        "fall": 0,
+        "pole_collision": 0
+      },
+      "official_means": {
+        "endpoint_distance_m": 0.014346113008064248,
+        "poles_correctly_passed": 3.0,
+        "root_xy_rmse_m": 0.01708323397936074
+      },
+      "local_score": 1.536196185827858,
+      "local_mean": {
+        "root_xy_rmse_m": 0.01767754317889658,
+        "foot_slip_mean_m_s": 0.07842962118780443,
+        "foot_slip_fraction": 0.1403658449889631
+      }
+    },
+    "A": {
+      "checkpoint_sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7",
+      "official_successes": 40,
+      "official_grade": 15.0,
+      "official_events": {
+        "fall": 0,
+        "pole_collision": 0
+      },
+      "official_means": {
+        "endpoint_distance_m": 0.005472302751067204,
+        "poles_correctly_passed": 3.0,
+        "root_xy_rmse_m": 0.013612450431506145
+      },
+      "local_score": 1.0262919132662032,
+      "local_mean": {
+        "root_xy_rmse_m": 0.024393780649057024,
+        "foot_slip_mean_m_s": 0.040671164464699844,
+        "foot_slip_fraction": 0.1090048836751725
+      }
+    },
+    "B": {
+      "checkpoint_sha256": "b23192215114bb14108659ad9eb3cf91bce0d925f1e96d8dbd1a20f302d6c41e",
+      "official_successes": 40,
+      "official_grade": 15.0,
+      "official_events": {
+        "fall": 0,
+        "pole_collision": 0
+      },
+      "official_means": {
+        "endpoint_distance_m": 0.0025294241251529207,
+        "poles_correctly_passed": 3.0,
+        "root_xy_rmse_m": 0.013402066093071732
+      },
+      "local_score": 1.0585672708162994,
+      "local_mean": {
+        "root_xy_rmse_m": 0.01567986806382501,
+        "foot_slip_mean_m_s": 0.043538633670277244,
+        "foot_slip_fraction": 0.11549685575782621
+      }
+    }
+  }
+}
