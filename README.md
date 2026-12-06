@@ -2,6 +2,24 @@
 
 当前绕杆主线采用小组自训的 **R90**。从交付 ZIP 解压后，经课程统一评估器复验 **40/40，15/15**，零跌倒、零碰杆。平均水平轨迹误差 2.03 cm，平均终点误差 3.00 cm。两批额外扰动起点各完成 24/24，左转 72/72，右转 48/48。
 
+## 参考动作与 R90 走姿对比
+
+左栏是参考动作，右栏是 R90。两栏从第 0 帧同步播放。点击任一动图可查看 50 帧/秒的原速视频；画面下方显示对应时刻的头部侧倾角和左右肩高差。
+
+### 直行 · 3.98 秒
+
+[![直行走姿对比，左为参考动作、右为 R90](docs/assets/demos/r90-vs-reference-straight.gif)](docs/assets/demos/r90-vs-reference-straight.mp4)
+
+### 绕杆 · 13.52 秒
+
+[![绕杆走姿对比，左为参考动作、右为 R90](docs/assets/demos/r90-vs-reference-nominal-01.gif)](docs/assets/demos/r90-vs-reference-nominal-01.mp4)
+
+### 左转 · 5.98 秒
+
+[![左转走姿对比，左为参考动作、右为 R90](docs/assets/demos/r90-vs-reference-left_turn.gif)](docs/assets/demos/r90-vs-reference-left_turn.mp4)
+
+## 官方扰动起点回放
+
 [![R90 完整绕杆，官方种子 20261131](docs/assets/demos/r90.jpg)](docs/assets/demos/r90.mp4)
 
 点击预览播放 13.5 秒原速回放。所选回合的终点误差为官方 40 回合中最大值，3.38 cm。
