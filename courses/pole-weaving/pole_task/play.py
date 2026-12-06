@@ -10,7 +10,7 @@ from pathlib import Path
 
 from . import COURSE_ROOT, ROOT
 from .foot_contact import foot_slip_passes
-from .inference import load_pole_actor
+from .inference import DEFAULT_CHECKPOINT, load_pole_actor
 from .source_environment import SourcePoleEnvironment
 from .source_playback import load_course_bundle
 from .source_runtime import run_source_episode, source_playback_viewer, SOURCE_REWARD_TUNING
@@ -18,7 +18,7 @@ from .source_runtime import run_source_episode, source_playback_viewer, SOURCE_R
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--checkpoint", type=Path, required=True)
+    parser.add_argument("--checkpoint", type=Path, default=DEFAULT_CHECKPOINT, help="默认使用冻结的 R90 学生策略")
     parser.add_argument(
         "--case",
         choices=("nominal-01", "eval-01", "straight", "left_turn", "right_turn"),

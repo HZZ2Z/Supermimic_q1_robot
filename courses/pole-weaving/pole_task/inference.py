@@ -1,10 +1,4 @@
-"""Strict loading of project-trained source-profile pole checkpoints.
-
-Playback and evaluation never search for a soccer checkpoint, the legacy expert
-checkpoint, or the source task 7.7 final actor.  A checkpoint is accepted only
-when it carries the pole profile's format, corresponding initialization lineage, robot/data
-identity, and a strict source actor state dictionary.
-"""
+"""Load the frozen R90 export by SHA-256 or validate a historical project checkpoint."""
 
 from __future__ import annotations
 
@@ -23,6 +17,7 @@ from .source_training import validate_scratch_lineage
 from .models import build_source_models
 from .physics_student import TrackingResidualActor
 
+DEFAULT_CHECKPOINT = COURSE_ROOT / "policies/r90/policy.pt"
 SOURCE_ACTOR_PARITY_TOLERANCE = 1e-6
 
 
@@ -40,6 +35,13 @@ def load_pole_actor(
     checkpoint_path = Path(checkpoint_path).expanduser().resolve()
     if not checkpoint_path.is_file():
         raise FileNotFoundError(f"Pole checkpoint not found: {checkpoint_path}")
+    checkpoint_sha = _sha256(checkpoint_path)
+    release = json.loads(DEFAULT_CHECKPOINT.with_name("identity.json").read_text())
+    if checkpoint_sha == release["checkpoint_sha256"]:
+        actor = torch.jit.load(str(checkpoint_path), map_location=device).eval()
+        return actor, {**release, "checkpoint_path": str(checkpoint_path)}
+    if checkpoint_path == DEFAULT_CHECKPOINT.resolve():
+        raise ValueError("R90 checkpoint SHA-256 differs from its release identity")
     saved = torch.load(checkpoint_path, map_location="cpu", weights_only=True)
     if not isinstance(saved, dict):
         raise ValueError("Pole checkpoint must be a mapping")
@@ -119,7 +121,7 @@ def load_pole_actor(
     provenance = dict(identity)
     provenance.update(
         {
-            "checkpoint_sha256": _sha256(checkpoint_path),
+            "checkpoint_sha256": checkpoint_sha,
             "checkpoint_path": str(checkpoint_path),
             "checkpoint_format": checkpoint_format,
             "source_manifest": str(source_manifest_path),

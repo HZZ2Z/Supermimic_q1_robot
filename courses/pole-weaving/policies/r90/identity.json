@@ -1,0 +1,12 @@
+{
+  "profile": "pole-weaving",
+  "initialization": "random",
+  "source_revision": "e023c3147e5c20af17f329e0b467538f627a27cb",
+  "source_final_checkpoint_loaded": false,
+  "source_warmup_checkpoint_sha256": null,
+  "robot_xml_sha256": "d9442f0de18071b100d927e310bc58b04e7be305fea8f126893b2700e8c4bd3b",
+  "data_manifest_sha256": "e4b532f4ff6d34a21eb39d87492d0034b6b15f72164c1f6225ff16ea1c780b48",
+  "policy": "R90",
+  "checkpoint_format": "torchscript",
+  "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+}

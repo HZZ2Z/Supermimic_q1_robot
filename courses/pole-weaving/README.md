@@ -2,6 +2,8 @@
 
 English | [简体中文](README.zh-CN.md)
 
+The default playback and five-case evaluation use the frozen R90 student policy. [Run R90](../../README.md) · [Official evaluation and model lineage](../../docs/versions/r90/README.md)
+
 ## Train the 1204 B policy
 
 Activate the environment and set PYTHONPATH as described in the [project README](../../README.md). The default trainer starts from the bundled, student-trained PPO-05 checkpoint and runs 1,000 updates with a root-position weight of 1.25. The published B model was selected at update 900.

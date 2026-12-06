@@ -1,0 +1,1404 @@
+{
+  "checkpoint": {
+    "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+    "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+    "policy_entry": "student_posture:load",
+    "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+    "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+  },
+  "config": {
+    "duration_s": null,
+    "episodes": 40,
+    "position_jitter_m": 0.05,
+    "yaw_jitter_deg": 5.0
+  },
+  "episodes": [
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.030983674906438302,
+      "episode": 0,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.03044956484243033,
+          -0.03519483075056541
+        ],
+        "yaw_offset_deg": -1.3159599116598795
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.01979844133114865,
+      "route_completed": true,
+      "seed": 20261103,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.029520134405341875,
+      "episode": 1,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.012529074887174533,
+          -0.047470941030795466
+        ],
+        "yaw_offset_deg": 0.6987099253719551
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.019456897691848597,
+      "route_completed": true,
+      "seed": 20261104,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.030581942916500834,
+      "episode": 2,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.0037752498048792623,
+          -0.04884159584182236
+        ],
+        "yaw_offset_deg": 4.400905612689481
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.01946926516536952,
+      "route_completed": true,
+      "seed": 20261105,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.030450521261032225,
+      "episode": 3,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.0337934417373975,
+          0.020308552187562293
+        ],
+        "yaw_offset_deg": -2.536715184340431
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.020944109568239583,
+      "route_completed": true,
+      "seed": 20261106,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.029471728510205263,
+      "episode": 4,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.009183602695591236,
+          -0.04043869827928144
+        ],
+        "yaw_offset_deg": -3.533284218488494
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.019479089682599655,
+      "route_completed": true,
+      "seed": 20261107,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.029468757747579448,
+      "episode": 5,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.007229833127249023,
+          -0.01769491151956851
+        ],
+        "yaw_offset_deg": -0.8113876882484021
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.019391296099152498,
+      "route_completed": true,
+      "seed": 20261108,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.029095339150791984,
+      "episode": 6,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.016588553321601314,
+          0.04034381762529668
+        ],
+        "yaw_offset_deg": 4.943799147652342
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.021902907821495315,
+      "route_completed": true,
+      "seed": 20261109,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.03030114538307382,
+      "episode": 7,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.013237796606131242,
+          -0.013418491461648483
+        ],
+        "yaw_offset_deg": 1.3773648515865968
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.01958163046113219,
+      "route_completed": true,
+      "seed": 20261110,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.030556422881674455,
+      "episode": 8,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.049614430603224936,
+          0.0024494007829584867
+        ],
+        "yaw_offset_deg": 3.426597900392883
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.021343690838535562,
+      "route_completed": true,
+      "seed": 20261111,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.030380477218596273,
+      "episode": 9,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.011137947239132072,
+          -0.011192134780797579
+        ],
+        "yaw_offset_deg": -1.5613071574074922
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.019590176840811994,
+      "route_completed": true,
+      "seed": 20261112,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.029247569831594794,
+      "episode": 10,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.018436750740681847,
+          0.04188229892506492
+        ],
+        "yaw_offset_deg": -2.892615562857672
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.021473520334684422,
+      "route_completed": true,
+      "seed": 20261113,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.030361112170131425,
+      "episode": 11,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.01938490667508388,
+          -0.006318452486399585
+        ],
+        "yaw_offset_deg": -1.0644126473629099
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.019766681198932406,
+      "route_completed": true,
+      "seed": 20261114,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.027693868189110946,
+      "episode": 12,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.028347596672382385,
+          -0.0003362079449892326
+        ],
+        "yaw_offset_deg": 0.8688600823063295
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.02021886686707325,
+      "route_completed": true,
+      "seed": 20261115,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.028558951539402865,
+      "episode": 13,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.010847095298938701,
+          0.030463914042872933
+        ],
+        "yaw_offset_deg": -2.591691592671853
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.02085764008117237,
+      "route_completed": true,
+      "seed": 20261116,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.03035895601330205,
+      "episode": 14,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.00396776568283334,
+          0.04435038920198422
+        ],
+        "yaw_offset_deg": 3.0097723548637383
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.021696415642225925,
+      "route_completed": true,
+      "seed": 20261117,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.03072339686766703,
+      "episode": 15,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.023368751692324167,
+          0.0283600815383656
+        ],
+        "yaw_offset_deg": -1.1293699812583213
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.021240284821896254,
+      "route_completed": true,
+      "seed": 20261118,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.028963023251363757,
+      "episode": 16,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.022641232782957092,
+          0.014634160466759416
+        ],
+        "yaw_offset_deg": 0.7035811997569237
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.02041369912988234,
+      "route_completed": true,
+      "seed": 20261119,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.029729890694839917,
+      "episode": 17,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.0015748939458878855,
+          -0.019290096936926605
+        ],
+        "yaw_offset_deg": 3.3342888402152244
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.019400934863564652,
+      "route_completed": true,
+      "seed": 20261120,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.029234181701319806,
+      "episode": 18,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.03201467497863022,
+          -0.03727924078681243
+        ],
+        "yaw_offset_deg": 2.7757266116906445
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.01985299877106634,
+      "route_completed": true,
+      "seed": 20261121,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.03027466055907474,
+      "episode": 19,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.039204038446000435,
+          0.0010252067301141426
+        ],
+        "yaw_offset_deg": 4.839937905375439
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.020719490333438135,
+      "route_completed": true,
+      "seed": 20261122,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.028927562219709713,
+      "episode": 20,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.023399514642473612,
+          0.0066551024708805095
+        ],
+        "yaw_offset_deg": -4.340987967118194
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.020174618913998556,
+      "route_completed": true,
+      "seed": 20261123,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.03142904616378457,
+      "episode": 21,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.04758096221503219,
+          -0.011987688452821629
+        ],
+        "yaw_offset_deg": -3.742092285454631
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.020749213510041525,
+      "route_completed": true,
+      "seed": 20261124,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.029408641296904004,
+      "episode": 22,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.005910060959418985,
+          0.007617506353703063
+        ],
+        "yaw_offset_deg": -1.9051030188152964
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.01994446798093855,
+      "route_completed": true,
+      "seed": 20261125,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.030604833843028395,
+      "episode": 23,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.006098771931720699,
+          -0.004544196694705331
+        ],
+        "yaw_offset_deg": -0.34320104751584335
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.019635159656023683,
+      "route_completed": true,
+      "seed": 20261126,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.030582269767810814,
+      "episode": 24,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.0136180945876632,
+          0.0146572675514877
+        ],
+        "yaw_offset_deg": -0.14281677129492376
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.0204051186901226,
+      "route_completed": true,
+      "seed": 20261127,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.030668215985640342,
+      "episode": 25,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.03433781920528246,
+          -0.02260447078802436
+        ],
+        "yaw_offset_deg": 1.7048453538976016
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.0199297708578247,
+      "route_completed": true,
+      "seed": 20261128,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.029161149949505635,
+      "episode": 26,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.003650516952067536,
+          0.01965958838041533
+        ],
+        "yaw_offset_deg": -2.2711364100542486
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.020388763347581305,
+      "route_completed": true,
+      "seed": 20261129,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.0299222397017584,
+      "episode": 27,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.015944678882452604,
+          -0.023511962672730483
+        ],
+        "yaw_offset_deg": -0.1825635719439358
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.019461511341050175,
+      "route_completed": true,
+      "seed": 20261130,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.03375856105629808,
+      "episode": 28,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.03691815239809354,
+          0.018453983718083117
+        ],
+        "yaw_offset_deg": 0.9005794369836986
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.020884697029566874,
+      "route_completed": true,
+      "seed": 20261131,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.029451530154406862,
+      "episode": 29,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.046323584769977146,
+          0.009419464907312592
+        ],
+        "yaw_offset_deg": -0.8573934000685224
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.021064886535193925,
+      "route_completed": true,
+      "seed": 20261132,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.030198260590276915,
+      "episode": 30,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.007767315774525426,
+          -0.04371096565420872
+        ],
+        "yaw_offset_deg": 2.7802382536533052
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.019396224524719962,
+      "route_completed": true,
+      "seed": 20261133,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.029355791315122788,
+      "episode": 31,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.005473603602945217,
+          0.04465205295703354
+        ],
+        "yaw_offset_deg": -2.429254868936659
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.021606372682335794,
+      "route_completed": true,
+      "seed": 20261134,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.032020879186710885,
+      "episode": 32,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          -0.011649529192434373,
+          0.013148939405806621
+        ],
+        "yaw_offset_deg": -0.3169431075229623
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.020195319494944554,
+      "route_completed": true,
+      "seed": 20261135,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.030600798746842385,
+      "episode": 33,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.022844799363694893,
+          0.02121877614424552
+        ],
+        "yaw_offset_deg": 2.932949013447704
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.02060896818561765,
+      "route_completed": true,
+      "seed": 20261136,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.02925313214407894,
+      "episode": 34,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.023035161448086722,
+          -0.02813165369046221
+        ],
+        "yaw_offset_deg": -3.1873877237286576
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.01966932099324428,
+      "route_completed": true,
+      "seed": 20261137,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.02971526355992199,
+      "episode": 35,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.04340948741553793,
+          0.009340740255953604
+        ],
+        "yaw_offset_deg": 4.717123183903141
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.021207222924267986,
+      "route_completed": true,
+      "seed": 20261138,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.029628286632592395,
+      "episode": 36,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.03697316678199838,
+          -0.02233411304804854
+        ],
+        "yaw_offset_deg": -4.486622562234482
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.02012000305647567,
+      "route_completed": true,
+      "seed": 20261139,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.029764200366476343,
+      "episode": 37,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.008398505021973212,
+          -0.026843417357786625
+        ],
+        "yaw_offset_deg": -4.704434167046937
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.01946963599818557,
+      "route_completed": true,
+      "seed": 20261140,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.030189605641925372,
+      "episode": 38,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.04442539504827048,
+          -0.016288008348955118
+        ],
+        "yaw_offset_deg": 3.8450655399858658
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.020488747357023458,
+      "route_completed": true,
+      "seed": 20261141,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+        "policy_entry": "student_posture:load",
+        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
+      },
+      "completion_time_s": 13.5,
+      "endpoint_distance_m": 0.02926103415925979,
+      "episode": 39,
+      "failure_reason": null,
+      "fall": false,
+      "initial_conditions": {
+        "base_case": "nominal-01",
+        "position_offset_xy_m": [
+          0.019781121626561808,
+          0.02295515882431511
+        ],
+        "yaw_offset_deg": -1.7450479016130593
+      },
+      "pole_collision": false,
+      "pole_contacts": [],
+      "poles_correctly_passed": 3,
+      "progress": 1.0,
+      "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+      "root_xy_rmse_m": 0.020677976355992802,
+      "route_completed": true,
+      "seed": 20261142,
+      "steps": 675,
+      "success": true,
+      "task": "pole-weaving"
+    }
+  ],
+  "mode": "self_assessment",
+  "overall": {
+    "diagnostic_means": {
+      "endpoint_distance_m": 0.029996426442027414,
+      "poles_correctly_passed": 3.0,
+      "root_xy_rmse_m": 0.020316900924485477
+    },
+    "episodes": 40,
+    "event_counts": {
+      "fall": 0,
+      "pole_collision": 0
+    },
+    "failure_causes": {},
+    "mean_progress": 1.0,
+    "mean_successful_completion_time_s": 13.5,
+    "success_rate": 1.0,
+    "success_rate_ci95_wilson": [
+      0.9123783988027135,
+      1.0
+    ],
+    "successes": 40,
+    "successful_completion_time_count": 40
+  },
+  "protocol": "q1-course-evaluation-v3",
+  "statistics_method": "Wilson 95% score interval",
+  "task": "pole-weaving",
+  "task_score_out_of_15": 15.0
+}

@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 
 from . import COURSE_ROOT, ROOT
-from .inference import load_pole_actor
+from .inference import DEFAULT_CHECKPOINT, load_pole_actor
 from .source_playback import load_course_bundle
 from .source_runtime import evaluate_source_cases, SOURCE_REWARD_TUNING
 from .source_training import evaluation_cases_for, source_acceptance
@@ -17,7 +17,7 @@ from .source_training import evaluation_cases_for, source_acceptance
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--checkpoint", type=Path, required=True)
+    parser.add_argument("--checkpoint", type=Path, default=DEFAULT_CHECKPOINT, help="默认使用冻结的 R90 学生策略")
     parser.add_argument("--device", default="cpu")
     parser.add_argument("--seed", type=int, default=20261103)
     parser.add_argument("--output", type=Path)

@@ -96,3 +96,6 @@ shared/q1-mujoco/resources/q1_description/q1_4v4.xml
 !/logs/q1-pole-weaving/B2200_2500/config.json
 !/logs/q1-pole-weaving/B2200_2500/identity.json
 !/logs/q1-pole-weaving/B2200_2500/stop_reason.json
+
+# Frozen R90 student policy
+!courses/pole-weaving/policies/r90/policy.pt
