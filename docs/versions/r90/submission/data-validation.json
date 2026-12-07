@@ -1,0 +1,15 @@
+{
+  "examples": 3189,
+  "by_case": {
+    "nominal-01": 1350,
+    "straight": 496,
+    "left_turn": 597,
+    "right_turn": 746
+  },
+  "sources": {
+    "nominal-01": "v4",
+    "straight": "v2",
+    "left_turn": "v4",
+    "right_turn": "v2"
+  }
+}

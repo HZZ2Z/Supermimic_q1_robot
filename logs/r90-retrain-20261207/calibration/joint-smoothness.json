@@ -1,0 +1,106 @@
+{
+  "nominal-01": {
+    "frames": 676,
+    "trace_sha": "87b5634e3be7f6bfdc6117f2e4194b88062f3b3e53d842dfe83b63f5ff354de5",
+    "regions": {
+      "hips": {
+        "tracking_fast_deg": 0.41739276179716844,
+        "command_fast_deg": 1.0973170142728117
+      },
+      "knees": {
+        "tracking_fast_deg": 0.6659646182920896,
+        "command_fast_deg": 1.4354999061790943
+      },
+      "ankles": {
+        "tracking_fast_deg": 0.8321787260458086,
+        "command_fast_deg": 2.0055157778461012
+      },
+      "waist": {
+        "tracking_fast_deg": 0.28520123194203445,
+        "command_fast_deg": 0.33572094576989503
+      },
+      "arms": {
+        "tracking_fast_deg": 0.12940922036392638,
+        "command_fast_deg": 0.4024777391184041
+      }
+    }
+  },
+  "straight": {
+    "frames": 199,
+    "trace_sha": "7fab96f3fdddc7d28262b045575f1377c0c887da5fb79d997320794dd134eb42",
+    "regions": {
+      "hips": {
+        "tracking_fast_deg": 0.38383403842775365,
+        "command_fast_deg": 0.8169667696966079
+      },
+      "knees": {
+        "tracking_fast_deg": 0.7299485426613797,
+        "command_fast_deg": 1.3006934653164004
+      },
+      "ankles": {
+        "tracking_fast_deg": 0.9379017257238945,
+        "command_fast_deg": 1.638197518037916
+      },
+      "waist": {
+        "tracking_fast_deg": 0.25907493223538286,
+        "command_fast_deg": 0.3535386362091415
+      },
+      "arms": {
+        "tracking_fast_deg": 0.14016443084216834,
+        "command_fast_deg": 0.10636295144230438
+      }
+    }
+  },
+  "left_turn": {
+    "frames": 299,
+    "trace_sha": "ee93e8e89c590cb9c63d5917c74d8938151f94821c372aa4e489608dc52f803f",
+    "regions": {
+      "hips": {
+        "tracking_fast_deg": 0.3348128971632201,
+        "command_fast_deg": 0.852618275571661
+      },
+      "knees": {
+        "tracking_fast_deg": 0.4890441121679121,
+        "command_fast_deg": 1.1649237462128204
+      },
+      "ankles": {
+        "tracking_fast_deg": 0.7045985364857843,
+        "command_fast_deg": 1.3040498307444
+      },
+      "waist": {
+        "tracking_fast_deg": 0.23629027929231367,
+        "command_fast_deg": 0.29792735196615927
+      },
+      "arms": {
+        "tracking_fast_deg": 0.08291579242445848,
+        "command_fast_deg": 0.06830873918521327
+      }
+    }
+  },
+  "right_turn": {
+    "frames": 299,
+    "trace_sha": "1d1a6773d530257cb3e31191bb6bac15729331f4af8ff544a81fac1a77646355",
+    "regions": {
+      "hips": {
+        "tracking_fast_deg": 0.3912173162685897,
+        "command_fast_deg": 0.8417630300781944
+      },
+      "knees": {
+        "tracking_fast_deg": 0.46253833393894783,
+        "command_fast_deg": 1.056272975402037
+      },
+      "ankles": {
+        "tracking_fast_deg": 0.575440009767982,
+        "command_fast_deg": 1.4462488173000516
+      },
+      "waist": {
+        "tracking_fast_deg": 0.2620931498353864,
+        "command_fast_deg": 0.3286824705040069
+      },
+      "arms": {
+        "tracking_fast_deg": 0.06562223978188703,
+        "command_fast_deg": 0.05634891132830623
+      }
+    }
+  }
+}

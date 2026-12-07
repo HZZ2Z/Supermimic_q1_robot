@@ -1,0 +1,33 @@
+{
+  "training_ready": true,
+  "parent": "/tmp/r90-student-source/checkpoints/PPO-05/best.pt",
+  "parent_sha256": "74963d11fad97c20d33bea601f1c923a242a6c494550439620688bd224780865",
+  "training_cases": [
+    "nominal-01",
+    "straight",
+    "left_turn",
+    "right_turn"
+  ],
+  "effective_options": {
+    "parent": "/tmp/r90-student-source/checkpoints/PPO-05/best.pt",
+    "output": "/tmp/r90-student-source/logs/q1-pole-weaving-scratch/b900-20261207-083529",
+    "updates": 1000,
+    "envs": 96,
+    "threads": 5,
+    "device": "cpu",
+    "seed": 3102027,
+    "actor_lr": 3.5e-05,
+    "exploration_std": 0.1,
+    "critic_only_updates": 30,
+    "report_interval": 100,
+    "nominal_share": 0.5,
+    "slip_fraction_weight": 0.55,
+    "fall_penalty": 10.0,
+    "force_slip": true,
+    "start_jitter": true,
+    "position_weight": 1.25,
+    "parent_sha256": "74963d11fad97c20d33bea601f1c923a242a6c494550439620688bd224780865",
+    "check": true,
+    "max_updates": null
+  }
+}

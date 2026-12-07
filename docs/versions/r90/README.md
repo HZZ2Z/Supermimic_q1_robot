@@ -49,7 +49,7 @@ python experiments/reference-posture/export_ankle_selection.py
 
 In a disposable checkout, move `outputs/reference-posture-1205/ankle-calibration-r86/training.json` to a separate scratch directory before starting the calibration to recompute all trials from scratch. The R90 exporter writes `outputs/reference-posture-1205/clearance-damping-r90/100-policy.pt`. The fresh export was checked against the original R90 for identical states, actions and references on the four development routes. TorchScript re-serialization can change the file digest. Use the original frozen ZIP for official evaluation and submission.
 
-The historical D1/H1 gait-helper hashes remain in the original identities. The archived run trainers, logs and parents match their recorded hashes. The available gait helper is a later snapshot and is linked for runnable continuation, so exact historical D1/H1 retraining is unverified.
+The [2026-12-07 same-seed retraining archive](../../../logs/r90-retrain-20261207/) records the complete C4-to-H1 rerun. The original D1/H1 gait-helper files match the hashes in their recorded identities, and all nine selected actor state dictionaries matched the historical tensors exactly. The fresh R86 calibration also reproduced the archived records. See the [submission index](submission/README.md) for the complete set of artifacts.
 
 The earlier fixed-development waist calibration can be repackaged from its hash-matched original search record:
 

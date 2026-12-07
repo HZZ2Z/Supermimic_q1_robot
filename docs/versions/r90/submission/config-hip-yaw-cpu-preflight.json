@@ -1,0 +1,38 @@
+{
+  "training_ready": true,
+  "parent": "/tmp/r90-student-source/logs/r90-no-warmup/gait-low-lr-d1/checkpoint-000125.pt",
+  "parent_sha256": "d4d442bae79677065bcbe295eba4f204ff4adf80cb6001d9d2ad7f48f8617f01",
+  "training_cases": [
+    "nominal-01",
+    "straight",
+    "left_turn",
+    "right_turn"
+  ],
+  "effective_options": {
+    "parent": "/tmp/r90-student-source/logs/r90-no-warmup/gait-low-lr-d1/checkpoint-000125.pt",
+    "output": "/tmp/r90-student-source/logs/q1-pole-weaving-scratch/b900-20261207-083536",
+    "updates": 200,
+    "envs": 96,
+    "threads": 5,
+    "device": "cpu",
+    "seed": 3102027,
+    "actor_lr": 1e-05,
+    "exploration_std": 0.1,
+    "critic_only_updates": 30,
+    "report_interval": 25,
+    "nominal_share": 0.5,
+    "slip_fraction_weight": 0.55,
+    "fall_penalty": 10.0,
+    "force_slip": true,
+    "start_jitter": true,
+    "position_weight": 1.25,
+    "parent_sha256": "d4d442bae79677065bcbe295eba4f204ff4adf80cb6001d9d2ad7f48f8617f01",
+    "check": true,
+    "max_updates": null,
+    "gait_selection": true,
+    "roll_weight": 0.15,
+    "paired_roll_selection": true,
+    "hip_yaw_weight": 0.1,
+    "hip_yaw_selection": true
+  }
+}

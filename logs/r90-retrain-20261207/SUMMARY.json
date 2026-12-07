@@ -1,0 +1,185 @@
+{
+  "exit_status": 0,
+  "stages": [
+    {
+      "stage": "base/physics-c4",
+      "logged_update": 6000,
+      "expected_updates": 6000,
+      "environment_steps": null,
+      "seed": 20261103,
+      "best_checkpoint_sha256": "76490ee9822f3bf2b37093d141879574cf1b5c0de247ab6576abc193e090d927",
+      "selected_update": 6000,
+      "historical_selected_update": 6000,
+      "actor_tensors_exact": true
+    },
+    {
+      "stage": "base/physics-ppo-01",
+      "logged_update": 300,
+      "expected_updates": 300,
+      "environment_steps": 614400,
+      "seed": 20261103,
+      "best_checkpoint_sha256": "a79f7b41a9bffe86bd2944a6ae401216e0284b015fcb94a784cd847ce100fae5",
+      "selected_update": 280,
+      "historical_selected_update": 280,
+      "actor_tensors_exact": true
+    },
+    {
+      "stage": "base/physics-ppo-02",
+      "logged_update": 1000,
+      "expected_updates": 1000,
+      "environment_steps": 2048000,
+      "seed": 20261103,
+      "best_checkpoint_sha256": "c3d987eef82dac623d27353972f7472b7e820a33a3a339d382d292e94549785d",
+      "selected_update": 750,
+      "historical_selected_update": 750,
+      "actor_tensors_exact": true
+    },
+    {
+      "stage": "base/physics-ppo-03",
+      "logged_update": 1000,
+      "expected_updates": 1000,
+      "environment_steps": 3072000,
+      "seed": 20261103,
+      "best_checkpoint_sha256": "d0fe0a1f3fd9ebe0969cfdb79de375b87463427f1a9c722c00b9d05d8bc33d4e",
+      "selected_update": 1000,
+      "historical_selected_update": 1000,
+      "actor_tensors_exact": true
+    },
+    {
+      "stage": "base/physics-ppo-04",
+      "logged_update": 1500,
+      "expected_updates": 1500,
+      "environment_steps": 4608000,
+      "seed": 20261103,
+      "best_checkpoint_sha256": "3269de4bc342f4e35f3de339b678c300a71dd777cc4a5053a4be3ce24c494b39",
+      "selected_update": 1200,
+      "historical_selected_update": 1200,
+      "actor_tensors_exact": true
+    },
+    {
+      "stage": "base/physics-ppo-05",
+      "logged_update": 1000,
+      "expected_updates": 1000,
+      "environment_steps": 3072000,
+      "seed": 20261103,
+      "best_checkpoint_sha256": "07244c99c80ad85f6866cf965812420912ff51f9ebd7914b9c2e6d54a1f70507",
+      "selected_update": 350,
+      "historical_selected_update": 350,
+      "actor_tensors_exact": true
+    },
+    {
+      "stage": "base/start-tracking-b",
+      "logged_update": 1000,
+      "expected_updates": 1000,
+      "environment_steps": 3072000,
+      "seed": 3102027,
+      "best_checkpoint_sha256": "d55eb163b8e4c61298478bda990cbe040327917993f9f41b42dfdbe2151493a6",
+      "selected_update": 900,
+      "historical_selected_update": 900,
+      "actor_tensors_exact": true
+    },
+    {
+      "stage": "gait/D1-125",
+      "logged_update": 200,
+      "expected_updates": 200,
+      "environment_steps": 614400,
+      "seed": 3102027,
+      "best_checkpoint_sha256": "3f0482dc35f27dc7b597623492797118bc2171fc0b88cb935e2afc386ace5d3a",
+      "selected_update": 125,
+      "historical_selected_update": 125,
+      "actor_tensors_exact": true
+    },
+    {
+      "stage": "gait/H1-100",
+      "logged_update": 200,
+      "expected_updates": 200,
+      "environment_steps": 614400,
+      "seed": 3102027,
+      "best_checkpoint_sha256": "4fbde4dbc78624a6b343ceeedb4dc0fb985c8a7ea69351d6dc05b58bd22f9667",
+      "selected_update": 100,
+      "historical_selected_update": 100,
+      "actor_tensors_exact": true
+    }
+  ],
+  "stage_times": [
+    {
+      "stage": "physics-c4",
+      "datetime": "2026-12-07T12:22:41+08:00",
+      "returncode": 0,
+      "seconds": 58
+    },
+    {
+      "stage": "physics-ppo-01",
+      "datetime": "2026-12-07T12:25:32+08:00",
+      "returncode": 0,
+      "seconds": 171
+    },
+    {
+      "stage": "physics-ppo-02",
+      "datetime": "2026-12-07T12:33:24+08:00",
+      "returncode": 0,
+      "seconds": 472
+    },
+    {
+      "stage": "physics-ppo-03",
+      "datetime": "2026-12-07T12:44:01+08:00",
+      "returncode": 0,
+      "seconds": 637
+    },
+    {
+      "stage": "physics-ppo-04",
+      "datetime": "2026-12-07T13:01:58+08:00",
+      "returncode": 0,
+      "seconds": 1077
+    },
+    {
+      "stage": "physics-ppo-05",
+      "datetime": "2026-12-07T13:14:11+08:00",
+      "returncode": 0,
+      "seconds": 733
+    },
+    {
+      "stage": "start-tracking-b",
+      "datetime": "2026-12-07T13:31:41+08:00",
+      "returncode": 0,
+      "seconds": 1050
+    },
+    {
+      "stage": "gait-low-lr-d1",
+      "datetime": "2026-12-07T13:31:50+08:00",
+      "returncode": 1,
+      "seconds": 3
+    },
+    {
+      "stage": "gait-low-lr-d1",
+      "datetime": "2026-12-07T13:43:26+08:00",
+      "returncode": 0,
+      "seconds": 621
+    },
+    {
+      "stage": "hip-yaw-h1",
+      "datetime": "2026-12-07T13:53:32+08:00",
+      "returncode": 0,
+      "seconds": 606
+    },
+    {
+      "stage": "r86-calibration",
+      "datetime": "2026-12-07T14:05:43+08:00",
+      "returncode": 0,
+      "seconds": 730
+    },
+    {
+      "stage": "r90-export",
+      "datetime": "2026-12-07T14:06:27+08:00",
+      "returncode": 0,
+      "seconds": 44
+    }
+  ],
+  "cuda_stage_seconds": 5428,
+  "environment_steps": 17715200,
+  "notes": [
+    "GPU stage time includes setup and validation.",
+    "R86 calibration uses the archived R78 and R64. R90 export uses the archived R89.",
+    "The frozen submitted R90 is unchanged."
+  ]
+}

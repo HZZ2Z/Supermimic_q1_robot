@@ -1,0 +1,17 @@
+{
+  "selection.json": {
+    "exact_json_match": true
+  },
+  "recorded_gains": [
+    0.01,
+    0.005
+  ],
+  "rerun_gains": [
+    0.01,
+    0.005
+  ],
+  "training.json": {
+    "exact_json_match": true
+  },
+  "rerun_rollouts": 144
+}

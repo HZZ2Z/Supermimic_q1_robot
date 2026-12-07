@@ -750,6 +750,7 @@ def evaluate_source_cases(
     seed: int = 0,
     config: dict | None = None,
     reward_tuning: RewardTuningCfg | None = None,
+    episode_metrics=None,
 ) -> dict[str, dict]:
     """Fixed-seed headless evaluation of each registered course/reference pair."""
     by_id = {case.case_id: index for index, case in enumerate(motions.cases)}
@@ -774,6 +775,8 @@ def evaluate_source_cases(
             reward_tuning=reward_tuning or configured_reward_tuning(config),
         )
         row = episode.result
+        if episode_metrics is not None:
+            row.update(episode_metrics(episode, robot))
         if config and config.get("initialization") == "random":
             row["root_xy_displacement_m"] = float(np.linalg.norm(episode.states[-1, :2] - episode.states[0, :2]))
             row["reference_progress_fraction"] = episode.steps / case.control_steps
