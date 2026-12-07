@@ -11,7 +11,17 @@
 | 小组可合剪素材 | [R90 完整回合](../../../assets/demos/r90.mp4) · [PPO-05 失败回放](../video/PPO-05-seed-20261104-fall.mp4) · [四秒成绩卡](../video/official-40-summary.mp4) · [成绩卡 PNG](../video/official-40-summary.png) |
 | 验收 | [验收报告](ACCEPTANCE.md) · [交付文件 SHA-256](SHA256SUMS) · [文件体积清单](FILE_SIZES.csv) |
 
-从仓库根目录核验：
+从仓库根目录使用推荐的一键复现入口：
+
+~~~bash
+bash scripts/r90/reproduce_all.sh --check
+bash scripts/r90/reproduce_all.sh --eval-only /path/to/course-official /tmp/r90-eval
+bash scripts/r90/reproduce_all.sh --full /path/to/course-official /tmp/r90-full
+~~~
+
+完整复现需要 CUDA。Cal125 到 R89 的探索性姿态阶段衔接仓库归档产物。官方复评使用冻结 ZIP。单步命令和环境配置见[复现指南](../README.md)。
+
+单独核验冻结文件与官方归档：
 
 ~~~bash
 sha256sum -c docs/versions/r90/submission/SHA256SUMS

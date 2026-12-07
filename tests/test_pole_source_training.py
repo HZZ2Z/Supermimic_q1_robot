@@ -503,7 +503,7 @@ def test_cli_forwards_resume_experiment_without_training(monkeypatch):
     from pole_task import source_training as st
     calls = []
     monkeypatch.setattr(st, 'train_source', lambda *a, **k: calls.append((a, k)))
-    assert st.main(['--resume-checkpoint', '/tmp/2100.pt', '--max-updates', '2200',
+    assert st.main(['--config', str(CONFIG), '--resume-checkpoint', '/tmp/2100.pt', '--max-updates', '2200',
                     '--resume-actor-lr-scale', '0.5']) == 0
     assert calls[0][0][1].name == '2100.pt'
     assert calls[0][1] == {'max_updates': 2200, 'resume_actor_lr_scale': 0.5,
@@ -774,7 +774,7 @@ def test_cli_forwards_named_actor_extension(monkeypatch):
     from pole_task import source_training as st
     calls = []
     monkeypatch.setattr(st, 'train_source', lambda *a, **k: calls.append((a, k)))
-    assert st.main(['--resume-checkpoint', '/tmp/2200.pt', '--max-updates', '2600',
+    assert st.main(['--config', str(CONFIG), '--resume-checkpoint', '/tmp/2200.pt', '--max-updates', '2600',
                     '--actor-end-update', '2600', '--run-name', 'A-2200-to2600']) == 0
     assert calls[0][1] == dict(max_updates=2600, resume_actor_lr_scale=None,
                              actor_end_update=2600, run_name='A-2200-to2600')

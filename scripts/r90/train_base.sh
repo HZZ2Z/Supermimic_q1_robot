@@ -4,7 +4,7 @@ source "$(dirname "$0")/env.sh"
 cd "$r90_repo"
 
 python_bin=${Q1_PYTHON:-python}
-archive=logs/r90-no-warmup
+archive="$r90_repo/logs/r90-no-warmup"
 if [[ ${1:-} == --check ]]; then
   for stage in physics-c4 physics-ppo-{01..05} start-tracking-b; do
     "$python_bin" "$archive/$stage/trainer.py" --help >/dev/null
@@ -14,7 +14,8 @@ if [[ ${1:-} == --check ]]; then
 fi
 out=$(realpath -m "${1:?Usage: train_base.sh NEW_OUTPUT_DIRECTORY or --check}")
 mkdir "$out"
-data=experiments/scratch-physics/data
+cd "$out"
+data="$r90_repo/experiments/scratch-physics/data"
 
 "$python_bin" "$archive/physics-c4/trainer.py" \
   --dataset "$data/v1" --dataset "$data/v2" --dataset "$data/v3" --dataset "$data/v4" \

@@ -56,7 +56,7 @@ def test_collection_warmup_and_actor_weight_and_coverage(tmp_path,monkeypatch):
     def run(*args,**kwargs):
         calls.append(kwargs)
         return NS(case=args[3],start_frame=kwargs['start_frame'] or 1,steps=12,
-                  frames=np.arange(12),transitions=[{'boundary':i==11} for i in range(12)])
+                  frames=np.arange(12),result={},transitions=[{'boundary':i==11} for i in range(12)])
     monkeypatch.setattr(st,'run_source_episode',run)
     case=NS(case_id='left_turn',control_steps=298);motions=NS(cases=[case])
     config={'actor_start_sampling':'stratified_4','foot_slip_weight':.075}

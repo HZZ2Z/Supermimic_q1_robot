@@ -10,6 +10,24 @@ The complete ancestry is documented by [checkpoint and record SHA-256](evidence/
 2. D1-125, H1-100 and the calibrated waist variant, followed by the causal hip preview fitted on the student's own trajectories. The archived intermediate records trace the natural-motion head, support fit and feedback calibrations.
 3. R89 directly supplies the parent policy for R90. R64 supplies the fitted support estimator. R86 used R78 and the same R64 fit to select the swing/stance gains on development seeds. The final exporter applies those gains to R89. The historical B2400 logs live separately under `logs/historical-warmup/b2400/`.
 
+## Recommended reproduction entry point
+
+Run from the student repository with its Python environment active. Use separate new or empty printable ASCII directories outside both repositories. Set Q1_PYTHON to an absolute interpreter path if needed.
+
+~~~bash
+bash scripts/r90/reproduce_all.sh --check
+bash scripts/r90/reproduce_all.sh --eval-only /path/to/course-official /tmp/r90-eval
+bash scripts/r90/reproduce_all.sh --full /path/to/course-official /tmp/r90-full
+~~~
+
+| Mode | Scope | Typical time |
+|---|---|---|
+| check | Checksums, official archive, C4 data, training entry points, CPU gait preflights and calibration imports | Under one minute |
+| eval-only | Official 40-case rerun from the frozen ZIP and complete per-episode comparison | A few CPU minutes |
+| full | C4 through H1 and Cal125, fresh R86 calibration and R90 export verification, then evaluation of the frozen ZIP | About 105 minutes with CUDA |
+
+The full run keeps training under retrain and calibration under calibration in the output directory. The Cal125-to-R89 exploratory posture DAG is represented by the registered archived inputs. R86 and R90 export reuse the archived R78, R64 and R89. The generated export is compared with the frozen R90 on its four development routes. Official scoring uses the frozen ZIP and writes new results under official.
+
 ## Environment and official evaluation
 
 Use Linux x86-64 with Python 3.11.18 and the [pinned environment](requirements-lock.txt). Install from the student root with `python -m pip install -r docs/versions/r90/requirements-lock.txt`. The archived CUDA PyTorch wheel was used for CPU evaluation. GPU training also requires a compatible NVIDIA driver and CUDA runtime.
@@ -22,7 +40,7 @@ bash scripts/r90/evaluate.sh course-official /tmp/R90-course-rerun
 python scripts/r90/verify_release.py --official /tmp/R90-course-rerun/official
 ```
 
-The script requires the pinned course commit and SuperMimic submodule `118338b19dcd14f768d1e7de5a48d04b78987688`. It verifies the original policy ZIP, extracts into `unpacked_policy/` and calls the original `python -m course_evaluation` for all 40 seeds. The evaluator needs a writable SuperMimic motion cache. Use a short ASCII output path. The raw reports retain the evaluator's absolute paths as run metadata.
+The script requires the pinned course commit and SuperMimic submodule `118338b19dcd14f768d1e7de5a48d04b78987688`. It verifies the original policy ZIP, extracts into `unpacked_policy/` and calls the original `python -m course_evaluation` for all 40 seeds. The wrapper keeps the SuperMimic motion cache in the requested output directory. Use a short ASCII output path. The raw reports retain the evaluator's absolute paths as run metadata.
 
 ## Training and final export
 

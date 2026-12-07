@@ -26,6 +26,18 @@
 
 点击预览播放 13.5 秒原速回放。所选回合的终点误差为官方 40 回合中最大值，3.38 cm。
 
+## 一键复现
+
+激活项目环境后，在仓库根目录运行以下命令。评估与完整复现请使用仓库之外的新目录或空目录。
+
+~~~bash
+bash scripts/r90/reproduce_all.sh --check
+bash scripts/r90/reproduce_all.sh --eval-only /path/to/course-official /tmp/r90-eval
+bash scripts/r90/reproduce_all.sh --full /path/to/course-official /tmp/r90-full
+~~~
+
+完整复现需要 CUDA，Cal125 到 R89 的探索性姿态阶段衔接归档产物。官方评分使用冻结 R90 ZIP。详见[固定评估版本与单步命令](docs/versions/r90/README.md)。
+
 ## 本地回放与评估
 
 从仓库根目录运行。回放和五场评估默认加载同一份 R90。可以通过 `--checkpoint` 显式选择历史模型。
