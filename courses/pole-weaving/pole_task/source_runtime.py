@@ -26,6 +26,7 @@ from supermimic.replay import ReplayBatch, TemporalReplay
 from supermimic.reward_tuning import RewardTuningCfg, reward_tuning_terms, tuned_reward
 
 from .data import CourseCase, PoleMotions
+from .arm_swing import arm_motion_metrics, arm_swing_settings, arm_coordination_metrics
 from .foot_contact import foot_slip_passes
 from .source_environment import SourcePoleEnvironment
 from .source_profile import (
@@ -49,10 +50,16 @@ SOURCE_REWARD_TUNING = RewardTuningCfg(
 
 
 def configured_reward_tuning(config: dict | None = None) -> RewardTuningCfg:
-    value = (config or {}).get("foot_slip_weight", 0.05)
-    if isinstance(value, bool) or not isinstance(value, (int, float)):
-        raise ValueError("foot_slip_weight must be a finite nonnegative number")
-    return replace(SOURCE_REWARD_TUNING, foot_slip_weight=float(value))
+    config = config or {}
+    settings = arm_swing_settings(config)
+    weights = {}
+    for name, default in (("foot_slip_weight", 0.05), ("arm_velocity_weight", 0.0)):
+        value = config.get(name, default)
+        if isinstance(value, bool) or not isinstance(value, (int, float)):
+            raise ValueError(f"{name} must be a finite nonnegative number")
+        weights[name] = float(value)
+    return replace(SOURCE_REWARD_TUNING, **weights,
+                   arm_velocity_scales=tuple(settings["arm_velocity_scales"]))
 
 
 def validate_start_sampling(config: dict) -> str:
@@ -186,6 +193,7 @@ def run_source_episode(
     show_gui: bool = False,
     environment: SourcePoleEnvironment | None = None,
     viewer=None,
+    continue_after_push: bool = False,
 ) -> SourceEpisode:
     """Roll out one paired course in the source profile.
 
@@ -323,7 +331,9 @@ def run_source_episode(
             state = next_state
             frame = next_frame
             step += 1
-            done = boundary or (max_steps is not None and step >= max_steps)
+            done = (terminal or next_frame >= last_frame
+                    or (bool(transition["pushed"]) and not continue_after_push)
+                    or (max_steps is not None and step >= max_steps))
             if viewer is not None:
                 viewer.sync()
                 if not viewer.is_running():
@@ -338,6 +348,16 @@ def run_source_episode(
     result = _episode_result(
         case, environment, states, transitions, steps=len(actions), fall=fall
     )
+    if frames:
+        targets = motions.sequence(
+            torch.full((len(frames),), clip, dtype=torch.long, device=device),
+            torch.tensor(frames, dtype=torch.long, device=device),
+            torch.tensor([1], dtype=torch.long, device=device),
+        )[:, 0].cpu()
+        result.update(arm_motion_metrics(robot, np.asarray(states[1:]), targets, reward_tuning))
+    result["push_count"] = sum(bool(t["pushed"]) for t in transitions)
+    first_push = next((j for j, t in enumerate(transitions) if t["pushed"]), len(transitions))
+    result["post_push_steps"] = max(0, len(transitions) - first_push - 1)
     return SourceEpisode(
         case=case,
         clip=clip,
@@ -481,6 +501,27 @@ class SourcePoleSuperMimic(SuperMimic):
         if kwargs.get("cache_goals", False):
             raise ValueError("Source robot-anchored goals depend on live state and cannot be cached")
         super().__init__(*args, **kwargs)
+
+    @torch.no_grad()
+    def measure_frozen_model(self, batch) -> dict[str, float]:
+        """Measure the same rollout losses without an optimizer step during the S5 actor stage."""
+        state, context = batch.states[:, 0], batch.context
+        targets = self.motions.sequence(batch.clips, batch.frames,
+            torch.arange(1, batch.actions.shape[1] + 1, device=batch.frames.device))
+        state_losses, term_losses = [], []
+        for t, action in enumerate(batch.actions.unbind(1)):
+            state, state_loss, term_loss = self.model_loss_step(
+                state, action, context, targets[:, t], batch.next_states[:, t], batch.terminated[:, t])
+            state_losses.append(state_loss)
+            term_losses.append(term_loss)
+            context = self.model.advance_context(context, action)
+        state_loss = torch.stack(state_losses).sum()
+        term_loss = torch.stack(term_losses).sum()
+        if self.normalize_model_objective:
+            state_loss = state_loss / batch.actions.shape[1]
+            term_loss = term_loss / batch.actions.shape[1]
+        return {"model_loss": float(state_loss + term_loss), "state_loss": float(state_loss),
+                "termination_loss": float(term_loss), "model_grad_norm": 0.0}
 
     def _reference_goals(self, references: Tensor) -> Tensor:
         raise RuntimeError("Source robot-anchored goals cannot be cached")
@@ -733,6 +774,14 @@ def evaluate_source_cases(
             reward_tuning=reward_tuning or configured_reward_tuning(config),
         )
         row = episode.result
+        if config and config.get("initialization") == "random":
+            row["root_xy_displacement_m"] = float(np.linalg.norm(episode.states[-1, :2] - episode.states[0, :2]))
+            row["reference_progress_fraction"] = episode.steps / case.control_steps
+        if config and (config.get("continue_after_push") or config.get("freeze_world_during_actor")):
+            frames = torch.as_tensor(episode.frames, device=device)
+            target = motions.sequence(torch.full_like(frames, by_id[case.case_id]), frames,
+                                      frames.new_tensor([1]))[:, 0]
+            row.update(arm_coordination_metrics(robot, torch.as_tensor(episode.states[1:], device=device), target))
         row["success"] = row["route_success"] and foot_slip_passes(row, config)
         reports[case.case_id] = row
     return reports

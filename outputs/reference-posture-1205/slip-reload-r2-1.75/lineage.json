@@ -1,0 +1,18 @@
+{
+  "parent": "8d15ec42984324eaf2855b3f05f004ed4ea3afbb0def508afbea9236263a80e4",
+  "training_cases": [
+    "nominal-01",
+    "straight",
+    "left_turn",
+    "right_turn"
+  ],
+  "updates": 150,
+  "seed": 512052,
+  "tracking": true,
+  "recovery": true,
+  "impact": true,
+  "slip_speed_weight": 3.85,
+  "reload_weight": 1.75,
+  "initial_head": "35f51c8b593b62c6c0f74f603697856d8683bc26388065d31f26551c986d580c",
+  "continue_from": "outputs/reference-posture-1205/contact-blend/43.pt"
+}

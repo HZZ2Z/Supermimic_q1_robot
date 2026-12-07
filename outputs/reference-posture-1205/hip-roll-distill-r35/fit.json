@@ -1,0 +1,44 @@
+{
+  "parent_sha256": "27d1a4891064846958143f8f924900ff22fb266234b002ea4ff88c87713444b5",
+  "donor_sha256": "5f77f15d3ca1f8640755b88b4d2f7f6143972e6ffb0d2b5718b38626f04c575f",
+  "traces": {
+    "support-ankle-r26/eval-1030/nominal-01.npz": "22c6b3700a9917fb774edab07f3f1637f6f3cd0b4e7c36e6ba54b7f9516d482a",
+    "support-ankle-r26/eval-1030/straight.npz": "a0e26c91565c46a1834edd9e3396f9ac9f2e73f414631cde429e79424c26f7bf",
+    "support-ankle-r26/eval-1030/left_turn.npz": "cd39acf16700ca5224eb3cc3bd7f0b79c9a2b58e270dc1ff0d168660de9fba1b",
+    "support-ankle-r26/eval-1030/right_turn.npz": "e4800e7d76d05c3eed8dfd4831878d67c9c09a7cb5deccc1d48ff960296499bc",
+    "support-hip-roll-r34/eval-0/nominal-01.npz": "ea5290579c64bec5567adfce0363cdbe61ba8591b6fe2162ce45302ff7ee923a",
+    "support-hip-roll-r34/eval-0/straight.npz": "983e100cf641a8b5d0199a22b8f781bc592ec70acfd2e64df2fe776dc66c51f5",
+    "support-hip-roll-r34/eval-0/left_turn.npz": "8f9ccc41c5ae430355d963e3aba8f0e4a33e5721b96ba3b5b18cde20149a0401",
+    "support-hip-roll-r34/eval-0/right_turn.npz": "cdb0d58730223ad092ae61c45c84b341bf716540d679b360cf6747071928160e",
+    "slip-local-data-r19-653001/training-traces/nominal-01.npz": "b53ea62662b1a95367532bf12fb3bf7668b5740f3af8216579232cb1bca56bee",
+    "slip-local-data-r19-653001/training-traces/straight.npz": "d8fc3a61115e9eeaa09392c9de12edd8a0c8af0dbc8dbd24ed14442b7e061c18",
+    "slip-local-data-r19-653001/training-traces/left_turn.npz": "6abd2224331c735a0515e2f133f8f4847cb8e2a51b632550646c696e3405eb1c",
+    "slip-local-data-r19-653001/training-traces/right_turn.npz": "44dd3458151e65ce6e7ff8ef6ca9a75a7cbc1496dd6243623f66c3e7432173b8",
+    "slip-local-data-r19-653011/training-traces/nominal-01.npz": "7d193b6fc3ef6fe4a98648881876cb2ed1d56f5b1381fc5d11c3ed310c635ffa",
+    "slip-local-data-r19-653011/training-traces/straight.npz": "346273eb77f2d3fd38852703a29b2d239af2a9bbf92751723f68caaeb929d280",
+    "slip-local-data-r19-653011/training-traces/left_turn.npz": "fb2c40669dd85ca8521085465112536b83d5f805bd1aee9b451d2f4267076571",
+    "slip-local-data-r19-653011/training-traces/right_turn.npz": "ec63240cdb18063dda8601888f462680e5eba8dddd204bd7f91dac788f5474d9"
+  },
+  "leave_one_route_out": {
+    "nominal-01": {
+      "early_action_rms": 0.04006178382278449,
+      "later_baseline_rms": 0.03603719385255573,
+      "later_fit_rms": 0.04949289130200628
+    },
+    "straight": {
+      "early_action_rms": 0.03803257014251218,
+      "later_baseline_rms": 0.03863173025295121,
+      "later_fit_rms": 0.02748575001771575
+    },
+    "left_turn": {
+      "early_action_rms": 0.03695627226227855,
+      "later_baseline_rms": 0.049824936061960784,
+      "later_fit_rms": 0.043920290179392085
+    },
+    "right_turn": {
+      "early_action_rms": 0.041725816323631135,
+      "later_baseline_rms": 0.040237541214525975,
+      "later_fit_rms": 0.04186713755222038
+    }
+  }
+}

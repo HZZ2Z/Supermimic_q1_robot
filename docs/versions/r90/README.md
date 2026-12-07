@@ -1,25 +1,60 @@
-# R90 复评与模型来源
+# R90 submission and reproduction
 
-小组学生策略从随机初始化开始，经物理标签模仿和 PPO 训练得到基础策略。B-900 属于此前的训练阶段。后续姿态和步态控制继续使用自训模型。R90 在 R89 的摆动脚净空控制上加入经校准的脚踝阻尼，摆动相 0.010 秒、支撑相 0.005 秒。[直接父模型、校准记录哈希与参数](selection.json) · [冻结权重身份](../../../courses/pole-weaving/policies/r90/identity.json)
+**Submitted policy.** R90 is a frozen TorchScript student policy. Its official rollout result is **40/40, 15.0/15**, with 0 falls, 0 pole collisions, root XY RMSE 2.03 cm and endpoint error 3.00 cm. The original evaluator outputs are [evaluation.json](evaluation.json) and [evaluation.csv](evaluation.csv). The [English report section](report/pole-weaving-en.md), [video inserts](video/README.md) and [contribution draft](report/contribution-draft.md) are ready for the group to merge.
 
-R90 是用于推理的 TorchScript 导出物。基础训练入口用于重跑历史训练阶段。恢复优化时应选相应的自训父权重及校准记录。训练阶段与历史配置见[训练记录](../../../README-history.md)。
+## Checkpoint and evidence
 
-[R86 增益选择记录](calibration.json)。发布目录保留了[校准](training-source/ankle_calibrate.py)、[动作实现](training-source/ankle_damping.py)及[导出](training-source/export_ankle_selection.py)的原始代码快照。开发工作区 V1 的同名文件及其依赖位于 `experiments/reference-posture/`。复做校准需要当时的父权重、运动数据及仿真环境。
+The complete ancestry is documented by [checkpoint and record SHA-256](evidence/lineage.json), with [training logs](../../../logs/README.md), [compute estimates](../../../logs/r90-no-warmup/compute.csv) and [learning-curve data](../../../logs/r90-no-warmup/learning-curves.csv). In outline:
 
-## 教师统一入口复评
+1. Random C4 imitation from self-generated physics labels, followed by PPO-01–05 and the B-900 continuation. A-700 is the matched control.
+2. D1-125, H1-100 and the calibrated waist variant, followed by the causal hip preview fitted on the student's own trajectories. The archived intermediate records trace the natural-motion head, support fit and feedback calibrations.
+3. R89 directly supplies the parent policy for R90. R64 supplies the fitted support estimator. R86 used R78 and the same R64 fit to select the swing/stance gains on development seeds. The final exporter applies those gains to R89. The historical B2400 logs live separately under `logs/historical-warmup/b2400/`.
 
-在已配置项目环境的 Bash 中，从学生仓库根目录设置下列路径。课程仓库使用提交 `2fe66a5867559ad4799e2fab62c4d0431354c37a`，SuperMimic 子模块使用 `118338b19dcd14f768d1e7de5a48d04b78987688`。
+## Environment and official evaluation
+
+Use Linux x86-64 with Python 3.11.18 and the [pinned environment](requirements-lock.txt). Install from the student root with `python -m pip install -r docs/versions/r90/requirements-lock.txt`. The archived CUDA PyTorch wheel was used for CPU evaluation. GPU training also requires a compatible NVIDIA driver and CUDA runtime.
 
 ```bash
-STUDENT_POLICY_DIR="$PWD/courses/pole-weaving/policies/r90"
-Q1_COURSE_REPO=/path/to/master_project_q1_robot_soccer
-Q1_REPORT="$PWD/outputs/R90/course/evaluation.json"
-mkdir -p "$(dirname "$Q1_REPORT")"
-cd "$Q1_COURSE_REPO"
-export PYTHONPATH="$STUDENT_POLICY_DIR:$PWD/shared/supermimic:$PWD/courses/pole-weaving:$PWD/shared/q1-mujoco"
-OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -m course_evaluation --task pole-weaving \
-  --policy student_posture:load --checkpoint "$STUDENT_POLICY_DIR/policy.pt" \
-  --episodes 40 --device cpu --output "$Q1_REPORT"
+git clone https://github.com/MohismLab/master_project_q1_robot_soccer.git course-official
+git -C course-official checkout 2fe66a5867559ad4799e2fab62c4d0431354c37a
+git -C course-official submodule update --init 3rdparty/SuperMimic
+bash scripts/r90/evaluate.sh course-official /tmp/R90-course-rerun
+python scripts/r90/verify_release.py --official /tmp/R90-course-rerun/official
 ```
 
-[正式评估 JSON](evaluation.json) · [正式评估 CSV](evaluation.csv)。这份策略的头部和脚踝快抖较 R65 减轻，步频范围内仍能看到肩线和骨盆扭转。后续摆臂校准未通过预设滑移条件，最终采用 R90。
+The script requires the pinned course commit and SuperMimic submodule `118338b19dcd14f768d1e7de5a48d04b78987688`. It verifies the original policy ZIP, extracts into `unpacked_policy/` and calls the original `python -m course_evaluation` for all 40 seeds. The evaluator needs a writable SuperMimic motion cache. Use a short ASCII output path. The raw reports retain the evaluator's absolute paths as run metadata.
+
+## Training and final export
+
+Run the following commands from the repository root. Use a disposable checkout for commands that create or overwrite experiment outputs.
+
+```bash
+source scripts/r90/env.sh
+bash scripts/r90/train_base.sh --check
+python scripts/r90/check_data.py
+# Run manually on a CUDA training machine.
+bash scripts/r90/train_base.sh /tmp/R90-retrain-base
+python -m q1_supermimic.train --check
+python -m pole_task.training --config courses/pole-weaving/pole_task/config-gait-low-lr.json --preflight-only
+python -m pole_task.training --config courses/pole-weaving/pole_task/config-hip-yaw.json --preflight-only
+```
+
+The two gait configurations dispatch to their archived trainer snapshots and hash-check the specified parents. Omit `--preflight-only` to start one continuation from its archived parent. The B-900 training entry remains the default base continuation. The configurations and source logs contain the seeds, chosen updates and recorded selection criteria. C4 labels can be regenerated with the data-batch snapshot generators. `check_data.py` verifies the existing labels and their generator hashes. For posture-stage provenance see [the stage index](../../../experiments/reference-posture/README.md).
+
+```bash
+# The archived training.json allows exact resumption of the seven-gain calibration.
+python experiments/reference-posture/ankle_calibrate.py
+python experiments/reference-posture/export_ankle_selection.py
+```
+
+In a disposable checkout, move `outputs/reference-posture-1205/ankle-calibration-r86/training.json` to a separate scratch directory before starting the calibration to recompute all trials from scratch. The R90 exporter writes `outputs/reference-posture-1205/clearance-damping-r90/100-policy.pt`. The fresh export was checked against the original R90 for identical states, actions and references on the four development routes. TorchScript re-serialization can change the file digest. Use the original frozen ZIP for official evaluation and submission.
+
+The historical D1/H1 gait-helper hashes remain in the original identities. The archived run trainers, logs and parents match their recorded hashes. The available gait helper is a later snapshot and is linked for runnable continuation, so exact historical D1/H1 retraining is unverified.
+
+The earlier fixed-development waist calibration can be repackaged from its hash-matched original search record:
+
+~~~bash
+python experiments/posture-calibration/q1_make_calibrated.py \
+  outputs/pose-optimization-1205 logs/r90-no-warmup/hip-yaw-h1/best.pt \
+  /tmp/R90-rebuilt-cal125 fixed-dev
+~~~

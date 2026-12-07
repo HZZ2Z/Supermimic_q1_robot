@@ -1,0 +1,16 @@
+{
+  "seed": 20261131,
+  "selection": "largest endpoint error among 40 official episodes",
+  "weight_sha": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+  "frames": 676,
+  "seconds": 13.52,
+  "simulation_time": 13.5,
+  "initial_conditions": {
+    "base_case": "nominal-01",
+    "position_offset_xy_m": [
+      0.03691815239809354,
+      0.018453983718083117
+    ],
+    "yaw_offset_deg": 0.9005794369836986
+  }
+}

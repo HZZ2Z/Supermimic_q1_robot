@@ -16,6 +16,8 @@ import math
 from pathlib import Path
 import tomllib
 
+from q1_supermimic.profiles import SCRATCH_CHECKPOINT_FORMAT, checkpoint_format
+
 import torch
 from torch import Tensor, nn
 
@@ -62,10 +64,10 @@ class SourceRecipe:
 
     format: str
     source_revision: str
-    warmup_checkpoint_id: str
-    warmup_checkpoint_sha256: str
-    final_checkpoint_id: str
-    final_checkpoint_sha256: str
+    warmup_checkpoint_id: str | None
+    warmup_checkpoint_sha256: str | None
+    final_checkpoint_id: str | None
+    final_checkpoint_sha256: str | None
     stages: tuple[SourceStage, ...]
     model_optimizer: OptimizerSettings
     critic_optimizer: OptimizerSettings
@@ -234,6 +236,50 @@ def _source_train_config(artifact_paths: dict[str, str], artifact_id: str) -> di
     return train
 
 
+def _scratch_recipe(config: dict, revision: str) -> SourceRecipe:
+    for key in ("gait_updates", "total_updates", "batch_size", "imagination_horizon",
+                "model_batches", "critic_epochs", "critic_minibatches"):
+        if type(config[key]) is not int or config[key] < 1:
+            raise ValueError(f"{key} must be a positive integer")
+    if type(config["gait_segment_steps"]) is not int or config["gait_segment_steps"] < SOURCE_HISTORY_FRAMES:
+        raise ValueError("gait_segment_steps must fit at least one policy history")
+    for key in ("bounded_actions", "startup_sampling"):
+        if type(config.get(key, False)) is not bool:
+            raise ValueError(f"{key} must be boolean")
+    if config.get("startup_sampling") and (not config.get("bounded_actions") or config["batch_size"] % 4):
+        raise ValueError("Startup sampling needs bounded actions and a batch divisible by four")
+    pilot = config.get("pilot_updates", config["total_updates"])
+    if type(pilot) is not int or not 0 < pilot <= config["total_updates"]:
+        raise ValueError("Invalid pilot update limit")
+    gait = config["gait_updates"]
+    total = config["total_updates"]
+    if gait >= total:
+        raise ValueError("Scratch training needs both gait and course updates")
+    if config["batch_size"] % config["critic_minibatches"]:
+        raise ValueError("Scratch batch size must be divisible by critic_minibatches")
+
+    def adam(name, beta2):
+        rate = float(config[f"{name}_learning_rate"])
+        if not math.isfinite(rate) or rate <= 0:
+            raise ValueError(f"Invalid {name} learning rate")
+        return OptimizerSettings("adam", rate, (0.9, beta2), 1e-8, 0.0)
+
+    return SourceRecipe(
+        format=SCRATCH_CHECKPOINT_FORMAT, source_revision=revision,
+        warmup_checkpoint_id=None, warmup_checkpoint_sha256=None,
+        final_checkpoint_id=None, final_checkpoint_sha256=None,
+        stages=(SourceStage("gait", gait, 1, gait, True, False, False),
+                SourceStage("actor", total - gait, gait + 1, total, True, True, False)),
+        model_optimizer=adam("model", 0.999), critic_optimizer=adam("critic", 0.999),
+        actor_optimizer=adam("actor", 0.95), imagination_horizon=config["imagination_horizon"],
+        model_batch_size=config["batch_size"], policy_batch_size=config["batch_size"],
+        model_batches=config["model_batches"], critic_epochs=config["critic_epochs"],
+        critic_minibatches=config["critic_minibatches"], action_scale=0.5,
+        clean_policy_actions=True, modeled_action_delay=True,
+        learning_rate_period_updates=SOURCE_LEARNING_RATE_PERIOD, learning_rate_floor=SOURCE_LEARNING_RATE_FLOOR,
+    )
+
+
 def resolve_source_recipe(
     config_path: Path,
     *,
@@ -248,6 +294,9 @@ def resolve_source_recipe(
         else ROOT
     )
     config = json.loads(config_path.read_text())
+    if checkpoint_format(config) == SCRATCH_CHECKPOINT_FORMAT:
+        report = verify_source_manifest(project_path(config["source_manifest"]), purpose="runtime")
+        return _scratch_recipe(config, report["source_revision"])
     settings = config.get("source_training")
     if not isinstance(settings, dict):
         raise ValueError("Pole config must define a source_training recipe")
@@ -437,7 +486,7 @@ def freeze_pole_input_columns(
     if decoder is None or len(decoder) == 0 or not isinstance(decoder[0], nn.Linear):
         raise TypeError("Source actor decoder must begin with a linear layer")
     first = decoder[0]
-    latent = first.in_features - history * obs_dim
+    latent = first.in_features - history * obs_dim - getattr(actor, "arm_reference_inputs", 0)
     if latent != SOURCE_ACTOR_LATENT:
         raise ValueError(
             f"Source actor decoder expects {SOURCE_ACTOR_LATENT + history * obs_dim} "

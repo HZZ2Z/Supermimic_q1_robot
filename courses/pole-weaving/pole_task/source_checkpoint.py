@@ -18,7 +18,7 @@ from typing import Any
 import torch
 from torch import nn
 
-from .source import verify_source_manifest
+from .source import source_robot_xml, verify_source_manifest
 from .source_profile import SourcePoleRobot, build_source_models
 
 SOURCE_ACTOR_PARITY_TOLERANCE = 1e-6
@@ -44,6 +44,17 @@ class LoadedSourcePole:
     critic: nn.Module
     checkpoint: dict[str, Any]
     provenance: dict[str, Any]
+
+
+def random_source_pole(manifest_path: Path, *, bounded_actions: bool = False) -> LoadedSourcePole:
+    robot_xml = source_robot_xml(manifest_path)
+    robot = SourcePoleRobot(robot_xml)
+    actor, world, critic = build_source_models(robot)
+    if bounded_actions:
+        actor.enable_bounded_actions()
+    manifest = json.loads(manifest_path.read_text())
+    provenance = {"robot_xml_sha256": manifest["robot_contract"]["xml_sha256"]}
+    return LoadedSourcePole(robot, actor, world, critic, {}, provenance)
 
 
 def _validate_state_dict(

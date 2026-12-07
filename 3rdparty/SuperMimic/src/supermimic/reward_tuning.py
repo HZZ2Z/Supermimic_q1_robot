@@ -31,6 +31,8 @@ class RewardTuningCfg:
   arm_joint_weight: float = 0.0
   arm_pd_target_weight: float = 0.0
   arm_error_std: float = 0.8
+  arm_velocity_weight: float = 0.0
+  arm_velocity_scales: tuple[float, ...] = (0.5, 0.5, 0.5786871930245905, 0.9153563892378087)
   action_scale: float = 0.5
   body_orientation_std: float | None = None
   foot_slip_weight: float = 0.0
@@ -42,11 +44,17 @@ class RewardTuningCfg:
 
   def __post_init__(self) -> None:
     for weight in (
-      self.arm_joint_weight, self.arm_pd_target_weight,
+      self.arm_joint_weight, self.arm_pd_target_weight, self.arm_velocity_weight,
       self.foot_slip_weight, self.foot_landing_weight,
     ):
       if not math.isfinite(weight) or weight < 0:
         raise ValueError("Auxiliary reward weights must be finite and nonnegative")
+    if not isinstance(self.arm_velocity_scales, (tuple, list)) or len(self.arm_velocity_scales) != 4 or any(
+      isinstance(value, bool) or not isinstance(value, (int, float))
+      or not math.isfinite(value) or value <= 0 for value in self.arm_velocity_scales
+    ):
+      raise ValueError("Arm velocity scales require four finite positive values")
+    object.__setattr__(self, "arm_velocity_scales", tuple(self.arm_velocity_scales))
     for scale in (
       self.arm_error_std, self.action_scale, self.foot_slip_speed_std,
       self.foot_landing_speed_std, self.foot_contact_height, self.foot_landing_height,
@@ -62,6 +70,7 @@ class RewardTuningCfg:
   def enabled(self) -> bool:
     return (
       self.arm_joint_weight > 0
+      or self.arm_velocity_weight > 0
       or self.arm_pd_target_weight > 0
       or self.body_orientation_std is not None
       or self.foot_slip_weight > 0
@@ -81,6 +90,16 @@ def _arm_joint_indices(robot: Q1Robot) -> list[int]:
   if len(indices) != 8:
     raise ValueError("Expected Q1 V2's eight shoulder/elbow joints")
   return indices
+
+
+def arm_velocity_errors(robot: Q1Robot, state: Tensor, target: Tensor,
+                        tuning: RewardTuningCfg) -> Tensor:
+  """Signed, normalized joint-speed error, with explicit left/right order."""
+  roles = ("shoulder_pitch", "shoulder_roll", "shoulder_yaw", "elbow")
+  indices = [35 + robot.joint_names.index(f"{side}_{role}_joint")
+             for side in ("left", "right") for role in roles]
+  scale = state.new_tensor(tuning.arm_velocity_scales * 2)
+  return ((state[..., indices] - target[..., indices]) / scale).unflatten(-1, (2, 4))
 
 
 def reward_tuning_terms(
@@ -113,6 +132,11 @@ def reward_tuning_terms(
   if tuning.arm_joint_weight:
     error = (next_state[..., qindices] - target[..., qindices]) / tuning.arm_error_std
     terms["arm_joint_penalty"] = -tuning.arm_joint_weight * error.square().mean(-1)
+  if tuning.arm_velocity_weight:
+    error = arm_velocity_errors(robot, next_state, target, tuning)
+    sides = (2 * ((1 + error.square()).sqrt() - 1)).mean(-1)
+    cost = 0.5 * sides.mean(-1) + 0.5 * sides.amax(-1)
+    terms["arm_velocity_penalty"] = -tuning.arm_velocity_weight * cost
   if tuning.arm_pd_target_weight:
     zero = robot.default_q[indices]
     if context is not None:

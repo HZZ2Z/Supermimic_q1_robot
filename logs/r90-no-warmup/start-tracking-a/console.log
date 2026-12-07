@@ -1,0 +1,13 @@
+[motion-cache] decoding 4 clips, 1473 frames into shared CPU storage
+[motion-cache] 4/4 clips
+0 {'nominal-01': 675, 'straight': 198, 'left_turn': 298, 'right_turn': 298} {} offset routes 5/8
+100 {'nominal-01': 211, 'straight': 198, 'left_turn': 279, 'right_turn': 298} {'mean_reward': 1.5829482078552246, 'terminations': 20} offset routes 2/8
+200 {'nominal-01': 675, 'straight': 161, 'left_turn': 291, 'right_turn': 298} {'mean_reward': 1.6065614223480225, 'terminations': 16} offset routes 7/8
+300 {'nominal-01': 675, 'straight': 198, 'left_turn': 193, 'right_turn': 288} {'mean_reward': 1.6202048063278198, 'terminations': 8} offset routes 6/8
+400 {'nominal-01': 675, 'straight': 198, 'left_turn': 298, 'right_turn': 291} {'mean_reward': 1.660770297050476, 'terminations': 14} offset routes 8/8
+500 {'nominal-01': 675, 'straight': 198, 'left_turn': 278, 'right_turn': 298} {'mean_reward': 1.7182772159576416, 'terminations': 18} offset routes 8/8
+600 {'nominal-01': 675, 'straight': 198, 'left_turn': 286, 'right_turn': 298} {'mean_reward': 1.7376222610473633, 'terminations': 10} offset routes 8/8
+700 {'nominal-01': 675, 'straight': 198, 'left_turn': 298, 'right_turn': 298} {'mean_reward': 1.7616889476776123, 'terminations': 7} offset routes 8/8
+800 {'nominal-01': 675, 'straight': 198, 'left_turn': 288, 'right_turn': 298} {'mean_reward': 1.6966066360473633, 'terminations': 13} offset routes 8/8
+900 {'nominal-01': 675, 'straight': 198, 'left_turn': 294, 'right_turn': 298} {'mean_reward': 1.6960471868515015, 'terminations': 12} offset routes 8/8
+1000 {'nominal-01': 675, 'straight': 198, 'left_turn': 298, 'right_turn': 189} {'mean_reward': 1.7673304080963135, 'terminations': 10} offset routes 8/8

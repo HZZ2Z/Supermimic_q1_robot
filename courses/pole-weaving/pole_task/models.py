@@ -37,14 +37,50 @@ class SourcePoleActor(MotionPolicy):
             raise ValueError(f"Source pole actor requires 78 observation values, got {robot.obs_dim}")
         super().__init__(robot, hidden=SOURCE_ACTOR_HIDDEN, activation="silu")
         self.obs_scale = torch.cat((self.obs_scale, self.obs_scale.new_ones(6)))
-
+        self.arm_reference_inputs = 0
 
     def enable_bounded_actions(self):
+        # A persistent marker prevents older loaders from silently running the raw decoder.
         self.register_buffer("action_bound", torch.ones(()))
 
-    def decode(self, history, encoding):
-        action = super().decode(history, encoding)
-        return action.tanh() if hasattr(self, "action_bound") else action
+    def enable_arm_reference(self, robot, scales) -> None:
+        """Append two reference-velocity frames without changing the warmup policy."""
+        if self.arm_reference_inputs:
+            raise ValueError("Arm reference inputs are already enabled")
+        first = self.decoder[0]
+        # Preserve both the original columns and the sampling RNG sequence.
+        with torch.random.fork_rng(devices=[]):
+            expanded = nn.Linear(first.in_features + 16, first.out_features)
+        expanded = expanded.to(device=first.weight.device, dtype=first.weight.dtype)
+        with torch.no_grad():
+            expanded.weight.zero_()
+            expanded.weight[:, :first.in_features].copy_(first.weight)
+            expanded.bias.copy_(first.bias)
+        self.decoder[0] = expanded
+        roles = ("shoulder_pitch", "shoulder_roll", "shoulder_yaw", "elbow")
+        indices = [35 + robot.joint_names.index(f"{side}_{role}_joint")
+                   for side in ("left", "right") for role in roles]
+        self.register_buffer("arm_reference_indices", torch.tensor(indices, device=first.weight.device))
+        self.register_buffer("arm_reference_scale", first.weight.new_tensor(tuple(scales) * 2))
+        self.arm_reference_inputs = 16
+
+    def encode_goal(self, goal: Tensor) -> Tensor:
+        encoding = super().encode_goal(goal)
+        if not self.arm_reference_inputs:
+            return encoding
+        reference = goal.reshape(*goal.shape[:-1], 10, 57)
+        # Source goal joint velocities are divided by ten; recover rad/s first.
+        speed = reference[..., [0, 5], :][..., self.arm_reference_indices] * 10
+        return torch.cat((encoding, (speed / self.arm_reference_scale).flatten(-2)), -1)
+
+    def decode(self, history: Tensor, encoding: Tensor) -> Tensor:
+        if self.arm_reference_inputs:
+            raw = self.decoder(torch.cat((
+                encoding[..., :32], (history / self.obs_scale).flatten(1), encoding[..., 32:]
+            ), -1))
+        else:
+            raw = super().decode(history, encoding)
+        return raw.tanh() if hasattr(self, "action_bound") else raw
 
 
 class SourcePoleWorldModel(WorldModel):

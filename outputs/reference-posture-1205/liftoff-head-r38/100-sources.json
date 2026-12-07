@@ -1,0 +1,9 @@
+{
+  "parent_sha256": "4574bd848b2137fcb408b5a8c6f7b2f2413aeb4eeaa596905644fa629db516ed",
+  "training_events_sha256": {
+    "liftoff-labels-r37": "e02bef53dca96691e1d643b06c93d55510325c53046501a5e241c4a3d394e2e7",
+    "liftoff-offset-753101": "8533613b63e0445e0dcb2b222350cbf8757f36cac1c3aa242635ed0744040ced",
+    "liftoff-offset-753111": "a253a0240bba9a29c833de68133cf535a9d9b29299d63e25f679fc177f6a4562"
+  },
+  "fraction": 1.0
+}

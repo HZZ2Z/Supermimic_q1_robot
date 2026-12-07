@@ -1,0 +1,95 @@
+{
+  "source": {
+    "policy": "f0c09a40cee6414eeee61c4b3c21e819490b11a011cffb468b5ac94028bb0834",
+    "head": "a04183d5950db8c9677064febe6bd87724b93696f127ce0e84af2e78f51eb863",
+    "script": "e28795ce92704c9cb8f43f116bd64b625603e611e2f4bc2b6c36bb761c2c6977",
+    "features": "46904d8cc6bbc459c167c551ac64302141bb10b3684bdbd8a7d851438dd11c71",
+    "first_seed": 887001,
+    "train_starts": 8,
+    "calibration_starts": 2,
+    "test_starts": 4
+  },
+  "thresholds": {
+    "balanced": 0.63,
+    "target_precision_70": 0.56
+  },
+  "calibration": {
+    "balanced": {
+      "precision": 0.753125,
+      "recall": 0.8844036697247707,
+      "predicted": 640,
+      "actual": 545,
+      "hits": 482
+    },
+    "target_precision_70": {
+      "precision": 0.7015130674002751,
+      "recall": 0.9357798165137615,
+      "predicted": 727,
+      "actual": 545,
+      "hits": 510
+    }
+  },
+  "test": {
+    "balanced": {
+      "nominal-01": {
+        "precision": 0.7668621700879765,
+        "recall": 0.8955479452054794,
+        "predicted": 682,
+        "actual": 584,
+        "hits": 523
+      },
+      "straight": {
+        "precision": 0.6967741935483871,
+        "recall": 0.8181818181818182,
+        "predicted": 155,
+        "actual": 132,
+        "hits": 108
+      },
+      "left_turn": {
+        "precision": 0.821256038647343,
+        "recall": 0.8018867924528302,
+        "predicted": 207,
+        "actual": 212,
+        "hits": 170
+      },
+      "right_turn": {
+        "precision": 0.6885964912280702,
+        "recall": 0.7548076923076923,
+        "predicted": 228,
+        "actual": 208,
+        "hits": 157
+      }
+    },
+    "target_precision_70": {
+      "nominal-01": {
+        "precision": 0.7150395778364116,
+        "recall": 0.928082191780822,
+        "predicted": 758,
+        "actual": 584,
+        "hits": 542
+      },
+      "straight": {
+        "precision": 0.6745562130177515,
+        "recall": 0.8636363636363636,
+        "predicted": 169,
+        "actual": 132,
+        "hits": 114
+      },
+      "left_turn": {
+        "precision": 0.7787610619469026,
+        "recall": 0.8301886792452831,
+        "predicted": 226,
+        "actual": 212,
+        "hits": 176
+      },
+      "right_turn": {
+        "precision": 0.6466165413533834,
+        "recall": 0.8269230769230769,
+        "predicted": 266,
+        "actual": 208,
+        "hits": 172
+      }
+    }
+  },
+  "sha256": "d953d401b0de724bb0f3ebf1770aa780c4bdc4fe2e46b73d500ff2201c536273"
+}

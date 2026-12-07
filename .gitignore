@@ -1,8 +1,6 @@
 # Local runs, weights and diagnostic output
 /logs/*
 !/logs/README.md
-!/logs/q1-pole-weaving/
-/logs/q1-pole-weaving/*
 outputs/
 版本记录/
 wandb/

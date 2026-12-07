@@ -1,0 +1,16 @@
+{
+  "source_sha256": "165e6d853f3934d0fb2ec0b49fc904895d310d872eafec9938efac167ded8967",
+  "base_sha256": "8d15ec42984324eaf2855b3f05f004ed4ea3afbb0def508afbea9236263a80e4",
+  "policy_sha256": "a4e02435ee85dbe0adc848fa69e0792a3edfe857db65fd4e9a7035243590b112",
+  "public_inputs": [
+    [
+      1,
+      10,
+      78
+    ],
+    [
+      1,
+      570
+    ]
+  ]
+}

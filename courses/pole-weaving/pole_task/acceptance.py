@@ -12,6 +12,7 @@ from .inference import DEFAULT_CHECKPOINT, load_pole_actor
 from .source_playback import load_course_bundle
 from .source_runtime import evaluate_source_cases, run_source_episode, configured_reward_tuning
 from .source_training import evaluation_cases_for, source_acceptance
+from supermimic.reward_tuning import RewardTuningCfg
 
 DEFAULT_TRIALS = 20
 
@@ -68,7 +69,8 @@ def run_nominal_trials(
             device=device,
             observation_noise=False,
             action_noise=0.0,
-            reward_tuning=configured_reward_tuning(config),
+            reward_tuning=RewardTuningCfg(**config["checkpoint_reward_tuning"])
+            if "checkpoint_reward_tuning" in config else configured_reward_tuning(config),
         )
         row = {
             **episode.result,
@@ -103,6 +105,8 @@ def full_acceptance(
         device=device,
         seed=seed,
         config=config,
+        reward_tuning=RewardTuningCfg(**config["checkpoint_reward_tuning"])
+        if "checkpoint_reward_tuning" in config else configured_reward_tuning(config),
     )
     nominal = next(case for case in ordered if case.case_id == "nominal-01")
     trial_rows = run_nominal_trials(
@@ -145,6 +149,8 @@ def main(argv=None):
         device=args.device,
     )
     config = {**config, "foot_slip_weight": identity.get("reward_tuning", {}).get("foot_slip_weight", 0.05)}
+    if "reward_tuning" in identity:
+        config["checkpoint_reward_tuning"] = identity["reward_tuning"]
     result = {
         "checkpoint": identity,
         "seed": args.seed,

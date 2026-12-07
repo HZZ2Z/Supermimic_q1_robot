@@ -1,0 +1,53 @@
+{
+  "initialization": "random",
+  "bounded_actions": true,
+  "startup_sampling": true,
+  "pilot_updates": 1000,
+  "source_manifest": "courses/pole-weaving/pole_task/source_manifest.json",
+  "manifest": "courses/pole-weaving/pole_task/data/manifest.json",
+  "output_root": "logs/q1-pole-weaving-scratch",
+  "device": "cuda:0",
+  "gpu_min_free_gb": 4,
+  "seed": 20261103,
+  "gait_updates": 500,
+  "gait_segment_steps": 64,
+  "total_updates": 2500,
+  "actor_learning_rate": 0.0001,
+  "model_learning_rate": 0.0001,
+  "critic_learning_rate": 0.0001,
+  "batch_size": 128,
+  "imagination_horizon": 16,
+  "model_batches": 10,
+  "critic_epochs": 5,
+  "critic_minibatches": 4,
+  "max_environment_steps": 2000000,
+  "collection_episodes": 4,
+  "retention_collection_episodes": 2,
+  "evaluation_interval": 25,
+  "actor_collection_interval": 25,
+  "actor_checkpoint_interval": 50,
+  "training_case_ids": [
+    "nominal-01",
+    "straight",
+    "left_turn",
+    "right_turn"
+  ],
+  "evaluation_case_ids": [],
+  "retention_case_ids": [
+    "straight",
+    "left_turn",
+    "right_turn"
+  ],
+  "action_noise": 0.03,
+  "actor_start_sampling": "stratified_4",
+  "foot_slip_weight": 0.05,
+  "training_method": "self_trained_imitation_then_ppo",
+  "standardize_tracking_inputs": true,
+  "student_architecture": "tracking_residual_v1",
+  "dataset_reports": {
+    "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v1": "d3e41ec2d40495b581eb0de58789d9dafd64163b35475c8f3f78deef7f6b1cdc",
+    "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v2": "674551867aab23e1fbbca917a69e0b55bb683d2c9bed3b5bc229e7692fe55d46",
+    "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v3": "4861c18c80ae5b171e12dd422e70f89bb5e93c016103ea128343345ae21cb5fc",
+    "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v4": "ce5dcad0ca83eafa8b197eb29292071f03606d011738bfee9b3814d2ee47cc9e"
+  }
+}

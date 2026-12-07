@@ -1,0 +1,13 @@
+{
+  "source": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/waist-rate-r15/10.pt",
+  "source_sha256": "7552c07f50511488b5456d46c75622b9540af9352f35321f990f2a3b3ee4e18c",
+  "support_sha256": "1d1dbd6f0dc176d9ee429098421c6a600b486a2bf9439e2d23aee2819f0c8e83",
+  "gains": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

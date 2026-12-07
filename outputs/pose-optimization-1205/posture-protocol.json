@@ -1,0 +1,38 @@
+{
+  "parent_sha256": "4d7fc70afe4dc548eec8df8febedea3138df2be75b837b116eb52a183b4d1c3b",
+  "baseline": {
+    "torso_error": 7.320021171429369,
+    "torso_spans": [
+      22.42415517530333,
+      21.178839121907405
+    ],
+    "pelvis_spans": [
+      12.664321908058145,
+      12.204953213223938
+    ],
+    "hip_errors": [
+      66.98088780514641,
+      62.56940278938293
+    ],
+    "turn_pelvis_spans": [
+      12.503033136798479,
+      15.578221285036033
+    ],
+    "turn_torso_spans": [
+      25.124868329100206,
+      26.180129950676108
+    ],
+    "slip_mean": 0.04489244171366745,
+    "slip_fraction": 0.11826262736800239
+  },
+  "guard": {
+    "pelvis_spans": [
+      13.635294619567642,
+      12.596669745341597
+    ],
+    "slip_mean": 0.048296844412205615,
+    "slip_fraction": 0.12467005057424102
+  },
+  "course_final": "same five including eval-01 + fixed course 40; candidate locked from development results only",
+  "development": "four complete cases; eight offset successes; torso span at least 5 percent below H100 on both routes and mean torso roll error lower across four; no increase beyond historical B900 pelvis/slip guards; signed hip tracking errors no more than 5 percent above H100 on either development route"
+}

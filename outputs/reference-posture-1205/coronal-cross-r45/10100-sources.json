@@ -1,0 +1,8 @@
+{
+  "sources": {
+    "coronal-search-r42/100.pt": "21d20670b50e38a331b2f7d4ab11986402c11e55624e7158d5e43a65c07802bb",
+    "pelvis-ppo-r41-3.2/750150.pt": "56913a3dabe94a8edd8a9fb5180b36698e8d4857ded5eacdf955cc7b2cd13da0"
+  },
+  "head_toward_r41": 0.0,
+  "controller_toward_r41": 1.0
+}

@@ -1,0 +1,199 @@
+{
+  "lock": {
+    "gain": 0.45,
+    "phase": null,
+    "preview": true,
+    "radius": null,
+    "horizon": null,
+    "sha256": "8d15ec42984324eaf2855b3f05f004ed4ea3afbb0def508afbea9236263a80e4",
+    "parent_sha256": "7aade30cc808f412247b17c3388ee96003cf3034d64736db778ed99efb776635"
+  },
+  "official": {
+    "diagnostic_means": {
+      "endpoint_distance_m": 0.004032098052241509,
+      "poles_correctly_passed": 3.0,
+      "root_xy_rmse_m": 0.012625139153214438
+    },
+    "episodes": 40,
+    "event_counts": {
+      "fall": 0,
+      "pole_collision": 0
+    },
+    "failure_causes": {},
+    "mean_progress": 1.0,
+    "mean_successful_completion_time_s": 13.5,
+    "success_rate": 1.0,
+    "success_rate_ci95_wilson": [
+      0.9123783988027135,
+      1.0
+    ],
+    "successes": 40,
+    "successful_completion_time_count": 40
+  },
+  "course_score": 15.0,
+  "independent": {
+    "n": 24,
+    "parent": 24,
+    "candidate": 24,
+    "only_parent": [],
+    "only_candidate": [],
+    "parent_xy_cm": 1.3013513891956359,
+    "candidate_xy_cm": 1.2755667197740814
+  },
+  "motion": {
+    "parent": {
+      "straight": {
+        "roll_deg": 19.28466999066866,
+        "shoulder_span_cm": 5.740770958405022,
+        "head_rel_pelvis_span_cm": 12.566731323472467,
+        "head_rel_path_span_cm": 14.420209902055465,
+        "highpass4_rms": [
+          0.5357771772847679,
+          0.15882554757176384,
+          0.25443862057509803,
+          0.16798737371951591
+        ],
+        "highpass6_rms": [
+          0.1703543366425898,
+          0.05087253534380657,
+          0.06738009704093852,
+          0.04430937161196996
+        ],
+        "hf_rate_error_deg_s": 16.251132313868972
+      },
+      "nominal-01": {
+        "roll_deg": 20.325519862259576,
+        "shoulder_span_cm": 6.1013853900965085,
+        "head_rel_pelvis_span_cm": 13.222786537789386,
+        "head_rel_path_span_cm": 14.183966656311572,
+        "highpass4_rms": [
+          0.5297270999219659,
+          0.15584587100613395,
+          0.2338979183827562,
+          0.15683705065299475
+        ],
+        "highpass6_rms": [
+          0.13099077721656013,
+          0.038873114319069056,
+          0.051940384737336774,
+          0.037942666040347434
+        ],
+        "hf_rate_error_deg_s": 17.795824435780887
+      }
+    },
+    "candidate": {
+      "straight": {
+        "roll_deg": 18.817792920180953,
+        "shoulder_span_cm": 5.607250080348557,
+        "head_rel_pelvis_span_cm": 12.49095003131778,
+        "head_rel_path_span_cm": 13.859640574915705,
+        "highpass4_rms": [
+          0.5093647487168907,
+          0.15089088545125173,
+          0.2389003497830091,
+          0.1583922476484673
+        ],
+        "highpass6_rms": [
+          0.16002253012660442,
+          0.047810544095301485,
+          0.06075600507282826,
+          0.04216599446998033
+        ],
+        "hf_rate_error_deg_s": 15.149881735999593
+      },
+      "nominal-01": {
+        "roll_deg": 20.691485628339546,
+        "shoulder_span_cm": 6.18105383554472,
+        "head_rel_pelvis_span_cm": 13.242401151058328,
+        "head_rel_path_span_cm": 14.791700106322619,
+        "highpass4_rms": [
+          0.46398746996541856,
+          0.13607541239844848,
+          0.19534113618282956,
+          0.13716178415467525
+        ],
+        "highpass6_rms": [
+          0.1202080234403267,
+          0.035557978227534814,
+          0.04410692909987093,
+          0.034274219715821466
+        ],
+        "hf_rate_error_deg_s": 16.35940474453978
+      }
+    }
+  },
+  "fixed_pass": true,
+  "prior_posture_guard": true,
+  "fresh": {
+    "nominal-01": {
+      "n": 24,
+      "parent": 24,
+      "candidate": 23,
+      "only_parent": [
+        975414
+      ],
+      "only_candidate": [],
+      "parent_xy_cm": 1.3164291223046527,
+      "candidate_xy_cm": 1.2750139740936222
+    },
+    "left_turn": {
+      "n": 12,
+      "parent": 9,
+      "candidate": 11,
+      "only_parent": [
+        975409
+      ],
+      "only_candidate": [
+        975401,
+        975404,
+        975411
+      ],
+      "parent_xy_cm": 2.77566312885862,
+      "candidate_xy_cm": 2.5837605094494376
+    },
+    "right_turn": {
+      "n": 12,
+      "parent": 10,
+      "candidate": 10,
+      "only_parent": [],
+      "only_candidate": [],
+      "parent_xy_cm": 2.350240687496288,
+      "candidate_xy_cm": 2.4438273502778265
+    }
+  },
+  "comparison": {
+    "parent": {
+      "mean_loaded_slip": 0.043254020802856306,
+      "mean_slip_fraction": 0.11879591729215186,
+      "mean_torso_roll_rmse": 6.2924929169000094,
+      "left_steps": 298,
+      "per_case_xy_cm": {
+        "nominal-01": 1.1622241275159682,
+        "straight": 1.347811185757605,
+        "left_turn": 1.5411209346164567,
+        "right_turn": 1.885451106736763,
+        "eval-01": 1.0953903546453645
+      }
+    },
+    "candidate": {
+      "mean_loaded_slip": 0.04440296119811015,
+      "mean_slip_fraction": 0.11736906388021881,
+      "mean_torso_roll_rmse": 6.414096412544838,
+      "left_steps": 298,
+      "per_case_xy_cm": {
+        "nominal-01": 1.2376395461399683,
+        "straight": 1.4433381358526576,
+        "left_turn": 2.7482031758324665,
+        "right_turn": 3.1222928536677523,
+        "eval-01": 1.240187654209493
+      }
+    }
+  },
+  "dev_probe": {
+    "dev8": 8,
+    "dev16": 16
+  },
+  "course_score_parent": 15.0,
+  "surface_test_conditions": "MuJoCo, nominal registered physics, originating cal125 model unchanged",
+  "acceptance": true
+}

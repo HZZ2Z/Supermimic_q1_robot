@@ -1,0 +1,57 @@
+{
+  "format": "supermimic_pole_weaving_scratch_v1",
+  "profile": "pole-weaving",
+  "training_method": "self_trained_imitation_then_ppo",
+  "initialization": "random",
+  "seed": 20261103,
+  "data_split": {
+    "train": [
+      "nominal-01",
+      "straight",
+      "left_turn",
+      "right_turn"
+    ],
+    "held_out": []
+  },
+  "dataset_reports": {
+    "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v1": "d3e41ec2d40495b581eb0de58789d9dafd64163b35475c8f3f78deef7f6b1cdc",
+    "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v2": "674551867aab23e1fbbca917a69e0b55bb683d2c9bed3b5bc229e7692fe55d46",
+    "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v3": "4861c18c80ae5b171e12dd422e70f89bb5e93c016103ea128343345ae21cb5fc",
+    "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v4": "ce5dcad0ca83eafa8b197eb29292071f03606d011738bfee9b3814d2ee47cc9e"
+  },
+  "source_warmup_checkpoint_path": null,
+  "source_warmup_checkpoint_sha256": null,
+  "source_final_checkpoint_loaded": false,
+  "source_revision": "e023c3147e5c20af17f329e0b467538f627a27cb",
+  "robot_xml_sha256": "d9442f0de18071b100d927e310bc58b04e7be305fea8f126893b2700e8c4bd3b",
+  "data_manifest_sha256": "e4b532f4ff6d34a21eb39d87492d0034b6b15f72164c1f6225ff16ea1c780b48",
+  "code_sha256": "e72ed1cb8fb0dae28ebacdc4651131a06a83b2a51c9b6234aed4357d5bb6974c",
+  "selected_label_sources": {
+    "nominal-01": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v4",
+    "straight": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v2",
+    "left_turn": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v4",
+    "right_turn": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v2"
+  },
+  "usable_decisions_by_case": {
+    "nominal-01": 1350,
+    "straight": 496,
+    "left_turn": 597,
+    "right_turn": 746
+  },
+  "checkpoint_format": "supermimic_pole_weaving_scratch_v1",
+  "source_manifest": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/courses/pole-weaving/pole_task/source_manifest.json",
+  "source_verified_artifacts": [
+    "warmup_config",
+    "actor_config",
+    "robot_xml",
+    "course_catalog",
+    "course_geometry"
+  ],
+  "parent": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/logs/q1-pole-weaving-scratch/physics-ppo-01/best.pt",
+  "parent_sha256": "4f6754a54b3c879c21ed0cd99c963b6ac3db359aa4f5711c38a6c339dacfb9b3",
+  "training_simulator": "MuJoCo native bounded PD",
+  "envs": 64,
+  "actor_lr": 7e-05,
+  "exploration_std": 0.14,
+  "critic_only_updates": 30
+}

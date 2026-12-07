@@ -1,0 +1,10 @@
+{
+  "parent_sha256": "a04183d5950db8c9677064febe6bd87724b93696f127ce0e84af2e78f51eb863",
+  "initial": 0.0,
+  "floor": 0.0,
+  "hold": 0,
+  "fade": 10,
+  "registration_frames": 50,
+  "fraction": 1.0,
+  "trained_without_teacher_warmup": true
+}

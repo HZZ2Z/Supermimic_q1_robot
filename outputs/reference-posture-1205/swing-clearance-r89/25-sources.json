@@ -1,0 +1,12 @@
+{
+  "policy_sha": "2742416f9847405326da0dfceedb0f65e4d2127035dec52abe5a1dd4d780e2f2",
+  "parent_sha": "3bcafbd7f76ec73b9a457c0c5da83aa29f099b840b312af0e5fdae431558d37c",
+  "predictor_sha": "d953d401b0de724bb0f3ebf1770aa780c4bdc4fe2e46b73d500ff2201c536273",
+  "threshold": 0.7999999999999999,
+  "signed_amplitude": 0.25,
+  "max_support_at_trigger": 0.125,
+  "reference_velocity_correction": false,
+  "relative_swing_clearance": true,
+  "throughout_unloaded_swing": true,
+  "observed_velocity_correction": false
+}

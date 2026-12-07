@@ -1,16 +1,7 @@
-# V1训练日志
+# Training logs and provenance
 
-保留A/B两组各三段训练，日志直接位于q1-pole-weaving下。
+**R90 is the submitted, independently trained no-warmup pole-weaving policy.** Its original development records, configuration snapshots, and selected checkpoints are under [r90-no-warmup/](r90-no-warmup/). Its training did not initialize from course warmup or teacher/demonstration weights, load them to generate labels, or use teacher-model trajectories.
 
-|运行|阶段|最后更新|
-|---|---|---:|
-|A-to1000|均匀采样warmup，OOM中断|1000|
-|A-from1000-to2200|恢复warmup并训练Actor|2200|
-|A2200_2600|计划2600，实际提前停止|2500|
-|B-stratified-to1000|warmup|1000|
-|B-stratified-from1000-to2200|恢复warmup，Actor四段采样|2200|
-|B2200_2500|Actor续训，best为2400|2500|
+**B2400 used course warmup weights and is historical only.** Its legacy experiment logs are physically segregated under [historical-warmup/b2400/](historical-warmup/b2400/). The original log contents and configuration paths are retained as evidence. B2400 is outside the R90 ancestry.
 
-metrics.jsonl为训练内评估与loss；collection.jsonl为回合起止帧和有效窗口。二者保持原始内容。config为运行快照，identity中的个人主目录和外部源绝对路径已替换，原哈希保留；不要把脱敏identity用于恢复校验。路径迁移不改写历史来源编号。中断运行缺少stop_reason.json是原始状态，不补造结束记录。
-
-模型权重、MuJoCo XML、参考动作缓存不上传。日志中的Infinity表示尚无合格best_score；分组指标null通常表示该分组没有样本，不等于训练NaN。CPU复评见docs/versions/V1-evaluation.json，不与训练GPU结果混用。
+The [R90 lineage and artifact hashes](../docs/versions/r90/evidence/lineage.json) follow the policies and calibrated components by SHA-256. The [training curves](r90-no-warmup/learning-curves.csv) and [compute records](r90-no-warmup/compute.csv) were derived from the original JSONL, with blank cells for unavailable measurements.

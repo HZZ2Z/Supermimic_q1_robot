@@ -1,0 +1,26 @@
+{
+  "parent_sha256": "4574bd848b2137fcb408b5a8c6f7b2f2413aeb4eeaa596905644fa629db516ed",
+  "training": {
+    "pelvis-labels-r39": "1c432838c8208f1af78f5dde6b46ec9c0414078025faa26e6b014ad2d28091f9",
+    "pelvis-labels-753101": "b0db347e7941c787e4f637a3afdf3979c4c0b88dfb50c0a79ded97f8c4b87ce2",
+    "pelvis-labels-753111": "b8bffbfd713e0b33e7e42a3e08d900cfa3e10ba07a346b3353d6568bb043f9cd"
+  },
+  "leave_one_route_out": {
+    "nominal-01": {
+      "baseline_rms": 0.029270982449071208,
+      "test_rms": 0.02635902917447229
+    },
+    "straight": {
+      "baseline_rms": 0.028966338979229827,
+      "test_rms": 0.025555326360759155
+    },
+    "left_turn": {
+      "baseline_rms": 0.02753361320861901,
+      "test_rms": 0.024627427054417665
+    },
+    "right_turn": {
+      "baseline_rms": 0.029650593363061205,
+      "test_rms": 0.02672272619611701
+    }
+  }
+}

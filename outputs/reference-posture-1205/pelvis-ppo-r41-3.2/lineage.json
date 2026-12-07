@@ -1,0 +1,32 @@
+{
+  "parent": "8d15ec42984324eaf2855b3f05f004ed4ea3afbb0def508afbea9236263a80e4",
+  "training_cases": [
+    "nominal-01",
+    "straight",
+    "left_turn",
+    "right_turn"
+  ],
+  "updates": 150,
+  "seed": 512052,
+  "actor_lr": 1.0625e-05,
+  "roll_weight": 3.2,
+  "pose_weight": 16.0,
+  "anchor_weight": 0.0,
+  "landing_weight": 0.5,
+  "landing_time": "impact",
+  "hf_weight": 0.0,
+  "landing_starts": 0.0,
+  "start_height_weight": 0.0,
+  "support_pose_weight": 0.4,
+  "last_layer_only": true,
+  "tracking": true,
+  "recovery": true,
+  "impact": true,
+  "slip_speed_weight": 1.0,
+  "reload_weight": 0.0,
+  "solver_contacts": true,
+  "solver_speed": true,
+  "touchdown_weight": 0.0,
+  "initial_head": "1395d2e9cd3cfcf3988a815484f818f57a69373dd413f1d8cf513ed6f883b74c",
+  "continue_from": "outputs/reference-posture-1205/pelvis-coronal-r40/100.pt"
+}

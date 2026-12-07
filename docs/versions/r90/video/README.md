@@ -1,0 +1,9 @@
+# Pole-weaving video inserts
+
+- **Full R90 replay** is the complete, uninterrupted R90 nominal-01 episode at 1.0×. It shows the largest endpoint error in the official R90 set. The embedded labels identify the task, seed, checkpoint, speed and per-episode metrics.
+- **PPO-05-seed-20261104-fall.mp4** is a team-trained baseline failure replay at 1.0×. The official start and first fall at step 79 match the archived PPO-05 result.
+- **official-40-summary.mp4** is the four-second aggregate results card. **official-40-summary.png** is its still image. Values come directly from the fresh official R90 run.
+
+Insert these separately into the group video. Keep the full R90 episode continuous and preserve the case and speed labels.
+
+In the repository, the [full R90 replay](../../../assets/demos/r90.mp4) is under the demo assets.

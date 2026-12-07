@@ -1,0 +1,38 @@
+{
+  "sha256": "a7403c5372281afd4dc2be6db5195cd7a6edcfb56cf9b613c717eb1b05019ed7",
+  "parent_sha256": "8d15ec42984324eaf2855b3f05f004ed4ea3afbb0def508afbea9236263a80e4",
+  "dev": {
+    "name": "landing-support-r78/eval-2",
+    "steps": [
+      675,
+      198,
+      298,
+      298
+    ],
+    "historical": true,
+    "form": true,
+    "legs": [
+      4.59,
+      4.89,
+      5.54,
+      5.74
+    ],
+    "pelvis": [
+      10.35,
+      9.85
+    ],
+    "slip": 0.0399,
+    "fraction": 0.0851
+  },
+  "development_starts": 24,
+  "adapter_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+  "training_sources": {
+    "policy_sha": "a7403c5372281afd4dc2be6db5195cd7a6edcfb56cf9b613c717eb1b05019ed7",
+    "parent_sha": "3bcafbd7f76ec73b9a457c0c5da83aa29f099b840b312af0e5fdae431558d37c",
+    "predictor_sha": "d953d401b0de724bb0f3ebf1770aa780c4bdc4fe2e46b73d500ff2201c536273",
+    "threshold": 0.7999999999999999,
+    "signed_amplitude": -0.015,
+    "max_support_at_trigger": 0.125
+  },
+  "upstream_revision": "2fe66a5867559ad4799e2fab62c4d0431354c37a"
+}

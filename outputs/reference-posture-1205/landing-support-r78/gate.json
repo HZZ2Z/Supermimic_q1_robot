@@ -1,0 +1,67 @@
+{
+  "predictor_sha": "d953d401b0de724bb0f3ebf1770aa780c4bdc4fe2e46b73d500ff2201c536273",
+  "probability": 0.7999999999999999,
+  "max_support": 0.125,
+  "calibration": {
+    "baseline": {
+      "hits": 105,
+      "false": 22,
+      "precision": 0.8267716535433071
+    },
+    "selected": {
+      "hits": 91,
+      "false": 8,
+      "precision": 0.9191919191919192
+    }
+  },
+  "test": {
+    "nominal-01": {
+      "baseline": {
+        "hits": 114,
+        "false": 15,
+        "precision": 0.8837209302325582
+      },
+      "selected": {
+        "hits": 94,
+        "false": 5,
+        "precision": 0.9494949494949495
+      }
+    },
+    "straight": {
+      "baseline": {
+        "hits": 20,
+        "false": 8,
+        "precision": 0.7142857142857143
+      },
+      "selected": {
+        "hits": 20,
+        "false": 4,
+        "precision": 0.8333333333333334
+      }
+    },
+    "left_turn": {
+      "baseline": {
+        "hits": 35,
+        "false": 9,
+        "precision": 0.7954545454545454
+      },
+      "selected": {
+        "hits": 29,
+        "false": 5,
+        "precision": 0.8529411764705882
+      }
+    },
+    "right_turn": {
+      "baseline": {
+        "hits": 28,
+        "false": 15,
+        "precision": 0.6511627906976745
+      },
+      "selected": {
+        "hits": 23,
+        "false": 9,
+        "precision": 0.71875
+      }
+    }
+  }
+}

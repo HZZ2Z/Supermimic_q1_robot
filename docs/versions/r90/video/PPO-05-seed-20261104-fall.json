@@ -1,0 +1,17 @@
+{
+  "seed": 20261104,
+  "case": "nominal-01",
+  "policy": "74963d11fad97c20d33bea601f1c923a242a6c494550439620688bd224780865",
+  "frames": 80,
+  "seconds": 1.6,
+  "fall": true,
+  "steps": 79,
+  "initial_conditions": {
+    "base_case": "nominal-01",
+    "position_offset_xy_m": [
+      -0.012529074887174533,
+      -0.047470941030795466
+    ],
+    "yaw_offset_deg": 0.6987099253719551
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "nominal-01": {
+    "active_frames": 335,
+    "total_frames": 2025,
+    "active_rms_unchanged": 0.023411578119591835,
+    "active_rms_predicted": 0.025500792001404864,
+    "non_event_rms": 0.013371879258619651
+  },
+  "straight": {
+    "active_frames": 40,
+    "total_frames": 594,
+    "active_rms_unchanged": 0.027141603981096378,
+    "active_rms_predicted": 0.024394324303181926,
+    "non_event_rms": 0.00863488797167017
+  },
+  "left_turn": {
+    "active_frames": 90,
+    "total_frames": 894,
+    "active_rms_unchanged": 0.027958633464194655,
+    "active_rms_predicted": 0.026213409745651145,
+    "non_event_rms": 0.010217210593083993
+  },
+  "right_turn": {
+    "active_frames": 105,
+    "total_frames": 894,
+    "active_rms_unchanged": 0.02637135591315723,
+    "active_rms_predicted": 0.026643966116110283,
+    "non_event_rms": 0.011189218250850574
+  }
+}

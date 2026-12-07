@@ -1,0 +1,22 @@
+{
+  "parent": "8d15ec42984324eaf2855b3f05f004ed4ea3afbb0def508afbea9236263a80e4",
+  "training_cases": [
+    "nominal-01",
+    "straight",
+    "left_turn",
+    "right_turn"
+  ],
+  "updates": 300,
+  "seed": 512052,
+  "actor_lr": 2.125e-05,
+  "tracking": true,
+  "recovery": true,
+  "impact": true,
+  "slip_speed_weight": 1.0,
+  "reload_weight": 0.0,
+  "solver_contacts": true,
+  "solver_speed": true,
+  "touchdown_weight": 0.0,
+  "initial_head": "0ad0fffbede833521b19b874893ab85b3d975222c018afeb96ae8ec6ef4414c4",
+  "continue_from": "outputs/reference-posture-1205/slip-reload-r2-1.75-soft/65.pt"
+}

@@ -16,6 +16,7 @@ from q1_supermimic.profiles import SOURCE_CHECKPOINT_FORMAT, SCRATCH_CHECKPOINT_
 from .source_training import validate_scratch_lineage
 from .models import build_source_models
 from .physics_student import TrackingResidualActor
+from .arm_swing import arm_swing_settings, configure_arm_actor
 
 DEFAULT_CHECKPOINT = COURSE_ROOT / "policies/r90/policy.pt"
 SOURCE_ACTOR_PARITY_TOLERANCE = 1e-6
@@ -101,12 +102,27 @@ def load_pole_actor(
     architecture = saved_config.get("student_architecture", "source")
     if architecture == "tracking_residual_v1" and checkpoint_format == SCRATCH_CHECKPOINT_FORMAT:
         actor = TrackingResidualActor(goal_velocity=saved_config.get("use_goal_overlap_velocity", False))
+        if "torso_feedback" in saved_config:
+            actor.enable_torso_feedback(*saved_config["torso_feedback"])
+        if "hip_preview_gain" in saved_config:
+            actor.enable_hip_preview(saved_config["hip_preview_gain"], saved_config.get("hip_preview_radius"),
+                                     saved_config.get("hip_preview_horizon"))
+        if "hip_roll_mix" in saved_config:
+            actor.enable_hip_roll_smoothing(saved_config["hip_roll_mix"], saved_config.get("hip_roll_left_lead"))
+        if "pelvis_counterroll_gain" in saved_config:
+            actor.enable_pelvis_counterroll(saved_config["pelvis_counterroll_gain"])
+        if "contralateral_gain" in saved_config:
+            actor.enable_contralateral_feedback(saved_config["contralateral_gain"],
+                                                saved_config.get("contralateral_mode", "position"))
         if saved_config.get("standardize_tracking_inputs"):
             actor.enable_standardization()
     elif architecture == "source":
         actor, _, _ = build_source_models(robot)
+        if identity.get("arm_swing", arm_swing_settings()) != arm_swing_settings(saved_config):
+            raise ValueError("Pole checkpoint arm-swing identity differs from its configuration")
         if saved_config.get("bounded_actions"):
             actor.enable_bounded_actions()
+        configure_arm_actor(actor, robot, saved_config)
     else:
         raise ValueError(f"Unsupported pole actor architecture {architecture!r}")
     try:

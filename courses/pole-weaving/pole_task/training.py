@@ -710,6 +710,7 @@ def train(config_path: Path, resume_checkpoint: Path | None = None) -> Path:
 
 
 def main(argv=None):
+    # Both initialization modes use the same 78/149 course contract.
     from .source_training import main as source_main
 
     return source_main(argv)

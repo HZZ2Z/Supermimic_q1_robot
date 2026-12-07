@@ -1,0 +1,7 @@
+{
+  "train": 8070,
+  "validation": 1328,
+  "best_epoch": 79,
+  "validation_rmse": 0.024499074032023775,
+  "original_rmse": 0.08909714967012405
+}

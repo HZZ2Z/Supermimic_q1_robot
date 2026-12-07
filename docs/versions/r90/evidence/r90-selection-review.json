@@ -1,0 +1,42 @@
+{
+  "sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+  "upstream_revision": "2fe66a5867559ad4799e2fab62c4d0431354c37a",
+  "starts": {
+    "course": 40,
+    "independent": 24,
+    "new-starts": 24
+  },
+  "task_score": 15.0,
+  "routes": {
+    "nominal-01": 675,
+    "straight": 198,
+    "left_turn": 298,
+    "right_turn": 298,
+    "eval-01": 671
+  },
+  "development": {
+    "name": "clearance-damping-r90/eval-100",
+    "steps": [
+      675,
+      198,
+      298,
+      298
+    ],
+    "historical": true,
+    "form": true,
+    "legs": [
+      4.59,
+      4.91,
+      5.59,
+      5.68
+    ],
+    "pelvis": [
+      10.28,
+      9.41
+    ],
+    "slip": 0.0394,
+    "fraction": 0.0842
+  },
+  "videos": {},
+  "zip_sha256": "ccafbd72d0671c76cba89369a652eec37c6f4d9e5c989f18b4ac7aeb7cf4a5c7"
+}

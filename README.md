@@ -1,6 +1,6 @@
 # Q1 三杆绕行 · R90
 
-当前绕杆主线采用小组自训的 **R90**。从交付 ZIP 解压后，经课程统一评估器复验 **40/40，15/15**，零跌倒、零碰杆。平均水平轨迹误差 2.03 cm，平均终点误差 3.00 cm。两批额外扰动起点各完成 24/24，左转 72/72，右转 48/48。
+当前绕杆主线采用小组自训的 **R90**。从冻结交付 ZIP 解压到独立目录后，经课程统一评估器复验 **40/40，15/15**，零跌倒、零碰杆。平均水平轨迹误差 2.03 cm，平均终点误差 3.00 cm。两批额外扰动起点各完成 24/24，左转 72/72，右转 48/48。
 
 ## 参考动作与 R90 走姿对比
 
@@ -35,4 +35,4 @@ python -m pole_task.play --case nominal-01 --gui
 python -m pole_task.evaluate --device cpu --output outputs/R90/five.json
 ```
 
-[学生策略部署 ZIP](courses/pole-weaving/policies/r90/q1_student_posture.zip) · [复评及训练来源](docs/versions/r90/README.md) · [官方逐回合 CSV](docs/versions/r90/evaluation.csv) · [历史训练、配置与回放](README-history.md)
+[学生策略部署 ZIP](courses/pole-weaving/policies/r90/q1_student_posture.zip) · [复评及训练来源](docs/versions/r90/README.md) · [官方逐回合 CSV](docs/versions/r90/evaluation.csv) · [历史训练、配置与回放](README-history.md) · [训练证据与 B2400 历史日志](logs/README.md)

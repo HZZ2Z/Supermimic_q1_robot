@@ -1,9 +1,9 @@
 {
   "checkpoint": {
-    "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+    "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
     "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
     "policy_entry": "student_posture:load",
-    "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+    "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
     "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
   },
   "config": {
@@ -16,10 +16,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -50,10 +50,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -84,10 +84,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -118,10 +118,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -152,10 +152,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -186,10 +186,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -220,10 +220,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -254,10 +254,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -288,10 +288,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -322,10 +322,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -356,10 +356,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -390,10 +390,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -424,10 +424,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -458,10 +458,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -492,10 +492,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -526,10 +526,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -560,10 +560,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -594,10 +594,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -628,10 +628,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -662,10 +662,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -696,10 +696,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -730,10 +730,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -764,10 +764,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -798,10 +798,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -832,10 +832,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -866,10 +866,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -900,10 +900,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -934,10 +934,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -968,10 +968,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -1002,10 +1002,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -1036,10 +1036,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -1070,10 +1070,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -1104,10 +1104,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -1138,10 +1138,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -1172,10 +1172,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -1206,10 +1206,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -1240,10 +1240,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -1274,10 +1274,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -1308,10 +1308,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,
@@ -1342,10 +1342,10 @@
     {
       "case_id": "nominal-base",
       "checkpoint": {
-        "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/policy.pt",
+        "checkpoint_path": "/tmp/R90-submission/unpacked_policy/policy.pt",
         "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
         "policy_entry": "student_posture:load",
-        "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/final-review/cli-unpacked/student_posture.py",
+        "policy_source_path": "/tmp/R90-submission/unpacked_policy/student_posture.py",
         "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6"
       },
       "completion_time_s": 13.5,

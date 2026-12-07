@@ -1,0 +1,69 @@
+{
+  "format": "supermimic_pole_weaving_scratch_v1",
+  "profile": "pole-weaving",
+  "training_method": "self_trained_imitation_then_ppo",
+  "initialization": "random",
+  "seed": 3102027,
+  "data_split": {
+    "train": [
+      "nominal-01",
+      "straight",
+      "left_turn",
+      "right_turn"
+    ],
+    "held_out": []
+  },
+  "dataset_reports": {
+    "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v1": "d3e41ec2d40495b581eb0de58789d9dafd64163b35475c8f3f78deef7f6b1cdc",
+    "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v2": "674551867aab23e1fbbca917a69e0b55bb683d2c9bed3b5bc229e7692fe55d46",
+    "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v3": "4861c18c80ae5b171e12dd422e70f89bb5e93c016103ea128343345ae21cb5fc",
+    "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v4": "ce5dcad0ca83eafa8b197eb29292071f03606d011738bfee9b3814d2ee47cc9e"
+  },
+  "source_warmup_checkpoint_path": null,
+  "source_warmup_checkpoint_sha256": null,
+  "source_final_checkpoint_loaded": false,
+  "source_revision": "e023c3147e5c20af17f329e0b467538f627a27cb",
+  "robot_xml_sha256": "d9442f0de18071b100d927e310bc58b04e7be305fea8f126893b2700e8c4bd3b",
+  "data_manifest_sha256": "e4b532f4ff6d34a21eb39d87492d0034b6b15f72164c1f6225ff16ea1c780b48",
+  "code_sha256": "245ca124304d5db51e7204c6602e526607df17cf6916631fce1ac02c79f2266f",
+  "selected_label_sources": {
+    "nominal-01": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v4",
+    "straight": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v2",
+    "left_turn": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v4",
+    "right_turn": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/scratch-B2400-comparison/physics-labels-v2"
+  },
+  "usable_decisions_by_case": {
+    "nominal-01": 1350,
+    "straight": 496,
+    "left_turn": 597,
+    "right_turn": 746
+  },
+  "checkpoint_format": "supermimic_pole_weaving_scratch_v1",
+  "source_manifest": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/Supermimic_q1_robot-main/courses/pole-weaving/pole_task/source_manifest.json",
+  "source_verified_artifacts": [
+    "warmup_config",
+    "actor_config",
+    "robot_xml",
+    "course_catalog",
+    "course_geometry"
+  ],
+  "parent": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/Supermimic_q1_robot-main/checkpoints/1204-B/best.pt",
+  "parent_sha256": "b23192215114bb14108659ad9eb3cf91bce0d925f1e96d8dbd1a20f302d6c41e",
+  "training_simulator": "MuJoCo native bounded PD",
+  "envs": 96,
+  "actor_lr": 1e-05,
+  "exploration_std": 0.1,
+  "critic_only_updates": 30,
+  "nominal_share": 0.5,
+  "slip_fraction_weight": 0.55,
+  "fall_penalty": 10.0,
+  "force_slip": true,
+  "position_weight": 1.25,
+  "start_jitter": true,
+  "start_offset_code_sha256": "5e06da4fb340ad55573b6a5b008f2952a26e36ae266cafb47f45da392569ac1d",
+  "roll_weight": 0.15,
+  "gait_selection": true,
+  "paired_roll_selection": true,
+  "report_interval": 25,
+  "gait_code_sha256": "fa4aafdf78248493c7aad1e0d4954a41bc2fdfe465c0f9091c6f89b7b8d734c7"
+}

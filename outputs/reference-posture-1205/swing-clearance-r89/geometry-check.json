@@ -1,0 +1,30 @@
+{
+  "nominal-01": {
+    "native_rms": 7.602299121165543e-08,
+    "max_native": 1.140379706013328e-06,
+    "public_rms": 9.723801497329987e-08,
+    "max_public": 1.1101365089416504e-06,
+    "public_vs_central_rms": 6.65227799747921e-08
+  },
+  "straight": {
+    "native_rms": 8.328048341042748e-08,
+    "max_native": 1.2397806779113063e-06,
+    "public_rms": 1.2816113326152845e-07,
+    "max_public": 1.9222497940063477e-06,
+    "public_vs_central_rms": 7.427891194259198e-08
+  },
+  "left_turn": {
+    "native_rms": 9.643176684185363e-08,
+    "max_native": 1.2119326724263635e-06,
+    "public_rms": 1.1536400990053153e-07,
+    "max_public": 1.7136335372924805e-06,
+    "public_vs_central_rms": 7.391021567873666e-08
+  },
+  "right_turn": {
+    "native_rms": 7.756848560440051e-08,
+    "max_native": 1.1001730211152028e-06,
+    "public_rms": 9.047548843454933e-08,
+    "max_public": 1.3709068298339844e-06,
+    "public_vs_central_rms": 6.515038056560227e-08
+  }
+}

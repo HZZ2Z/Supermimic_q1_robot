@@ -1,0 +1,14 @@
+{
+  "parent": "8d15ec42984324eaf2855b3f05f004ed4ea3afbb0def508afbea9236263a80e4",
+  "training_cases": [
+    "nominal-01",
+    "straight",
+    "left_turn",
+    "right_turn"
+  ],
+  "updates": 2600,
+  "seed": 512052,
+  "tracking": true,
+  "initial_head": "c54c09d658be5d57b36767d29b68c7104b50b8aa880543bc46181f739bfe9b0d",
+  "continue_from": "outputs/reference-posture-1205/loaded-stance/15001900.pt"
+}

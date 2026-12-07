@@ -1,0 +1,17 @@
+{
+  "identical_episode_outcomes": 40,
+  "ordered_seeds": [
+    20261103,
+    20261142
+  ],
+  "same_source_and_policy_hashes": true,
+  "course_commit": "2fe66a5867559ad4799e2fab62c4d0431354c37a",
+  "task_score": 15.0,
+  "completion_time_s": 13.5,
+  "mean_root_xy_rmse_m": 0.020316900924485484,
+  "max_root_xy_rmse_m": 0.021902907821495315,
+  "mean_endpoint_m": 0.02999642644202741,
+  "max_endpoint_m": 0.03375856105629808,
+  "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94",
+  "zip_sha256": "ccafbd72d0671c76cba89369a652eec37c6f4d9e5c989f18b4ac7aeb7cf4a5c7"
+}

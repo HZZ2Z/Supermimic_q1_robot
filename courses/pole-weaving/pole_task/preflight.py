@@ -14,13 +14,14 @@ import numpy as np
 import torch
 import yaml
 
-from q1_supermimic.profiles import resolve_profile
+from q1_supermimic.profiles import SCRATCH_CHECKPOINT_FORMAT, resolve_profile
 
 from . import COURSE_ROOT, ROOT, project_path
 from .data import load_course, load_manifest, load_retention
 from .foot_contact import foot_slip_limits
+from .arm_swing import configure_arm_actor
 from .source import verify_source_manifest
-from .source_checkpoint import load_source_pole
+from .source_checkpoint import load_source_pole, random_source_pole
 from .source_recipe import resolve_source_recipe
 
 
@@ -41,9 +42,11 @@ def preflight(config_path: Path) -> dict:
     source_manifest_path = project_path(config.get(
         "source_manifest", "courses/pole-weaving/pole_task/source_manifest.json"
     )).resolve()
-    source = verify_source_manifest(source_manifest_path)
-    warmup_path = Path(source["artifact_paths"][source["warmup_checkpoint_id"]])
-    output_root = resolve_profile(config_path=config_path, project_root=root).output_root
+    profile = resolve_profile(config_path=config_path, project_root=root)
+    scratch = profile.checkpoint_format == SCRATCH_CHECKPOINT_FORMAT
+    source = (verify_source_manifest(source_manifest_path, purpose="runtime")
+              if scratch else verify_source_manifest(source_manifest_path))
+    output_root = profile.output_root
 
     manifest = load_manifest(manifest_path)
     course_root = manifest_path.parent / "course"
@@ -152,32 +155,38 @@ def preflight(config_path: Path) -> dict:
         hardware["device_error"] = "device must be 'cpu' or an available CUDA device"
 
     recipe = resolve_source_recipe(config_path, project_root=root)
-    # Hash verification above only proves the artifacts are byte-identical.
-    # Strict model construction and state-dict loading prove the warmup can
-    # initialize this profile; failures stop here, before any run directory.
+    # Validate the configured model before creating any run directory.
     with torch.random.fork_rng(devices=[]):
-        loaded = load_source_pole(source_manifest_path, device="cpu")
-    initialization = {
-        "source_checkpoint_id": source["warmup_checkpoint_id"],
-        "required_path": str(warmup_path),
-        "available": warmup_path.is_file(),
-        "sha256": recipe.warmup_checkpoint_sha256,
-        "strictly_loaded": True,
-        "warmup_iteration": loaded.provenance["warmup_iteration"],
-        "source_revision": recipe.source_revision,
-        "source_config": loaded.provenance["source_config"],
-        "source_config_sha256": loaded.provenance["source_config_sha256"],
-        "final_checkpoint_id": recipe.final_checkpoint_id,
-        "final_checkpoint_sha256": recipe.final_checkpoint_sha256,
-        "source_final_checkpoint_loaded": False,
-        "state_dict_mapping": loaded.provenance["state_dict_mapping"],
-        "provenance": loaded.provenance,
-    }
+        loaded = random_source_pole(source_manifest_path, bounded_actions=config.get("bounded_actions", False)) if scratch else load_source_pole(source_manifest_path, device="cpu")
+    arm_settings = configure_arm_actor(loaded.actor, loaded.robot, config)
+    if scratch:
+        initialization = {"mode": "random", "available": True, "source_final_checkpoint_loaded": False,
+                          "source_checkpoint_id": None, "strictly_loaded": False}
+    else:
+        warmup_path = Path(source["artifact_paths"][source["warmup_checkpoint_id"]])
+        initialization = {
+            "source_checkpoint_id": source["warmup_checkpoint_id"],
+            "required_path": str(warmup_path),
+            "available": warmup_path.is_file(),
+            "sha256": recipe.warmup_checkpoint_sha256,
+            "strictly_loaded": True,
+            "warmup_iteration": loaded.provenance["warmup_iteration"],
+            "source_revision": recipe.source_revision,
+            "source_config": loaded.provenance["source_config"],
+            "source_config_sha256": loaded.provenance["source_config_sha256"],
+            "final_checkpoint_id": recipe.final_checkpoint_id,
+            "final_checkpoint_sha256": recipe.final_checkpoint_sha256,
+            "source_final_checkpoint_loaded": False,
+            "state_dict_mapping": loaded.provenance["state_dict_mapping"],
+            "provenance": loaded.provenance,
+        }
     from .source_runtime import configured_reward_tuning, validate_start_sampling
     from dataclasses import asdict
     tuning = configured_reward_tuning(config)
     sampling = validate_start_sampling(config)
     report = {
+        "arm_swing": arm_settings,
+        "actor_decoder_inputs": loaded.actor.decoder[0].in_features,
         "reward_tuning": asdict(tuning), "actor_start_sampling": sampling,
         "data": {"manifest": str(manifest_path), "cases": cases, "retention": retention},
         "q1_v3": {

@@ -1,0 +1,769 @@
+{
+  "archived_sha_links": {
+    "outputs/reference-posture-1205/combined-waist-r65/150-export.json": {
+      "policy_sha256": "R65"
+    },
+    "outputs/reference-posture-1205/combined-waist-r65/150-sources.json": {
+      "parent_sha256": "R64"
+    },
+    "outputs/reference-posture-1205/contact-blend/43-export.json": {
+      "base_sha256": "HipPreview045",
+      "policy_sha256": "outputs/reference-posture-1205/contact-blend/43-policy.pt",
+      "source_sha256": "outputs/reference-posture-1205/contact-blend/43.pt"
+    },
+    "outputs/reference-posture-1205/contact-blend/43-sources.json": {
+      "inputs./home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/contact-tracking/2000500.pt": "outputs/reference-posture-1205/contact-tracking/2000500.pt",
+      "inputs./home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/loaded-stance/20502400.pt": "outputs/reference-posture-1205/loaded-stance/20502400.pt"
+    },
+    "outputs/reference-posture-1205/contact-tracking/2000500-sources.json": {
+      "200.pt": "outputs/reference-posture-1205/contact-tracking/200.pt",
+      "225.pt": "outputs/reference-posture-1205/contact-tracking/225.pt",
+      "250.pt": "outputs/reference-posture-1205/contact-tracking/250.pt",
+      "275.pt": "outputs/reference-posture-1205/contact-tracking/275.pt",
+      "300.pt": "outputs/reference-posture-1205/contact-tracking/300.pt",
+      "325.pt": "outputs/reference-posture-1205/contact-tracking/325.pt",
+      "350.pt": "outputs/reference-posture-1205/contact-tracking/350.pt",
+      "375.pt": "outputs/reference-posture-1205/contact-tracking/375.pt",
+      "400.pt": "outputs/reference-posture-1205/contact-tracking/400.pt",
+      "425.pt": "outputs/reference-posture-1205/contact-tracking/425.pt",
+      "450.pt": "outputs/reference-posture-1205/contact-tracking/450.pt",
+      "475.pt": "outputs/reference-posture-1205/contact-tracking/475.pt",
+      "500.pt": "outputs/reference-posture-1205/contact-tracking/500.pt"
+    },
+    "outputs/reference-posture-1205/contact-tracking/lineage.json": {
+      "initial_head": "outputs/reference-posture-1205/pelvic-tracking/22002500.pt",
+      "parent": "HipPreview045"
+    },
+    "outputs/reference-posture-1205/hip-roll-distill-r35/fit.json": {
+      "donor_sha256": "outputs/reference-posture-1205/support-hip-roll-r34/0.pt",
+      "parent_sha256": "outputs/reference-posture-1205/support-ankle-r26/1030.pt"
+    },
+    "outputs/reference-posture-1205/loaded-stance/15001900-sources.json": {
+      "1500.pt": "outputs/reference-posture-1205/loaded-stance/1500.pt",
+      "1525.pt": "outputs/reference-posture-1205/loaded-stance/1525.pt",
+      "1550.pt": "outputs/reference-posture-1205/loaded-stance/1550.pt",
+      "1575.pt": "outputs/reference-posture-1205/loaded-stance/1575.pt",
+      "1600.pt": "outputs/reference-posture-1205/loaded-stance/1600.pt",
+      "1625.pt": "outputs/reference-posture-1205/loaded-stance/1625.pt",
+      "1650.pt": "outputs/reference-posture-1205/loaded-stance/1650.pt",
+      "1675.pt": "outputs/reference-posture-1205/loaded-stance/1675.pt",
+      "1700.pt": "outputs/reference-posture-1205/loaded-stance/1700.pt",
+      "1725.pt": "outputs/reference-posture-1205/loaded-stance/1725.pt",
+      "1750.pt": "outputs/reference-posture-1205/loaded-stance/1750.pt",
+      "1775.pt": "outputs/reference-posture-1205/loaded-stance/1775.pt",
+      "1800.pt": "outputs/reference-posture-1205/loaded-stance/1800.pt",
+      "1825.pt": "outputs/reference-posture-1205/loaded-stance/1825.pt",
+      "1850.pt": "outputs/reference-posture-1205/loaded-stance/1850.pt",
+      "1875.pt": "outputs/reference-posture-1205/loaded-stance/1875.pt",
+      "1900.pt": "outputs/reference-posture-1205/loaded-stance/1900.pt"
+    },
+    "outputs/reference-posture-1205/loaded-stance/20502400-sources.json": {
+      "2050.pt": "outputs/reference-posture-1205/loaded-stance/2050.pt",
+      "2075.pt": "outputs/reference-posture-1205/loaded-stance/2075.pt",
+      "2100.pt": "outputs/reference-posture-1205/loaded-stance/2100.pt",
+      "2125.pt": "outputs/reference-posture-1205/loaded-stance/2125.pt",
+      "2150.pt": "outputs/reference-posture-1205/loaded-stance/2150.pt",
+      "2175.pt": "outputs/reference-posture-1205/loaded-stance/2175.pt",
+      "2200.pt": "outputs/reference-posture-1205/loaded-stance/2200.pt",
+      "2225.pt": "outputs/reference-posture-1205/loaded-stance/2225.pt",
+      "2250.pt": "outputs/reference-posture-1205/loaded-stance/2250.pt",
+      "2275.pt": "outputs/reference-posture-1205/loaded-stance/2275.pt",
+      "2300.pt": "outputs/reference-posture-1205/loaded-stance/2300.pt",
+      "2325.pt": "outputs/reference-posture-1205/loaded-stance/2325.pt",
+      "2350.pt": "outputs/reference-posture-1205/loaded-stance/2350.pt",
+      "2375.pt": "outputs/reference-posture-1205/loaded-stance/2375.pt",
+      "2400.pt": "outputs/reference-posture-1205/loaded-stance/2400.pt"
+    },
+    "outputs/reference-posture-1205/loaded-stance/lineage.json": {
+      "initial_head": "outputs/reference-posture-1205/ppo-tracking/1400.pt",
+      "parent": "HipPreview045"
+    },
+    "outputs/reference-posture-1205/pelvic-tracking/22002500-sources.json": {
+      "2200.pt": "outputs/reference-posture-1205/pelvic-tracking/2200.pt",
+      "2225.pt": "outputs/reference-posture-1205/pelvic-tracking/2225.pt",
+      "2250.pt": "outputs/reference-posture-1205/pelvic-tracking/2250.pt",
+      "2275.pt": "outputs/reference-posture-1205/pelvic-tracking/2275.pt",
+      "2300.pt": "outputs/reference-posture-1205/pelvic-tracking/2300.pt",
+      "2325.pt": "outputs/reference-posture-1205/pelvic-tracking/2325.pt",
+      "2350.pt": "outputs/reference-posture-1205/pelvic-tracking/2350.pt",
+      "2375.pt": "outputs/reference-posture-1205/pelvic-tracking/2375.pt",
+      "2400.pt": "outputs/reference-posture-1205/pelvic-tracking/2400.pt",
+      "2425.pt": "outputs/reference-posture-1205/pelvic-tracking/2425.pt",
+      "2450.pt": "outputs/reference-posture-1205/pelvic-tracking/2450.pt",
+      "2475.pt": "outputs/reference-posture-1205/pelvic-tracking/2475.pt",
+      "2500.pt": "outputs/reference-posture-1205/pelvic-tracking/2500.pt"
+    },
+    "outputs/reference-posture-1205/pelvic-tracking/lineage.json": {
+      "initial_head": "outputs/reference-posture-1205/loaded-stance/15001900.pt",
+      "parent": "HipPreview045"
+    },
+    "outputs/reference-posture-1205/slip-pose-archive-r8/65-export.json": {
+      "base_sha256": "HipPreview045",
+      "policy_sha256": "outputs/reference-posture-1205/slip-pose-archive-r8/65-policy.pt",
+      "source_sha256": "outputs/reference-posture-1205/slip-pose-archive-r8/65.pt"
+    },
+    "outputs/reference-posture-1205/slip-pose-archive-r8/65-sources.json": {
+      "inputs./home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/slip-precision-r6-.00002125/1750300.pt": "outputs/reference-posture-1205/slip-precision-r6-.00002125/1750300.pt",
+      "inputs./home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/slip-solver-r3-3.5/750150.pt": "outputs/reference-posture-1205/slip-solver-r3-3.5/750150.pt"
+    },
+    "outputs/reference-posture-1205/slip-precision-r6-.00002125/1750300-sources.json": {
+      "175.pt": "outputs/reference-posture-1205/slip-precision-r6-.00002125/175.pt",
+      "200.pt": "outputs/reference-posture-1205/slip-precision-r6-.00002125/200.pt",
+      "225.pt": "outputs/reference-posture-1205/slip-precision-r6-.00002125/225.pt",
+      "250.pt": "outputs/reference-posture-1205/slip-precision-r6-.00002125/250.pt",
+      "275.pt": "outputs/reference-posture-1205/slip-precision-r6-.00002125/275.pt",
+      "300.pt": "outputs/reference-posture-1205/slip-precision-r6-.00002125/300.pt"
+    },
+    "outputs/reference-posture-1205/slip-precision-r6-.00002125/lineage.json": {
+      "initial_head": "outputs/reference-posture-1205/slip-reload-r2-1.75-soft/65.pt",
+      "parent": "HipPreview045"
+    },
+    "outputs/reference-posture-1205/slip-reload-r2-1.75-soft/65-export.json": {
+      "base_sha256": "HipPreview045",
+      "policy_sha256": "outputs/reference-posture-1205/slip-reload-r2-1.75-soft/65-policy.pt",
+      "source_sha256": "outputs/reference-posture-1205/slip-reload-r2-1.75-soft/65.pt"
+    },
+    "outputs/reference-posture-1205/slip-reload-r2-1.75-soft/65-sources.json": {
+      "inputs./home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/contact-blend/43.pt": "outputs/reference-posture-1205/contact-blend/43.pt",
+      "inputs./home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/slip-reload-r2-1.75/750150.pt": "outputs/reference-posture-1205/slip-reload-r2-1.75/750150.pt"
+    },
+    "outputs/reference-posture-1205/slip-reload-r2-1.75/750150-sources.json": {
+      "100.pt": "outputs/reference-posture-1205/slip-reload-r2-1.75/100.pt",
+      "125.pt": "outputs/reference-posture-1205/slip-reload-r2-1.75/125.pt",
+      "150.pt": "outputs/reference-posture-1205/slip-reload-r2-1.75/150.pt",
+      "75.pt": "outputs/reference-posture-1205/slip-reload-r2-1.75/75.pt"
+    },
+    "outputs/reference-posture-1205/slip-reload-r2-1.75/lineage.json": {
+      "initial_head": "outputs/reference-posture-1205/contact-blend/43.pt",
+      "parent": "HipPreview045"
+    },
+    "outputs/reference-posture-1205/slip-solver-r3-3.5/750150-sources.json": {
+      "100.pt": "outputs/reference-posture-1205/slip-solver-r3-3.5/100.pt",
+      "125.pt": "outputs/reference-posture-1205/slip-solver-r3-3.5/125.pt",
+      "150.pt": "outputs/reference-posture-1205/slip-solver-r3-3.5/150.pt",
+      "75.pt": "outputs/reference-posture-1205/slip-solver-r3-3.5/75.pt"
+    },
+    "outputs/reference-posture-1205/slip-solver-r3-3.5/lineage.json": {
+      "initial_head": "outputs/reference-posture-1205/contact-blend/43.pt",
+      "parent": "HipPreview045"
+    },
+    "outputs/reference-posture-1205/support-ankle-r26/1030-export.json": {
+      "base_sha256": "HipPreview045",
+      "policy_sha256": "outputs/reference-posture-1205/support-ankle-r26/1030-policy.pt",
+      "source_sha256": "outputs/reference-posture-1205/support-ankle-r26/1030.pt"
+    },
+    "outputs/reference-posture-1205/support-ankle-r26/1030-sources.json": {
+      "parent": "outputs/reference-posture-1205/support-hip-r25/100.pt"
+    },
+    "outputs/reference-posture-1205/support-hip-r25/100-sources.json": {
+      "source_sha256": "outputs/reference-posture-1205/waist-rate-r15/10.pt"
+    },
+    "outputs/reference-posture-1205/support-hip-roll-r34/0-sources.json": {
+      "parent_sha256": "outputs/reference-posture-1205/support-ankle-r26/1030.pt"
+    },
+    "outputs/reference-posture-1205/waist-feedforward-r14/75-sources.json": {
+      "source_sha256": "outputs/reference-posture-1205/slip-pose-archive-r8/65.pt"
+    },
+    "outputs/reference-posture-1205/waist-rate-r15/10-export.json": {
+      "base_sha256": "HipPreview045",
+      "policy_sha256": "outputs/reference-posture-1205/waist-rate-r15/10-policy.pt",
+      "source_sha256": "outputs/reference-posture-1205/waist-rate-r15/10.pt"
+    },
+    "outputs/reference-posture-1205/waist-rate-r15/10-sources.json": {
+      "source_sha256": "outputs/reference-posture-1205/waist-feedforward-r14/75.pt"
+    }
+  },
+  "files": {
+    "docs/versions/r90/evidence/ppo05-course40.csv": "94c66e2c137ab4c0565eed6a539883174297b08408706ab1f9929cf59ca3f2bd",
+    "docs/versions/r90/evidence/ppo05-course40.json": "8aed55f4ae103337c89feba7c9b43121ae63b3ec63df2973b3ae26d641de11e3",
+    "docs/versions/r90/evidence/previous-unpacked-recheck.json": "dcf138f5f2716da8e360505c6280b20cfb106baab5b37fed38cd79ff7eb6f45e",
+    "docs/versions/r90/evidence/r65-course40.json": "150b323a02237d4ddcdb69dfb7491a55194ea293833e8c93788e7e8d1a1d0ba5",
+    "docs/versions/r90/evidence/r65-r90-paired.json": "6ca458553df0b998e5710e322049e2d05e3b189d5182bd3a0cc5de965f498f21",
+    "docs/versions/r90/evidence/r70-calibration.json": "958bf64af99c25bd694a470a755a01a5dbdac640787374f0cfa9bc6462a31dc4",
+    "docs/versions/r90/evidence/r89-course40.json": "8bcb2a6e1347e5d9bbb0fb6afa34378e2ec0fd9885661bfe6be2f85c6572b9b2",
+    "docs/versions/r90/evidence/r89-r90-ankle-ablation.json": "196cf90ea31f129ed8d9879208fe15175f570e4b349dd2e4d55297207548dcf0",
+    "docs/versions/r90/evidence/r90-independent24.json": "0009073e6c010530a68df334d9430ae0cf2df3bd5514e6ded166d8ca2cd17775",
+    "docs/versions/r90/evidence/r90-lock.json": "0397ba2c926e79ed20823ef9e355d3138b1cf26759407cd825a3bce71ca5fe15",
+    "docs/versions/r90/evidence/r90-new-starts24.json": "d387a319edb476ebf697987abb44e4f1d3700226711c085a157cbbee8149e23b",
+    "docs/versions/r90/evidence/r90-selection-review.json": "a7caa134b68dc04477abb372706e309cc25619946511db9361d4c956c32d8f57",
+    "docs/versions/r90/evidence/r99-rejected-selection.json": "9c60242676501d35b5818f4587e9664c6630ad91187e70f91e35ae0a4bb727ca",
+    "experiments/posture-calibration/q1_fixed_torso_dev.py": "0457109a37198712b28e8cb92a697dab19fbb8c285aafc8c4d5b33b9a8c16151",
+    "experiments/posture-calibration/q1_make_calibrated.py": "aaf8e08d17b15c7a4bdc2b560838da18e227681097d6392983fc42a09fb1a098",
+    "logs/r90-no-warmup/gait-low-lr-d1/checkpoint-000125.pt": "d4d442bae79677065bcbe295eba4f204ff4adf80cb6001d9d2ad7f48f8617f01",
+    "logs/r90-no-warmup/gait-low-lr-d1/config.json": "82a33d9ada17d2f65f1ec932a0f0eaf49a168b5b9bfe765d612970b018eaa185",
+    "logs/r90-no-warmup/gait-low-lr-d1/console.log": "889f6154a99898b982d2f690e1de7e048708bb4b7fa7c9f312f6bd15047a43e3",
+    "logs/r90-no-warmup/gait-low-lr-d1/development.jsonl": "85a484713670c83547886da8b5afcd3040cbd752169c78e450bc9080e8fcbf6a",
+    "logs/r90-no-warmup/gait-low-lr-d1/identity.json": "c61b4ca8218cca3a93342391509b72fdaeeb9543968ec3be3a2a308e4c780408",
+    "logs/r90-no-warmup/gait-low-lr-d1/trainer.py": "245ca124304d5db51e7204c6602e526607df17cf6916631fce1ac02c79f2266f",
+    "logs/r90-no-warmup/hip-yaw-h1/best.pt": "4d7fc70afe4dc548eec8df8febedea3138df2be75b837b116eb52a183b4d1c3b",
+    "logs/r90-no-warmup/hip-yaw-h1/config.json": "82a33d9ada17d2f65f1ec932a0f0eaf49a168b5b9bfe765d612970b018eaa185",
+    "logs/r90-no-warmup/hip-yaw-h1/console.log": "464336cabb33d255e2c947a7a2e6139265db72928b9b2b4b2253702c2048e6bd",
+    "logs/r90-no-warmup/hip-yaw-h1/development.jsonl": "3348c4453e955ce02b8d898ee0d2d251a443c9f749b84f858951f6462c9d11ad",
+    "logs/r90-no-warmup/hip-yaw-h1/identity.json": "01407163b29aed4052f9e513bf1bd56ec06d19b555d4446798a22ce3deb1cb2f",
+    "logs/r90-no-warmup/hip-yaw-h1/trainer.py": "f204dba6b990472a9b035226b207899ef5a27999c2de2d3571423c8e437ffa42",
+    "logs/r90-no-warmup/physics-c4/best.pt": "6cae6fbd1b2fa94db5ce6dd7a8a10b0cda2ec9bc7f29b9efc585126a7afe5cc6",
+    "logs/r90-no-warmup/physics-c4/config.json": "5bbac3bf2ee1d227f4eb407a2176ed4a9fe0b27f7b78d866110bde8fa940c4ba",
+    "logs/r90-no-warmup/physics-c4/development.jsonl": "01fd363e6754edd4ae5faea5aadc112784850e835ff7e447c7d57ac46b44b05f",
+    "logs/r90-no-warmup/physics-c4/identity.json": "a6b31565dd94aabed1b466f8c48ec1271ee51bc41950c63eb9dc76ccbc30472d",
+    "logs/r90-no-warmup/physics-c4/trainer.py": "a5c570acadd8cd066bb1d9c9d6174c18202bf1a471ae9277805ab52b4a95a3bd",
+    "logs/r90-no-warmup/physics-ppo-01/best.pt": "4f6754a54b3c879c21ed0cd99c963b6ac3db359aa4f5711c38a6c339dacfb9b3",
+    "logs/r90-no-warmup/physics-ppo-01/config.json": "82a33d9ada17d2f65f1ec932a0f0eaf49a168b5b9bfe765d612970b018eaa185",
+    "logs/r90-no-warmup/physics-ppo-01/development.jsonl": "aa535eae31186afc07f249db6611ec4c30b7510cc63d2b4dc9e86fe1681c04a3",
+    "logs/r90-no-warmup/physics-ppo-01/identity.json": "85635b5b33bab14ca281a1ca5013873941d4a1f4b3466f735af46e9a7bee1b67",
+    "logs/r90-no-warmup/physics-ppo-01/trainer.py": "7aa98e1bae0d276f5bf6c5d114968016aa2401e10be76d22a169f34887edeac2",
+    "logs/r90-no-warmup/physics-ppo-02/best.pt": "2567180a18bd1248d315f1e35667960d5dd70628ba191085bd8dea21f273100a",
+    "logs/r90-no-warmup/physics-ppo-02/config.json": "82a33d9ada17d2f65f1ec932a0f0eaf49a168b5b9bfe765d612970b018eaa185",
+    "logs/r90-no-warmup/physics-ppo-02/development.jsonl": "503b6b7b003e316a6a7d4cdac02a585acbac45e29b0f7a062c2209fd14c96ff4",
+    "logs/r90-no-warmup/physics-ppo-02/identity.json": "62b68253909f6544dc9498a3bea2d024c4af156b66ff8a9df8bae3e5c8aa5f6e",
+    "logs/r90-no-warmup/physics-ppo-02/trainer.py": "e72ed1cb8fb0dae28ebacdc4651131a06a83b2a51c9b6234aed4357d5bb6974c",
+    "logs/r90-no-warmup/physics-ppo-03/best.pt": "0412e12fb6d1ed4f5faaebf937074c1cc458f99a29112566a20e29b474c71c59",
+    "logs/r90-no-warmup/physics-ppo-03/config.json": "82a33d9ada17d2f65f1ec932a0f0eaf49a168b5b9bfe765d612970b018eaa185",
+    "logs/r90-no-warmup/physics-ppo-03/development.jsonl": "d83ab1dcbea37d24baa021c77e01bc4790dfd41aefb8ad4098e89026b2c4a246",
+    "logs/r90-no-warmup/physics-ppo-03/identity.json": "8ab9ea5a67b07ae1b55fc8958977f26aea823ced0d416fec86b6a773c94ae317",
+    "logs/r90-no-warmup/physics-ppo-03/trainer.py": "2678e2394feced0f3140211aa0f807277512b5f06163387e85d280cc5a6e3460",
+    "logs/r90-no-warmup/physics-ppo-04/best.pt": "49bd4fa26c97859428dea4bb2463017e4e3c30cc200ec2876f42a954aa19e73d",
+    "logs/r90-no-warmup/physics-ppo-04/config.json": "82a33d9ada17d2f65f1ec932a0f0eaf49a168b5b9bfe765d612970b018eaa185",
+    "logs/r90-no-warmup/physics-ppo-04/development.jsonl": "154f8a9c17364488078ba0040b3011ca4503ea2a8c51cad8ea63b769bd3f7fd3",
+    "logs/r90-no-warmup/physics-ppo-04/identity.json": "99ae988da676fa7564f37a1357fdd65bcf4182091c57e5ee3e09bdfe38210282",
+    "logs/r90-no-warmup/physics-ppo-04/trainer.py": "2678e2394feced0f3140211aa0f807277512b5f06163387e85d280cc5a6e3460",
+    "logs/r90-no-warmup/physics-ppo-05/config.json": "82a33d9ada17d2f65f1ec932a0f0eaf49a168b5b9bfe765d612970b018eaa185",
+    "logs/r90-no-warmup/physics-ppo-05/development.jsonl": "56798bacefb457ec2585426f05404c4f74267c2595fb3ed034d7c105d9b123b1",
+    "logs/r90-no-warmup/physics-ppo-05/identity.json": "5e1c634d4d6f63bd8e149c7d9e42a9df9819086a4b8799e22497d0359b036298",
+    "logs/r90-no-warmup/physics-ppo-05/trainer.py": "7696b0133470671523eeabfb109e331768215b3b7d530e96b95670a0f97610df",
+    "logs/r90-no-warmup/posture-cal125/best.pt": "7aade30cc808f412247b17c3388ee96003cf3034d64736db778ed99efb776635",
+    "logs/r90-no-warmup/posture-cal125/config.json": "490bda9c09028819bb45a1429088e13455e02b626625b48503ac7a9fdbc38e13",
+    "logs/r90-no-warmup/posture-cal125/identity.json": "2f1288791689faf413ca3d7c9e63836c576d18871d0d2943cd7cb769280cb684",
+    "logs/r90-no-warmup/posture-cal125/selected.json": "ee6521f01daaf0fb57c148b65c06bd43e7df48ebd18972e2780581bc98424047",
+    "logs/r90-no-warmup/posture/pelvis-ppo-r41-3.2.log": "264d78f99602d66b88cf154fdb54050f3a75a60ac33e4fa92a760f90cb252278",
+    "logs/r90-no-warmup/start-tracking-a/config.json": "82a33d9ada17d2f65f1ec932a0f0eaf49a168b5b9bfe765d612970b018eaa185",
+    "logs/r90-no-warmup/start-tracking-a/console.log": "9943992b18bb48c5a346f2e1bd0251635a52e32a545e65b8534a2aed560422d9",
+    "logs/r90-no-warmup/start-tracking-a/development.jsonl": "f722080307ca33f9885a4575426e75a6b8a9c60a394fd50467b28b7104342116",
+    "logs/r90-no-warmup/start-tracking-a/identity.json": "2708dc916182da35701ac0681ef4089e67053d3263eb0779a67f7f45a27adaaf",
+    "logs/r90-no-warmup/start-tracking-a/trainer.py": "6b09725fe78774b959eb9db1c61c07542ecf349cd80dd3c4d25d8a16a89350df",
+    "logs/r90-no-warmup/start-tracking-b/config.json": "82a33d9ada17d2f65f1ec932a0f0eaf49a168b5b9bfe765d612970b018eaa185",
+    "logs/r90-no-warmup/start-tracking-b/console.log": "05f32b9a70d3b6a3371582748039e41b2c97ca69edcdb4ab202177ff48691223",
+    "logs/r90-no-warmup/start-tracking-b/development.jsonl": "f84191d5b9ac3314fc03461a4cd830b14d8103b227df3a9f2444494d28f0c2e0",
+    "logs/r90-no-warmup/start-tracking-b/identity.json": "48f61e6fdbc978af3d18c101961682666541371104b599455639305e47fb4f18",
+    "logs/r90-no-warmup/start-tracking-b/trainer.py": "6b09725fe78774b959eb9db1c61c07542ecf349cd80dd3c4d25d8a16a89350df",
+    "outputs/landing-response-1205/README.md": "c1adb3b7af896f1db8bf0a694ac31df84f2665427eb2571babea81c885aca1d2",
+    "outputs/landing-response-1205/candidate.pt": "8d15ec42984324eaf2855b3f05f004ed4ea3afbb0def508afbea9236263a80e4",
+    "outputs/landing-response-1205/config.json": "91bf10ea34da2b0d19ce0e829f8e842e57418541e99ab508e64c26b93e41a21d",
+    "outputs/landing-response-1205/identity.json": "04c24a9fe1a971bede15a7c554bffedae975051f739db77fb561c5bf757f7d18",
+    "outputs/landing-response-1205/learned.json": "5d5765b05439a9792b29c042fcff3e12d045801ba0c9d2434324d60e126d88b4",
+    "outputs/landing-response-1205/learned.pt": "47bed90250a7064a99aa32ac36b1237f4e8c69633d56507682022b8d1da5836f",
+    "outputs/landing-response-1205/lock.json": "2ab7dfb31ba0b8784f90f55441e88d9b07ee2e83a16a27fd5375d0b69b06ab55",
+    "outputs/landing-response-1205/results.json": "8d931566b00d73910779f3da0c63c1addc46fb9c741851919e7991b5dd3d24d6",
+    "outputs/pose-optimization-1205/fixed-dev/report.json": "32962a450b1ea59f9dc83d9a6ee3fa88b0547375bbcb696ea0da22a0457c6aed",
+    "outputs/pose-optimization-1205/posture-protocol.json": "ff229d0df920f9ec4a4eb790dc8609382333165ec18d778735e42335ad5725d1",
+    "outputs/reference-posture-1205/ankle-calibration-r86/README.md": "202af07b0deec947d4063d501100486b6abaf4e6b4dffcaee274f7fabcf6b694",
+    "outputs/reference-posture-1205/ankle-calibration-r86/selected-policy.pt": "aad104c554a7dbaf7a8a36413891beb71ffd9dc89a1631408e50145c6bc7039b",
+    "outputs/reference-posture-1205/ankle-calibration-r86/selection.json": "b1d3a40b42a20889838ede2cfd029ce7bfd8cb8917dd19c8f22dce641149a206",
+    "outputs/reference-posture-1205/ankle-calibration-r86/training.json": "3c27d87228725e12e7258dce56640f73f11b6786867a0acba40649afce994536",
+    "outputs/reference-posture-1205/combined-waist-r65/150-export.json": "374b098a8d69fb8dfbdfb4a8348c473d4cec85201cec8a5d9753cebd5ed174af",
+    "outputs/reference-posture-1205/combined-waist-r65/150-sources.json": "29faf4d1dd3fcf330c424130db9bacd9853be45d31c0f7bba03c93741c5dcb5e",
+    "outputs/reference-posture-1205/contact-blend/43-export.json": "b1c49b26946e759cbe554820a7b8b847e7aae0a03314fe2199cda5428d86eef4",
+    "outputs/reference-posture-1205/contact-blend/43-policy.pt": "e55b80604a2490fbbef4852da370fd93f2beac44bf9bd520298aea17bd89ce9e",
+    "outputs/reference-posture-1205/contact-blend/43-sources.json": "4423d87ccc78c859c017ee111cd1983f97aab868332b72c44704d57bf062048e",
+    "outputs/reference-posture-1205/contact-blend/43.pt": "35f51c8b593b62c6c0f74f603697856d8683bc26388065d31f26551c986d580c",
+    "outputs/reference-posture-1205/contact-tracking.log": "e846e868e6ef56d29cdda7a9a2248f6fbb3b6efbf322fd65ea5e8dacfa8438ef",
+    "outputs/reference-posture-1205/contact-tracking/200.pt": "91ca2af5a0f6c93ba5e180486e4216cda8a8bb14797ad7ce600d535b88a6a649",
+    "outputs/reference-posture-1205/contact-tracking/2000500-sources.json": "e527bfa91c55e1ea0736f8908f1536b3a26e7478c253e2d041e6f7f8b03b78f6",
+    "outputs/reference-posture-1205/contact-tracking/2000500.pt": "2475dcde362ba6695f27e854a3a3bf1ab4e7024ef6f3c34921491ab2f8898116",
+    "outputs/reference-posture-1205/contact-tracking/225.pt": "68a7767d84663bcd3035761d786a3fa8ec5fcb6c9ca7ae27db49970a8436e008",
+    "outputs/reference-posture-1205/contact-tracking/250.pt": "4d5bba13523e70c28c8688afdca02d771f2bf84fa59b56f556af49f8639f72b9",
+    "outputs/reference-posture-1205/contact-tracking/275.pt": "f64158b386990c1d991e5505333976558ea6092b7ad5225709d09c2fe35531b8",
+    "outputs/reference-posture-1205/contact-tracking/300.pt": "dc477ba7354338b9a74fa63fe8ec556a9c3cce0e1fefda2761537ab74470eac1",
+    "outputs/reference-posture-1205/contact-tracking/325.pt": "911cee45d6f7cbc51b675937bb28b2a85eac646b9d4b343d256d3301df68711d",
+    "outputs/reference-posture-1205/contact-tracking/350.pt": "fd93f2d04bc39f6f9d270ad55f00578463f60ec4dfdca77263717ff94fff2550",
+    "outputs/reference-posture-1205/contact-tracking/375.pt": "ed48296920a1f2879eb74460697b256270976a73d8b13021c622f73d98e589d9",
+    "outputs/reference-posture-1205/contact-tracking/400.pt": "dd73b83022d8b189b9ae0e4d6af741df1c7e10f2d832175b50aef858460e1aa2",
+    "outputs/reference-posture-1205/contact-tracking/425.pt": "f0aee9e02697a8be65ac3e246be8ca672db04dad2e2123dd9bd152a479eef293",
+    "outputs/reference-posture-1205/contact-tracking/450.pt": "9abdb6b08ea2bc5fc260d48038cf09acacb985edd27b725233ebf7e0a3f33872",
+    "outputs/reference-posture-1205/contact-tracking/475.pt": "876e6b88809172121e48ac7d39ef98664206cf9020480c888f3f48ca005ee968",
+    "outputs/reference-posture-1205/contact-tracking/500.pt": "f197f107f222f5570441bd5788f0e063af5fc037ad0915e54f4093a4121a7fd7",
+    "outputs/reference-posture-1205/contact-tracking/lineage.json": "85c9bdf9b264cc8bb1a68f3e452d666008f633ceab8beb5872e2e62e03ac7367",
+    "outputs/reference-posture-1205/coronal-cross-r45/10100-export.json": "477a402e67733b74ce750d5205ae02b608547694bb164305381b89df259016d1",
+    "outputs/reference-posture-1205/coronal-cross-r45/10100-sources.json": "39c196dca2edbe411ad3e5e3fcfed917082cea670544caccc297fb906892be69",
+    "outputs/reference-posture-1205/coronal-cross-r45/10100.pt": "165e6d853f3934d0fb2ec0b49fc904895d310d872eafec9938efac167ded8967",
+    "outputs/reference-posture-1205/coronal-search-r42/100-sources.json": "5ff8eb950be1f992633073fd719958121ff2a0031eb838a40e8eaaf5cac826c7",
+    "outputs/reference-posture-1205/coronal-search-r42/100.pt": "21d20670b50e38a331b2f7d4ab11986402c11e55624e7158d5e43a65c07802bb",
+    "outputs/reference-posture-1205/hip-roll-distill-r35/40-sources.json": "1260943106f6ec618d073786b2ef19a32fd004508c0056c83217938dca802d20",
+    "outputs/reference-posture-1205/hip-roll-distill-r35/40.pt": "4574bd848b2137fcb408b5a8c6f7b2f2413aeb4eeaa596905644fa629db516ed",
+    "outputs/reference-posture-1205/hip-roll-distill-r35/fit.json": "444b22fea0f18df60d09a07c344c2af7471a7507b5c6955585e42fb85d2dce70",
+    "outputs/reference-posture-1205/landing-reviewed-r78/lock.json": "7749ce233a4a82821097fc6ec6d030c6a2fb8399682fed3bc7293410ec9e3358",
+    "outputs/reference-posture-1205/landing-reviewed-r78/policy.pt": "a7403c5372281afd4dc2be6db5195cd7a6edcfb56cf9b613c717eb1b05019ed7",
+    "outputs/reference-posture-1205/landing-starts-r73/landing_starts_fit.py": "e28795ce92704c9cb8f43f116bd64b625603e611e2f4bc2b6c36bb761c2c6977",
+    "outputs/reference-posture-1205/landing-starts-r73/predictor.pt": "d953d401b0de724bb0f3ebf1770aa780c4bdc4fe2e46b73d500ff2201c536273",
+    "outputs/reference-posture-1205/landing-starts-r73/report.json": "fed905bf50e258285fa94bcc29dfbd0b081afb920f58be527be44d43840c5972",
+    "outputs/reference-posture-1205/landing-starts-r73/triggers.json": "25cfd66556141f0c8e9c1ac018c2cf475faf8977cea9fe3e5ea5e3ef238f5db8",
+    "outputs/reference-posture-1205/landing-support-r78/gate.json": "197cdceef2a63908b27182096e374859dd90c0d6a391b191476ee04d36f40d81",
+    "outputs/reference-posture-1205/liftoff-head-r38/100-sources.json": "60d90f7d1338f1f6c22dc44521ffbf38c0ff5de51e0b3d03d864debba3a3d947",
+    "outputs/reference-posture-1205/liftoff-head-r38/100.pt": "8fe96cc962fe76f79e8303d02d93ce2f36748fb1fed2f30951ba3c78cd705713",
+    "outputs/reference-posture-1205/liftoff-head-r38/heldout-fit.json": "5a585d547ff2029a03e56e267838379a254d4885a933ae7b0b8f963c1a1dedc8",
+    "outputs/reference-posture-1205/loaded-stance.log": "71e0fc6f9f075c4ec562c4148c61ab33303c7ecfcd89748f095d4ea7489e7210",
+    "outputs/reference-posture-1205/loaded-stance/1500.pt": "6a40739ce451304ccd2cb7ecd250b0025e7319b5552248c933540e97fad56045",
+    "outputs/reference-posture-1205/loaded-stance/15001900-sources.json": "3715115c9e88de1561852d04b7dac3e6b691ff4d23d86328e47d49dcbb5c6893",
+    "outputs/reference-posture-1205/loaded-stance/15001900.pt": "c54c09d658be5d57b36767d29b68c7104b50b8aa880543bc46181f739bfe9b0d",
+    "outputs/reference-posture-1205/loaded-stance/1525.pt": "984876bf9d8d69c31acd79671d893dd804688632410ca57dd7f7adfdb5230d6b",
+    "outputs/reference-posture-1205/loaded-stance/1550.pt": "2a0dbb3371e658acf923e62a43ab728fe674def5eb1e8b7cb5278e9462197013",
+    "outputs/reference-posture-1205/loaded-stance/1575.pt": "c0c376c729229085b2b83bb0d142b55eac28acfda2e6072403e7b33d7754fea3",
+    "outputs/reference-posture-1205/loaded-stance/1600.pt": "5b013df92d933028d08c68b5a610374c8e9f103ef52275b1857c90e0e0c2d733",
+    "outputs/reference-posture-1205/loaded-stance/1625.pt": "0247dc82d2d9c6329480fe9e816124d60f4091b5dae9babf0c41e25f3980b44c",
+    "outputs/reference-posture-1205/loaded-stance/1650.pt": "ac6faa47269eb6a8e04d418a871bcce414baf31921f450cab518afbc805e0c66",
+    "outputs/reference-posture-1205/loaded-stance/1675.pt": "43d86e541fa3390a61a8022dc10a963e3ad50e6ae6010e81d0358e1398217d7b",
+    "outputs/reference-posture-1205/loaded-stance/1700.pt": "7fc8091f0fac783231cbe7d881f3158cbd2f02739bb30e525a568e9bc89721ce",
+    "outputs/reference-posture-1205/loaded-stance/1725.pt": "3cdb25d7c9e81b8bc92de57026dece13a30af48cd5001f57e824b8a75b2a748e",
+    "outputs/reference-posture-1205/loaded-stance/1750.pt": "b9ea57faf2a0e9850207f5598fcf814b5fd5e067976b2c680acff4fefd01b48b",
+    "outputs/reference-posture-1205/loaded-stance/1775.pt": "6aaffd9d7e65f0733159243c06ca1c4706d35c416a47996661c868b05fc67122",
+    "outputs/reference-posture-1205/loaded-stance/1800.pt": "9702c046ce4065cdb07459f31b667d4b063a43b7cd0db0b1a2bf94b299778cd7",
+    "outputs/reference-posture-1205/loaded-stance/1825.pt": "da81d777155b54059c1a60ce528a55ddc0f6d1ce56fd4c80b15563a3365c4764",
+    "outputs/reference-posture-1205/loaded-stance/1850.pt": "50ffeea836db3eb52b8bf08b78d666f3ba88b69aa92df8f37bf0c9c07bb1fae6",
+    "outputs/reference-posture-1205/loaded-stance/1875.pt": "92be1e937ddd07ce1ee6dfd39be53dcefc31780691924987ca6cbccf8021fecc",
+    "outputs/reference-posture-1205/loaded-stance/1900.pt": "c238a6d2b40108c3e1aa15c12441524fa36da38b48a63d8d198de34e049b067e",
+    "outputs/reference-posture-1205/loaded-stance/2050.pt": "d25197391034e6817a78ce450d46cb6c7a721d0aa4b3ffac5a47b9ff5da80502",
+    "outputs/reference-posture-1205/loaded-stance/20502400-sources.json": "abd7f56972c08a758f8e00beae7956390e0fc89f4d4adc63b8a712b1d6ce399e",
+    "outputs/reference-posture-1205/loaded-stance/20502400.pt": "0263bf3a5d73d8962e3e83a5d01e91d3bed502fe41d4d725353a7dcdc34b73ae",
+    "outputs/reference-posture-1205/loaded-stance/2075.pt": "5c39ecfeabdd7afd542621c3f9b7b0af944e825b8198de8cbf9e3ce6c48f805d",
+    "outputs/reference-posture-1205/loaded-stance/2100.pt": "08c90c020bd5a0078040d2b45aecee8c29195fa512025c9d900f0414762804c6",
+    "outputs/reference-posture-1205/loaded-stance/2125.pt": "b242f7221b28e622b8edd2434bb85aaf7c2ee33be4912ea814ecc0d04b7f693d",
+    "outputs/reference-posture-1205/loaded-stance/2150.pt": "8b3a5d568eb3305bf14f9f6fa4a9024bba26316d6cc69702e6fe800e9449f214",
+    "outputs/reference-posture-1205/loaded-stance/2175.pt": "7f6d79eb208c075247cbb979e653d4c6dffc211ea2620a1d19712ad29c493d5d",
+    "outputs/reference-posture-1205/loaded-stance/2200.pt": "2daba68d452b424e73cc669d0f52b7e2a6fa339906e233b0f6a3eb2581707456",
+    "outputs/reference-posture-1205/loaded-stance/2225.pt": "6c7f18d2c52e28d0a071e714c1070132265b50c238704c92c2491ffdd37a9ac3",
+    "outputs/reference-posture-1205/loaded-stance/2250.pt": "00b0873cc3f62e4faa82af8cdd8605ca7019110f35ba9b4c0e6124796f1e90b6",
+    "outputs/reference-posture-1205/loaded-stance/2275.pt": "c59e88d7e353bed4a1970d68e4c1237cdb7faa6488cb881bb689b3aa5b6f6e69",
+    "outputs/reference-posture-1205/loaded-stance/2300.pt": "aa74534d2a56641a961837ab8878dade92535765e41bf2a766d108dc383b6d9d",
+    "outputs/reference-posture-1205/loaded-stance/2325.pt": "2c5d7fdb2cc2ac51a8afe334e4feee3b4c6142cb88e0bb60bc2bbe2a79f8aa90",
+    "outputs/reference-posture-1205/loaded-stance/2350.pt": "78ad486c6fd492c20a7f8576fc5b6e6994cb48aa8c52d03ee20db2ceccea97f2",
+    "outputs/reference-posture-1205/loaded-stance/2375.pt": "7750449ed44253cf895e46b977a8222ac9a97c0d2f7f6f866c6a2030ea89d2b2",
+    "outputs/reference-posture-1205/loaded-stance/2400.pt": "a852ee4b78374e7de6baf741129d10a8f52f85b74a455c7483a21099ff7c2ad0",
+    "outputs/reference-posture-1205/loaded-stance/lineage.json": "1d196ccffa599dc71dcfb8f4d506c7177c0e85d0962611fc2b7849f739670e95",
+    "outputs/reference-posture-1205/pelvic-tracking.log": "f9b139251ae1990c0929b7d3d020351ea3ad1b1a37b425400e6f2a8167279104",
+    "outputs/reference-posture-1205/pelvic-tracking/2200.pt": "c0a26a5f70e1395977defadf41c567199f637665cb9131ee2bd943aada9aefa9",
+    "outputs/reference-posture-1205/pelvic-tracking/22002500-sources.json": "ad873016d4cd5d601cc24421b9dfd6fc1db16f64bb379c9acb291fc50ab89bba",
+    "outputs/reference-posture-1205/pelvic-tracking/22002500.pt": "dfc8b31881fc4accc2036c8037235e4e6854c13f45df6684cc913417925f4fab",
+    "outputs/reference-posture-1205/pelvic-tracking/2225.pt": "725e29f0624feaf7bd8670588f2c205a4113fb8d11fc0ec0ddbec9fd5d553707",
+    "outputs/reference-posture-1205/pelvic-tracking/2250.pt": "a25c9a2406ee9a0d2db8cb192e346345023d09ee10bad73a3654ee4217c5541f",
+    "outputs/reference-posture-1205/pelvic-tracking/2275.pt": "3731d3d04287cc864d8776ac13fa495bf823d93fe4d69a5424f389842d5d6116",
+    "outputs/reference-posture-1205/pelvic-tracking/2300.pt": "e6e89f83c1f70fae05af1f5f8f5d023c484357ecc85c8003079641a4b9a1043a",
+    "outputs/reference-posture-1205/pelvic-tracking/2325.pt": "1b639610c7b6d1c5e3fae38ffc0113b967b67f5d4e3ba55f6220774ba6bf6d0d",
+    "outputs/reference-posture-1205/pelvic-tracking/2350.pt": "64e1d2f94231b3417904eaf3bb39e3a1d764ce1e3b85886428e454e22d217a22",
+    "outputs/reference-posture-1205/pelvic-tracking/2375.pt": "17307cceac32c7e43d0026c50fdfbeaa19711ae238052604486339ad2fd2f3b3",
+    "outputs/reference-posture-1205/pelvic-tracking/2400.pt": "ec196893247d78f2efe608d214e8cd9d7c70154dc976ae8868e5ff83dfcdff26",
+    "outputs/reference-posture-1205/pelvic-tracking/2425.pt": "abf8d441d5df81990b9811b85705fee78d4e3d225faf9c37f0f221aabc65df2d",
+    "outputs/reference-posture-1205/pelvic-tracking/2450.pt": "dd79b03edc595488924700eaa07d3b46f5109f3e93305826a1f1414e15c23c9d",
+    "outputs/reference-posture-1205/pelvic-tracking/2475.pt": "99c943e6b8f9916f6d62a571127bdfe4a610b295392e7956e68f8d64adacfdce",
+    "outputs/reference-posture-1205/pelvic-tracking/2500.pt": "b73758810662793b7ac8e7b965bb7bd81233b78d0376ef8fd4c852ba1117bf80",
+    "outputs/reference-posture-1205/pelvic-tracking/lineage.json": "2f2e070eb72fcb3a5e38ea374962fe9dedb6db3873fd814536fa44ee0393d9a8",
+    "outputs/reference-posture-1205/pelvis-coronal-r40/100-sources.json": "a0877826939e28bbf3682b3aa55a572067d3112c8afa3a88fb8d128de3ef68b7",
+    "outputs/reference-posture-1205/pelvis-coronal-r40/100.pt": "1395d2e9cd3cfcf3988a815484f818f57a69373dd413f1d8cf513ed6f883b74c",
+    "outputs/reference-posture-1205/pelvis-coronal-r40/fit.json": "0aa20a97f859dc0331b9ef0bfef7f7c86e61b94a655ac1462d65b8ce609582c3",
+    "outputs/reference-posture-1205/pelvis-ppo-r41-3.2/100.pt": "8dac30c721942f586dfecf3d3f76fc3fe775fa1cbdee2e925eb38f09a0321c7f",
+    "outputs/reference-posture-1205/pelvis-ppo-r41-3.2/125.pt": "126e13bdcc907481f7f49a183ebc367458f8cd756700d366328dfe10a5ab729b",
+    "outputs/reference-posture-1205/pelvis-ppo-r41-3.2/150.pt": "2576ddf9b3a99ed9214f4a72bf9b606684f1a57c7f8b0f397352925f3e56113c",
+    "outputs/reference-posture-1205/pelvis-ppo-r41-3.2/75.pt": "88cddecdb46e2739a7ed58fe53bc2a6fcb05adb76ae1ac49b9df68c908970e40",
+    "outputs/reference-posture-1205/pelvis-ppo-r41-3.2/750150-sources.json": "b5d700cd047d3f6b4dc5a0c59699f0c5a1623a0ff99f6610899e7395c09b4aeb",
+    "outputs/reference-posture-1205/pelvis-ppo-r41-3.2/750150.pt": "56913a3dabe94a8edd8a9fb5180b36698e8d4857ded5eacdf955cc7b2cd13da0",
+    "outputs/reference-posture-1205/pelvis-ppo-r41-3.2/lineage.json": "dc2c64261e679f76592409bdd9effcfff49db35c69d72ade999799f965777742",
+    "outputs/reference-posture-1205/pelvis-ppo-r41-3.2/train-config.json": "46d92d67b3c630058c22079d9fe5ff5809cc5a2a3965c3fb3c39e5d75374b994",
+    "outputs/reference-posture-1205/ppo-tracking.log": "c5caab2fd0e39ebd633c7225ce6cf4e4318256ad435d1274ab955002ba08b690",
+    "outputs/reference-posture-1205/ppo-tracking/1400.pt": "eb913da6ae5cc80526ba7fcc9869cfa6d22f7a10c7bd2e6ff64f67b38c26009c",
+    "outputs/reference-posture-1205/slip-local-data-r19-653001/training-traces/left_turn.npz": "6abd2224331c735a0515e2f133f8f4847cb8e2a51b632550646c696e3405eb1c",
+    "outputs/reference-posture-1205/slip-local-data-r19-653001/training-traces/nominal-01.npz": "b53ea62662b1a95367532bf12fb3bf7668b5740f3af8216579232cb1bca56bee",
+    "outputs/reference-posture-1205/slip-local-data-r19-653001/training-traces/right_turn.npz": "44dd3458151e65ce6e7ff8ef6ca9a75a7cbc1496dd6243623f66c3e7432173b8",
+    "outputs/reference-posture-1205/slip-local-data-r19-653001/training-traces/straight.npz": "d8fc3a61115e9eeaa09392c9de12edd8a0c8af0dbc8dbd24ed14442b7e061c18",
+    "outputs/reference-posture-1205/slip-local-data-r19-653011/training-traces/left_turn.npz": "fb2c40669dd85ca8521085465112536b83d5f805bd1aee9b451d2f4267076571",
+    "outputs/reference-posture-1205/slip-local-data-r19-653011/training-traces/nominal-01.npz": "7d193b6fc3ef6fe4a98648881876cb2ed1d56f5b1381fc5d11c3ed310c635ffa",
+    "outputs/reference-posture-1205/slip-local-data-r19-653011/training-traces/right_turn.npz": "ec63240cdb18063dda8601888f462680e5eba8dddd204bd7f91dac788f5474d9",
+    "outputs/reference-posture-1205/slip-local-data-r19-653011/training-traces/straight.npz": "346273eb77f2d3fd38852703a29b2d239af2a9bbf92751723f68caaeb929d280",
+    "outputs/reference-posture-1205/slip-pose-archive-r8/65-export.json": "742cd73e042856fc5673ee0501c217768252c8f63fd6cbcffe8ff4926440fdb1",
+    "outputs/reference-posture-1205/slip-pose-archive-r8/65-policy.pt": "9b7dbd8b688af35a3e3337b267d2568d437b28707d978b76c128cc838d656496",
+    "outputs/reference-posture-1205/slip-pose-archive-r8/65-sources.json": "0f36b7e7588c2b617f7fba8eacc8b7769fa0be83fc9360175097d1c63b85ce00",
+    "outputs/reference-posture-1205/slip-pose-archive-r8/65.pt": "6a3b04422d7923c6f021d70190cf753425741f7eea55e49ae8243eb2b77b6412",
+    "outputs/reference-posture-1205/slip-precision-r6-.00002125.log": "6cd14a76c60fb17af5118c579bf88c302a3bece66d0eb991987a6faa16006c33",
+    "outputs/reference-posture-1205/slip-precision-r6-.00002125/175.pt": "b35f648e303c1d5994d0aa8d803fa0096a8d84a17ff30a10546700d01a6e43dd",
+    "outputs/reference-posture-1205/slip-precision-r6-.00002125/1750300-sources.json": "26bb65f69b78b717394a59a0c2a0abf0c327ad90d76834e572db389ee8598f38",
+    "outputs/reference-posture-1205/slip-precision-r6-.00002125/1750300.pt": "70937c3e85a4bfe92cd048b0268c4a63bb071f13485cac315adc89208f5020a9",
+    "outputs/reference-posture-1205/slip-precision-r6-.00002125/200.pt": "dcfac54b8a3d66f84edc132ac870dac2f7decb14ff3256f85fe2fa97a252cbeb",
+    "outputs/reference-posture-1205/slip-precision-r6-.00002125/225.pt": "d6077e79c0f99a99b3521c6bef50149b60c3def0f4b59e466d0fd3584309cb9e",
+    "outputs/reference-posture-1205/slip-precision-r6-.00002125/250.pt": "19f76c17fe7edbe29afa25bfee01563504746e4eb5f8fe2562adcc481d5c911d",
+    "outputs/reference-posture-1205/slip-precision-r6-.00002125/275.pt": "a57b78e691bd272c0d38fd8f0bdea42e4117ba0ac4e539209a88783417efac37",
+    "outputs/reference-posture-1205/slip-precision-r6-.00002125/300.pt": "cf12bb5afad6f2fbe558bdf97d3b7161a1ebfeb4d03d9d707ff912b06e17745d",
+    "outputs/reference-posture-1205/slip-precision-r6-.00002125/lineage.json": "0bd983854b3f6bdad51531ed5fe5ce4cf8b8c43fdd42db46512ebb6fbad6584b",
+    "outputs/reference-posture-1205/slip-reload-r2-1.75-soft/65-export.json": "951cdae77bca66261a280f8579750706055ae1a1e84947a917d14d816719ec56",
+    "outputs/reference-posture-1205/slip-reload-r2-1.75-soft/65-policy.pt": "442349a588d35d7ee9aaa8b71ffec9c54f40977ce6a2d67ea3749d1864b04012",
+    "outputs/reference-posture-1205/slip-reload-r2-1.75-soft/65-sources.json": "016c966c81a4ab48427239693d68d11466a3aeaf7c0dc74e927a34ac9875d4e7",
+    "outputs/reference-posture-1205/slip-reload-r2-1.75-soft/65.pt": "0ad0fffbede833521b19b874893ab85b3d975222c018afeb96ae8ec6ef4414c4",
+    "outputs/reference-posture-1205/slip-reload-r2-1.75.log": "132a549fa451d35a2b6f603445c85f1e9aefe7ce1ec4f412beac109d6bad1f1e",
+    "outputs/reference-posture-1205/slip-reload-r2-1.75/100.pt": "d884af7f56134e9cab81fc78c6c39d702b3ab226e12008bb25b16006490a288d",
+    "outputs/reference-posture-1205/slip-reload-r2-1.75/125.pt": "e389dddc963765a3674c5858970b2addb7ae418112a68bdffd0e735a3ef696d7",
+    "outputs/reference-posture-1205/slip-reload-r2-1.75/150.pt": "07366acecc468097147917c35f42396a42534fbec258f20cc2cc036fcd03f8df",
+    "outputs/reference-posture-1205/slip-reload-r2-1.75/75.pt": "035a3eb07914ec6ac879561aacb829d6002e7fffde7003906a69c3559f6e4c6b",
+    "outputs/reference-posture-1205/slip-reload-r2-1.75/750150-sources.json": "9e4ece8d4ede088ca12ed6bd96c2ca2a42f1ed398c99833a074dbbdb658287e1",
+    "outputs/reference-posture-1205/slip-reload-r2-1.75/750150.pt": "4274bfa513358311fdcb3f6deec1f05bef12f4d4603a78f4a78bf01e7fbca995",
+    "outputs/reference-posture-1205/slip-reload-r2-1.75/lineage.json": "620c7891075af88c0722f21fafd6a1ab436b51d99866324021e052ee7c247d48",
+    "outputs/reference-posture-1205/slip-solver-r3-3.5.log": "c346d22a6405285a4e47acf7a16a2004a54c57d8d14720a32cac46ece7253534",
+    "outputs/reference-posture-1205/slip-solver-r3-3.5/100.pt": "59adb838a15fc18a90180153bd1284f8475c4a61918e8ad93617756ef9d700e8",
+    "outputs/reference-posture-1205/slip-solver-r3-3.5/125.pt": "cd58ba9f79404f9d3a2a901b53dc86b78c878dc1496859822cca59beb31792f7",
+    "outputs/reference-posture-1205/slip-solver-r3-3.5/150.pt": "aa911daae120a14b7742a5f0cda561dacaadf27663cceea4183fc314032888cd",
+    "outputs/reference-posture-1205/slip-solver-r3-3.5/75.pt": "ab9c62aaf23e6a1808fa61888ea486ef3fec5e264a16f181244e2d75616c3e1c",
+    "outputs/reference-posture-1205/slip-solver-r3-3.5/750150-sources.json": "21a0f2792a28a1881b69fe42138f0a0a6943a84573a349b752c7ebba4785a927",
+    "outputs/reference-posture-1205/slip-solver-r3-3.5/750150.pt": "53fba47b2e28e624ed6acf0d474ccd3f59f3015dac23dea6c182a97ff2016d50",
+    "outputs/reference-posture-1205/slip-solver-r3-3.5/lineage.json": "f49a9ceb7eb480228d056bc7d540ddb2f0a8e64f6b3045f182d548814a0c81cc",
+    "outputs/reference-posture-1205/support-ankle-r26/1030-export.json": "24710e1ed4db8a98528ae3ce670709d1b5092006c29a3f5646367ad5db2d0af2",
+    "outputs/reference-posture-1205/support-ankle-r26/1030-policy.pt": "a4dcc352bd9ba339ea9fbc802b474d43c4290996d2167ff05281e05644bac7fe",
+    "outputs/reference-posture-1205/support-ankle-r26/1030-sources.json": "abcc8ef039959fa8fcffed2af0d0eda91a10ce03947ee0eee7859a88049c9dc0",
+    "outputs/reference-posture-1205/support-ankle-r26/1030.pt": "27d1a4891064846958143f8f924900ff22fb266234b002ea4ff88c87713444b5",
+    "outputs/reference-posture-1205/support-ankle-r26/eval-1030/left_turn.npz": "cd39acf16700ca5224eb3cc3bd7f0b79c9a2b58e270dc1ff0d168660de9fba1b",
+    "outputs/reference-posture-1205/support-ankle-r26/eval-1030/nominal-01.npz": "22c6b3700a9917fb774edab07f3f1637f6f3cd0b4e7c36e6ba54b7f9516d482a",
+    "outputs/reference-posture-1205/support-ankle-r26/eval-1030/right_turn.npz": "e4800e7d76d05c3eed8dfd4831878d67c9c09a7cb5deccc1d48ff960296499bc",
+    "outputs/reference-posture-1205/support-ankle-r26/eval-1030/straight.npz": "a0e26c91565c46a1834edd9e3396f9ac9f2e73f414631cde429e79424c26f7bf",
+    "outputs/reference-posture-1205/support-hip-r25/100-sources.json": "5fdb610ff1dd101237ef987f178bb11e4aa4e5c1f0dc805d71d6f400af4a1eef",
+    "outputs/reference-posture-1205/support-hip-r25/100.pt": "8a9b9cba4b1ea84860cab79cd1853c49ac4aa31dfefa02a58e51b527fb54edcc",
+    "outputs/reference-posture-1205/support-hip-roll-r34/0-sources.json": "cd5e6c9f275245bb07a47b63095797a42cf80e9199017741d70c685134cda569",
+    "outputs/reference-posture-1205/support-hip-roll-r34/0.pt": "5f77f15d3ca1f8640755b88b4d2f7f6143972e6ffb0d2b5718b38626f04c575f",
+    "outputs/reference-posture-1205/support-hip-roll-r34/eval-0/left_turn.npz": "8f9ccc41c5ae430355d963e3aba8f0e4a33e5721b96ba3b5b18cde20149a0401",
+    "outputs/reference-posture-1205/support-hip-roll-r34/eval-0/nominal-01.npz": "ea5290579c64bec5567adfce0363cdbe61ba8591b6fe2162ce45302ff7ee923a",
+    "outputs/reference-posture-1205/support-hip-roll-r34/eval-0/right_turn.npz": "cdb0d58730223ad092ae61c45c84b341bf716540d679b360cf6747071928160e",
+    "outputs/reference-posture-1205/support-hip-roll-r34/eval-0/straight.npz": "983e100cf641a8b5d0199a22b8f781bc592ec70acfd2e64df2fe776dc66c51f5",
+    "outputs/reference-posture-1205/swing-clearance-r89/25-policy.pt": "2742416f9847405326da0dfceedb0f65e4d2127035dec52abe5a1dd4d780e2f2",
+    "outputs/reference-posture-1205/swing-clearance-r89/25-sources.json": "0441e0d8a9f48588eb7ee898297afd48a7976a3dbea0de936fe504a036a06f57",
+    "outputs/reference-posture-1205/swing-clearance-r89/README.md": "2add32b3608c1b9f6abd3b7ec5d1618269d63794eba8813a38cf1fb0bfa5dfcd",
+    "outputs/reference-posture-1205/swing-clearance-r89/geometry-check.json": "04bc4462b06d8a022ceb5c3f2e77e14c660553963c37ac1addc2d0c26aeb62ac",
+    "outputs/reference-posture-1205/waist-closed-loop-r70/100-sources.json": "93b391ea62a84d96fe7c5cd1e14421dbdecd57f697beede6342a91e5a7ac38b6",
+    "outputs/reference-posture-1205/waist-closed-loop-r70/100.pt": "fbc08a68c34da9e90f75310f78706a73987f3616667ec661b65ac9c24603b8d8",
+    "outputs/reference-posture-1205/waist-closed-loop-r70/selection.json": "8c317f74bc857a398f0ac6cd4d38aa485a11bed66beb135b07a1c51f76730a33",
+    "outputs/reference-posture-1205/waist-closed-loop-r70/training.json": "958bf64af99c25bd694a470a755a01a5dbdac640787374f0cfa9bc6462a31dc4",
+    "outputs/reference-posture-1205/waist-confirm-r70/100-export.json": "3ba2992f5efa1fce10d62cd2855070146e4605af47663b48542ae3ae944042b0",
+    "outputs/reference-posture-1205/waist-confirm-r70/100-policy.pt": "3bcafbd7f76ec73b9a457c0c5da83aa29f099b840b312af0e5fdae431558d37c",
+    "outputs/reference-posture-1205/waist-confirm-r70/100-sources.json": "6f5f2e5de6d4d3ec0841a3fdaf7abdcfbbbf7b71c695e8a91b6e0d50350855e3",
+    "outputs/reference-posture-1205/waist-contact-r68-control/100-sources.json": "742ef06baa2cfe70623d966d5a57e35c877aad3e13143474e104f35302cf9119",
+    "outputs/reference-posture-1205/waist-contact-r68-control/100.pt": "23e249c6c47611bedbfe87cb52cb8edf87b5709e6115e6d2bdeedafd498d88ac",
+    "outputs/reference-posture-1205/waist-contact-r68-control/fit.json": "2f660d5b1bb37122630d4d898abeac323ffb407039396f0640f30d35eefb2b43",
+    "outputs/reference-posture-1205/waist-contact-r68-protected/100-sources.json": "7bdc29fa13735f537367ec6b06ca81ce74b71595cbf0ee082eef9bb974e09ceb",
+    "outputs/reference-posture-1205/waist-contact-r68-protected/100.pt": "13eec7d24d27b24a4d5107391357b0f45c45b78d819d83bd76f498afe8d83e07",
+    "outputs/reference-posture-1205/waist-contact-r68-protected/fit.json": "00ec3c108bceb1462f0d88b82c5a05eec07aecb438051a063592234e43a5cff8",
+    "outputs/reference-posture-1205/waist-feedforward-r14/75-sources.json": "13cf008b83ed2e2a8dea1f021323fb4a029f5cb04440ed49fcdbb283680146e2",
+    "outputs/reference-posture-1205/waist-feedforward-r14/75.pt": "94905526d63a8eb3c07f402e8574174273a4896cb72b236289c6316d0c347ae4",
+    "outputs/reference-posture-1205/waist-rate-r15/10-export.json": "5dcfdbaa95571f5ce368c2011faf18ba663499d647323235bddd465c19720baf",
+    "outputs/reference-posture-1205/waist-rate-r15/10-policy.pt": "0fa6183beca35e66c40eaf22ff54d83b1b22421205ee0578a0a8603d8d74fd23",
+    "outputs/reference-posture-1205/waist-rate-r15/10-sources.json": "74d65b7f26bcf7146850fb239e1e50baa97d21814c31780dcee9e4eb8b9f0621",
+    "outputs/reference-posture-1205/waist-rate-r15/10.pt": "7552c07f50511488b5456d46c75622b9540af9352f35321f990f2a3b3ee4e18c",
+    "outputs/reference-posture-1205/waist-response-r64/150-sources.json": "87ded21c9fe3a8e91418556c4a29f7d89ed815c7ac5980b94b071cbae317d4d9",
+    "outputs/reference-posture-1205/waist-response-r64/150.pt": "a04183d5950db8c9677064febe6bd87724b93696f127ce0e84af2e78f51eb863",
+    "outputs/reference-posture-1205/waist-response-r64/fit.json": "1213ae7e5bd73024163170bb94c3afe6ff04737a309ed91234ad2a81e34630c5",
+    "outputs/reference-posture-1205/waist-response-r64/train-config.json": "46d92d67b3c630058c22079d9fe5ff5809cc5a2a3965c3fb3c39e5d75374b994",
+    "outputs/reference-posture-1205/waist-validated-r65/five/straight.npz": "0bac421bd39b1e2c50ff5698f8c33737ebc685bf9a4d6b2804cf93f3f024c6f8",
+    "outputs/reference-posture-1205/waist-validated-r65/lock.json": "4c21fdbead6d33e487bb939334bc5ade1a8692fdff7f3cd43dcef9e35832c9a0",
+    "outputs/reference-posture-1205/waist-validated-r65/policy.pt": "f0c09a40cee6414eeee61c4b3c21e819490b11a011cffb468b5ac94028bb0834"
+  },
+  "nodes": {
+    "A-700": {
+      "inputs": [
+        "PPO-05"
+      ],
+      "path": "checkpoints/1204-A/best.pt",
+      "record": "logs/r90-no-warmup/start-tracking-a/identity.json",
+      "role": "controlled_ablation",
+      "seed": 3102027,
+      "selected_update": 700,
+      "sha256": "8b57a587c42a9e92e5a47f7eeb8c7c4c277bde89b7c407767e4c669e139705a7"
+    },
+    "B-900": {
+      "inputs": [
+        "PPO-05"
+      ],
+      "path": "checkpoints/1204-B/best.pt",
+      "record": "logs/r90-no-warmup/start-tracking-b/identity.json",
+      "role": "student_policy",
+      "seed": 3102027,
+      "selected_update": 900,
+      "sha256": "b23192215114bb14108659ad9eb3cf91bce0d925f1e96d8dbd1a20f302d6c41e"
+    },
+    "C4": {
+      "inputs": [],
+      "path": "logs/r90-no-warmup/physics-c4/best.pt",
+      "record": "logs/r90-no-warmup/physics-c4/identity.json",
+      "role": "student_policy",
+      "seed": 20261103,
+      "selected_update": 6000,
+      "sha256": "6cae6fbd1b2fa94db5ce6dd7a8a10b0cda2ec9bc7f29b9efc585126a7afe5cc6"
+    },
+    "Cal125": {
+      "calibration_report": "outputs/pose-optimization-1205/fixed-dev/report.json",
+      "inputs": [
+        "H1-100"
+      ],
+      "path": "logs/r90-no-warmup/posture-cal125/best.pt",
+      "record": "logs/r90-no-warmup/posture-cal125/identity.json",
+      "role": "student_policy",
+      "seed": 3102027,
+      "selected_update": null,
+      "sha256": "7aade30cc808f412247b17c3388ee96003cf3034d64736db778ed99efb776635"
+    },
+    "D1-125": {
+      "inputs": [
+        "B-900"
+      ],
+      "path": "logs/r90-no-warmup/gait-low-lr-d1/checkpoint-000125.pt",
+      "record": "logs/r90-no-warmup/gait-low-lr-d1/identity.json",
+      "role": "student_policy",
+      "seed": 3102027,
+      "selected_update": 125,
+      "sha256": "d4d442bae79677065bcbe295eba4f204ff4adf80cb6001d9d2ad7f48f8617f01"
+    },
+    "H1-100": {
+      "inputs": [
+        "D1-125"
+      ],
+      "path": "logs/r90-no-warmup/hip-yaw-h1/best.pt",
+      "record": "logs/r90-no-warmup/hip-yaw-h1/identity.json",
+      "role": "student_policy",
+      "seed": 3102027,
+      "selected_update": 100,
+      "sha256": "4d7fc70afe4dc548eec8df8febedea3138df2be75b837b116eb52a183b4d1c3b"
+    },
+    "HipPreview045": {
+      "inputs": [
+        "Cal125",
+        "HipPreviewFit"
+      ],
+      "path": "outputs/landing-response-1205/candidate.pt",
+      "record": "outputs/landing-response-1205/lock.json",
+      "role": "calibrated_student_policy",
+      "sha256": "8d15ec42984324eaf2855b3f05f004ed4ea3afbb0def508afbea9236263a80e4"
+    },
+    "HipPreviewFit": {
+      "inputs": [
+        "Cal125"
+      ],
+      "path": "outputs/landing-response-1205/learned.pt",
+      "role": "student_rollout_fit",
+      "sha256": "47bed90250a7064a99aa32ac36b1237f4e8c69633d56507682022b8d1da5836f"
+    },
+    "InitialPoseEndpoint": {
+      "inputs": [
+        "R26",
+        "R34"
+      ],
+      "path": "outputs/reference-posture-1205/hip-roll-distill-r35/40.pt",
+      "role": "student_posture_component",
+      "sha256": "4574bd848b2137fcb408b5a8c6f7b2f2413aeb4eeaa596905644fa629db516ed"
+    },
+    "PPO-01": {
+      "inputs": [
+        "C4"
+      ],
+      "path": "logs/r90-no-warmup/physics-ppo-01/best.pt",
+      "record": "logs/r90-no-warmup/physics-ppo-01/identity.json",
+      "role": "student_policy",
+      "seed": 20261103,
+      "selected_update": 280,
+      "sha256": "4f6754a54b3c879c21ed0cd99c963b6ac3db359aa4f5711c38a6c339dacfb9b3"
+    },
+    "PPO-02": {
+      "inputs": [
+        "PPO-01"
+      ],
+      "path": "logs/r90-no-warmup/physics-ppo-02/best.pt",
+      "record": "logs/r90-no-warmup/physics-ppo-02/identity.json",
+      "role": "student_policy",
+      "seed": 20261103,
+      "selected_update": 750,
+      "sha256": "2567180a18bd1248d315f1e35667960d5dd70628ba191085bd8dea21f273100a"
+    },
+    "PPO-03": {
+      "inputs": [
+        "PPO-02"
+      ],
+      "path": "logs/r90-no-warmup/physics-ppo-03/best.pt",
+      "record": "logs/r90-no-warmup/physics-ppo-03/identity.json",
+      "role": "student_policy",
+      "seed": 20261103,
+      "selected_update": 1000,
+      "sha256": "0412e12fb6d1ed4f5faaebf937074c1cc458f99a29112566a20e29b474c71c59"
+    },
+    "PPO-04": {
+      "inputs": [
+        "PPO-03"
+      ],
+      "path": "logs/r90-no-warmup/physics-ppo-04/best.pt",
+      "record": "logs/r90-no-warmup/physics-ppo-04/identity.json",
+      "role": "student_policy",
+      "seed": 20261103,
+      "selected_update": 1200,
+      "sha256": "49bd4fa26c97859428dea4bb2463017e4e3c30cc200ec2876f42a954aa19e73d"
+    },
+    "PPO-05": {
+      "inputs": [
+        "PPO-04"
+      ],
+      "path": "checkpoints/PPO-05/best.pt",
+      "record": "logs/r90-no-warmup/physics-ppo-05/identity.json",
+      "role": "student_policy",
+      "seed": 20261103,
+      "selected_update": 350,
+      "sha256": "74963d11fad97c20d33bea601f1c923a242a6c494550439620688bd224780865"
+    },
+    "R26": {
+      "inputs": [
+        "outputs/reference-posture-1205/support-hip-r25/100.pt"
+      ],
+      "path": "outputs/reference-posture-1205/support-ankle-r26/1030.pt",
+      "record": "outputs/reference-posture-1205/support-ankle-r26/1030-sources.json",
+      "sha256": "27d1a4891064846958143f8f924900ff22fb266234b002ea4ff88c87713444b5"
+    },
+    "R34": {
+      "inputs": [
+        "R26"
+      ],
+      "path": "outputs/reference-posture-1205/support-hip-roll-r34/0.pt",
+      "record": "outputs/reference-posture-1205/support-hip-roll-r34/0-sources.json",
+      "sha256": "5f77f15d3ca1f8640755b88b4d2f7f6143972e6ffb0d2b5718b38626f04c575f"
+    },
+    "R38": {
+      "inputs": [
+        "InitialPoseEndpoint"
+      ],
+      "path": "outputs/reference-posture-1205/liftoff-head-r38/100.pt",
+      "role": "student_posture_component",
+      "sha256": "8fe96cc962fe76f79e8303d02d93ce2f36748fb1fed2f30951ba3c78cd705713"
+    },
+    "R40": {
+      "inputs": [
+        "InitialPoseEndpoint"
+      ],
+      "path": "outputs/reference-posture-1205/pelvis-coronal-r40/100.pt",
+      "role": "student_posture_component",
+      "sha256": "1395d2e9cd3cfcf3988a815484f818f57a69373dd413f1d8cf513ed6f883b74c"
+    },
+    "R41": {
+      "inputs": [
+        "HipPreview045",
+        "R40"
+      ],
+      "path": "outputs/reference-posture-1205/pelvis-ppo-r41-3.2/750150.pt",
+      "role": "student_posture_component",
+      "sha256": "56913a3dabe94a8edd8a9fb5180b36698e8d4857ded5eacdf955cc7b2cd13da0"
+    },
+    "R42": {
+      "inputs": [
+        "R38"
+      ],
+      "path": "outputs/reference-posture-1205/coronal-search-r42/100.pt",
+      "role": "student_posture_component",
+      "sha256": "21d20670b50e38a331b2f7d4ab11986402c11e55624e7158d5e43a65c07802bb"
+    },
+    "R45": {
+      "inputs": [
+        "R42",
+        "R41"
+      ],
+      "path": "outputs/reference-posture-1205/coronal-cross-r45/10100.pt",
+      "role": "student_posture_component",
+      "sha256": "165e6d853f3934d0fb2ec0b49fc904895d310d872eafec9938efac167ded8967"
+    },
+    "R64": {
+      "inputs": [
+        "R45"
+      ],
+      "path": "outputs/reference-posture-1205/waist-response-r64/150.pt",
+      "role": "student_posture_component",
+      "sha256": "a04183d5950db8c9677064febe6bd87724b93696f127ce0e84af2e78f51eb863"
+    },
+    "R65": {
+      "inputs": [
+        "R64",
+        "R45"
+      ],
+      "path": "outputs/reference-posture-1205/waist-validated-r65/policy.pt",
+      "role": "student_posture_component",
+      "sha256": "f0c09a40cee6414eeee61c4b3c21e819490b11a011cffb468b5ac94028bb0834"
+    },
+    "R68Control": {
+      "inputs": [
+        "R64"
+      ],
+      "path": "outputs/reference-posture-1205/waist-contact-r68-control/100.pt",
+      "role": "student_posture_component",
+      "sha256": "23e249c6c47611bedbfe87cb52cb8edf87b5709e6115e6d2bdeedafd498d88ac"
+    },
+    "R68Protected": {
+      "inputs": [
+        "R64"
+      ],
+      "path": "outputs/reference-posture-1205/waist-contact-r68-protected/100.pt",
+      "role": "student_posture_component",
+      "sha256": "13eec7d24d27b24a4d5107391357b0f45c45b78d819d83bd76f498afe8d83e07"
+    },
+    "R70": {
+      "inputs": [
+        "R70Weights"
+      ],
+      "path": "outputs/reference-posture-1205/waist-confirm-r70/100-policy.pt",
+      "role": "student_posture_component",
+      "sha256": "3bcafbd7f76ec73b9a457c0c5da83aa29f099b840b312af0e5fdae431558d37c"
+    },
+    "R70Weights": {
+      "inputs": [
+        "R64",
+        "R68Protected",
+        "R68Control"
+      ],
+      "path": "outputs/reference-posture-1205/waist-closed-loop-r70/100.pt",
+      "role": "student_posture_component",
+      "sha256": "fbc08a68c34da9e90f75310f78706a73987f3616667ec661b65ac9c24603b8d8"
+    },
+    "R73": {
+      "inputs": [
+        "R65",
+        "R64"
+      ],
+      "path": "outputs/reference-posture-1205/landing-starts-r73/predictor.pt",
+      "role": "student_posture_component",
+      "sha256": "d953d401b0de724bb0f3ebf1770aa780c4bdc4fe2e46b73d500ff2201c536273"
+    },
+    "R78": {
+      "inputs": [
+        "R70",
+        "R73",
+        "R64"
+      ],
+      "path": "outputs/reference-posture-1205/landing-reviewed-r78/policy.pt",
+      "role": "student_posture_component",
+      "sha256": "a7403c5372281afd4dc2be6db5195cd7a6edcfb56cf9b613c717eb1b05019ed7"
+    },
+    "R86Calibration": {
+      "inputs": [
+        "R78",
+        "R64"
+      ],
+      "path": "outputs/reference-posture-1205/ankle-calibration-r86/selection.json",
+      "role": "student_posture_component",
+      "sha256": "b1d3a40b42a20889838ede2cfd029ce7bfd8cb8917dd19c8f22dce641149a206"
+    },
+    "R89": {
+      "inputs": [
+        "R70",
+        "R73",
+        "R64",
+        "R78"
+      ],
+      "path": "outputs/reference-posture-1205/swing-clearance-r89/25-policy.pt",
+      "role": "student_posture_component",
+      "sha256": "2742416f9847405326da0dfceedb0f65e4d2127035dec52abe5a1dd4d780e2f2"
+    },
+    "R90": {
+      "inputs": [
+        "R89",
+        "R64",
+        "R86Calibration"
+      ],
+      "path": "courses/pole-weaving/policies/r90/policy.pt",
+      "record": "docs/versions/r90/selection.json",
+      "role": "frozen_torchscript",
+      "sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    }
+  },
+  "unresolved_parent_links": {}
+}

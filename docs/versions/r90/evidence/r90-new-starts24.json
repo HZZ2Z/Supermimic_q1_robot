@@ -1,0 +1,818 @@
+[
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.029253591207354056,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.020843235518343512,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919501,
+    "episode": 1,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        -0.03230651172380317,
+        0.01340944714526991
+      ],
+      "yaw_offset_deg": 1.902027284545814
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.030368567799913492,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.02026477278952121,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919502,
+    "episode": 2,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        -0.01556564536909617,
+        0.007136637953594672
+      ],
+      "yaw_offset_deg": -2.3176616970738593
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.031127154680510857,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.02174081298670165,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919503,
+    "episode": 3,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        -0.023671696671787125,
+        0.03702415454722375
+      ],
+      "yaw_offset_deg": 1.9941106822488273
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.030378941499797064,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.01989320140984286,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919504,
+    "episode": 4,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        0.010465754845361188,
+        0.0033553118912098222
+      ],
+      "yaw_offset_deg": 1.51991545022784
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.030551575984799403,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.02014959578806403,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919505,
+    "episode": 5,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        -0.018875253950755327,
+        0.004716353986777784
+      ],
+      "yaw_offset_deg": -2.1717395254412475
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.029694121365704696,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.020774348502327178,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919506,
+    "episode": 6,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        -0.013619136182129534,
+        0.022382667241174235
+      ],
+      "yaw_offset_deg": -4.113146174597645
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.03041316213429793,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.02012781189789987,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919507,
+    "episode": 7,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        0.03678491277987922,
+        -0.015248600097904387
+      ],
+      "yaw_offset_deg": -2.097891664299467
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.029265971147703993,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.020237756436415986,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919508,
+    "episode": 8,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        0.0022840088276867214,
+        0.013679361128723526
+      ],
+      "yaw_offset_deg": -0.6239673665364309
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.029577553629169626,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.02015816037736676,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919509,
+    "episode": 9,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        0.02685652321362547,
+        0.0023016645092222452
+      ],
+      "yaw_offset_deg": 1.3607453796826432
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.029005375013127953,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.019568486749382906,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919510,
+    "episode": 10,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        -0.008984928922828452,
+        -0.019820535573661983
+      ],
+      "yaw_offset_deg": -3.815945739483013
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.030264592858884005,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.021478713823323274,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919511,
+    "episode": 11,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        -0.03667344972720221,
+        0.019111888530468746
+      ],
+      "yaw_offset_deg": 4.993362000879497
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.027734718006032725,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.02060853657114679,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919512,
+    "episode": 12,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        -0.039028861437823935,
+        -0.013310794241848393
+      ],
+      "yaw_offset_deg": -4.416574305055539
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.03050649522257877,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.02019568633321222,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919513,
+    "episode": 13,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        0.03847445581099551,
+        -0.01174835209168138
+      ],
+      "yaw_offset_deg": 0.5294024169257048
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.028161043828749784,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.020575516808807762,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919514,
+    "episode": 14,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        0.02626645476283422,
+        0.017528380034354373
+      ],
+      "yaw_offset_deg": 1.7258777191560988
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.029574304696921464,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.02043340721520895,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919515,
+    "episode": 15,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        -0.02941227258075848,
+        0.006530963092324423
+      ],
+      "yaw_offset_deg": 4.113149480793631
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.029077753502957895,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.019558164286239462,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919516,
+    "episode": 16,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        0.002476689253946901,
+        -0.008749639873238305
+      ],
+      "yaw_offset_deg": 1.3499400157628347
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.029635840934433787,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.020560320220387864,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919517,
+    "episode": 17,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        0.002718037206635894,
+        0.021908474535987134
+      ],
+      "yaw_offset_deg": 1.743712920472075
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.030584189335379756,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.019644616787059022,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919518,
+    "episode": 18,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        0.026948784867972298,
+        -0.020932111800970283
+      ],
+      "yaw_offset_deg": -0.5402827236292111
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.02833357944755995,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.01948928637198007,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919519,
+    "episode": 19,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        -0.015004822526673603,
+        -0.020063342978375268
+      ],
+      "yaw_offset_deg": -0.8127491858199889
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.030990201114302878,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.020838091060155876,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919520,
+    "episode": 20,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        0.009057252504994048,
+        0.028413288526490756
+      ],
+      "yaw_offset_deg": -4.027396746128989
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.02877410329725214,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.019295013242627723,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919521,
+    "episode": 21,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        0.014958076946095312,
+        -0.026069124628674785
+      ],
+      "yaw_offset_deg": 3.9309144894294548
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.028877411508720672,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.019596298525396957,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919522,
+    "episode": 22,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        -0.022421675987866357,
+        -0.024965506591777566
+      ],
+      "yaw_offset_deg": 1.8537075175870497
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.02779976039213178,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.020507637439655696,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919523,
+    "episode": 23,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        0.027495198997064867,
+        0.014414541561186954
+      ],
+      "yaw_offset_deg": 0.238150386003392
+    },
+    "failure_reason": null
+  },
+  {
+    "case_id": "nominal-base",
+    "reference_id": "nominal-01:6c49b6df27172d3daf00348849418592e893797908a07543d14b0b6f6f3d51a3",
+    "steps": 675,
+    "endpoint_distance_m": 0.029340136741759826,
+    "route_completed": true,
+    "pole_collision": false,
+    "pole_contacts": [],
+    "poles_correctly_passed": 3,
+    "progress": 1.0,
+    "completion_time_s": 13.5,
+    "fall": false,
+    "root_xy_rmse_m": 0.02136649207242574,
+    "success": true,
+    "task": "pole-weaving",
+    "seed": 919524,
+    "episode": 24,
+    "checkpoint": {
+      "policy_entry": "student_posture:load",
+      "policy_source_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/experiments/reference-posture/student_posture.py",
+      "policy_source_sha256": "4bf73eb46df1a150d98f141e227d6cf6b707c2781e6e520b0a34ec6451a99ac6",
+      "checkpoint_path": "/home/wangzihe/\u516c\u5171/Supermimic_q1_robot/V1/outputs/reference-posture-1205/damping-reviewed-r90/policy.pt",
+      "checkpoint_sha256": "f3e384ec7dc4a26afe393327bb64590f0554f2bbc91cd3bd33eb3be95c96ff94"
+    },
+    "initial_conditions": {
+      "base_case": "nominal-01",
+      "position_offset_xy_m": [
+        0.03697293966431882,
+        0.028280461217830132
+      ],
+      "yaw_offset_deg": 1.017612916215076
+    },
+    "failure_reason": null
+  }
+]

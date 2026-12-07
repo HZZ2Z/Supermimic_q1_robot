@@ -1,0 +1,14 @@
+{
+  "parent": "8d15ec42984324eaf2855b3f05f004ed4ea3afbb0def508afbea9236263a80e4",
+  "training_cases": [
+    "nominal-01",
+    "straight",
+    "left_turn",
+    "right_turn"
+  ],
+  "updates": 2400,
+  "seed": 512052,
+  "tracking": true,
+  "initial_head": "eb913da6ae5cc80526ba7fcc9869cfa6d22f7a10c7bd2e6ff64f67b38c26009c",
+  "continue_from": "outputs/reference-posture-1205/ppo-tracking/1400.pt"
+}
