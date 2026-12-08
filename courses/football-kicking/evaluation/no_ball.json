@@ -1,0 +1,2046 @@
+{
+  "checkpoint": {
+    "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+    "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+  },
+  "config": {
+    "duration_s": 60.0,
+    "episodes": 40,
+    "position_jitter_m": 0.05,
+    "yaw_jitter_deg": 5.0
+  },
+  "episodes": [
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 12.56,
+      "effective_kick": true,
+      "episode": 0,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 0.606,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          -0.9695504351575697,
+          -0.03519483075056541
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 0.4,
+          "heading_degrees": -60.0
+        },
+        "position_offset_xy_m": [
+          0.03044956484243033,
+          -0.03519483075056541
+        ],
+        "robot_xy": [
+          -1.369546534716159,
+          -0.036961278574616674
+        ],
+        "yaw_offset_deg": -1.3159599116598795
+      },
+      "initial_distance_to_goal_m": 7.969628147826708,
+      "max_goal_progress_m": 7.811807733028702,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 7.811400823233929,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261103,
+      "steps": 6280,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 12.66,
+      "effective_kick": true,
+      "episode": 1,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 0.602,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          0.9874709251128254,
+          0.9525290589692046
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 0.4,
+          "heading_degrees": -60.0
+        },
+        "position_offset_xy_m": [
+          -0.012529074887174533,
+          -0.047470941030795466
+        ],
+        "robot_xy": [
+          0.5923980055273127,
+          1.0151181012224542
+        ],
+        "yaw_offset_deg": 0.6987099253719551
+      },
+      "initial_distance_to_goal_m": 6.087513243069322,
+      "max_goal_progress_m": 5.923673401156456,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 5.92321000802761,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261104,
+      "steps": 6330,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 14.06,
+      "effective_kick": true,
+      "episode": 2,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 0.74,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          -0.9962247501951207,
+          -0.04884159584182236
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 0.4,
+          "heading_degrees": 0.0
+        },
+        "position_offset_xy_m": [
+          0.0037752498048792623,
+          -0.04884159584182236
+        ],
+        "robot_xy": [
+          -1.3962172886709512,
+          -0.051284783035066825
+        ],
+        "yaw_offset_deg": 4.400905612689481
+      },
+      "initial_distance_to_goal_m": 7.9963739130381715,
+      "max_goal_progress_m": 7.706704753964764,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 7.706584948986985,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261105,
+      "steps": 7030,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 9.06,
+      "effective_kick": true,
+      "episode": 3,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 0.774,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          1.0337934417373975,
+          1.0203085521875623
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 0.4,
+          "heading_degrees": 0.0
+        },
+        "position_offset_xy_m": [
+          0.0337934417373975,
+          0.020308552187562293
+        ],
+        "robot_xy": [
+          0.6395173914622421,
+          1.0877355214166702
+        ],
+        "yaw_offset_deg": -2.536715184340431
+      },
+      "initial_distance_to_goal_m": 6.052821675675136,
+      "max_goal_progress_m": 4.900734849146847,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 4.900631189702381,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261106,
+      "steps": 4530,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 11.5,
+      "effective_kick": true,
+      "episode": 4,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 0.718,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          -0.9908163973044087,
+          -0.04043869827928144
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 0.4,
+          "heading_degrees": 60.0
+        },
+        "position_offset_xy_m": [
+          0.009183602695591236,
+          -0.04043869827928144
+        ],
+        "robot_xy": [
+          -1.3908112753738733,
+          -0.04246293102137842
+        ],
+        "yaw_offset_deg": -3.533284218488494
+      },
+      "initial_distance_to_goal_m": 7.9909187196308995,
+      "max_goal_progress_m": 7.5864149332788475,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 7.585270313887638,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261107,
+      "steps": 5750,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 11.120000000000001,
+      "effective_kick": true,
+      "episode": 5,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 0.72,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          1.0072298331272491,
+          0.9823050884804315
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 0.4,
+          "heading_degrees": 60.0
+        },
+        "position_offset_xy_m": [
+          0.007229833127249023,
+          -0.01769491151956851
+        ],
+        "robot_xy": [
+          0.6124975447308116,
+          1.0470076425050734
+        ],
+        "yaw_offset_deg": -0.8113876882484021
+      },
+      "initial_distance_to_goal_m": 6.072743824649168,
+      "max_goal_progress_m": 5.366607498730141,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 5.366355060629579,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261108,
+      "steps": 5560,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 12.280000000000001,
+      "effective_kick": true,
+      "episode": 6,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 1.22,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          -1.0165885533216013,
+          0.04034381762529668
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 0.8,
+          "heading_degrees": -60.0
+        },
+        "position_offset_xy_m": [
+          -0.016588553321601314,
+          0.04034381762529668
+        ],
+        "robot_xy": [
+          -1.816578422922919,
+          0.044369800147239596
+        ],
+        "yaw_offset_deg": 4.943799147652342
+      },
+      "initial_distance_to_goal_m": 8.016690068654736,
+      "max_goal_progress_m": 7.5178583395258745,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 7.517593162995208,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261109,
+      "steps": 6140,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": null,
+      "effective_kick": true,
+      "episode": 7,
+      "failure_reason": "out",
+      "fall": false,
+      "first_touch_s": 1.34,
+      "goal": false,
+      "initial_conditions": {
+        "ball_xy": [
+          0.9867622033938688,
+          0.9865815085383515
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 0.8,
+          "heading_degrees": -60.0
+        },
+        "position_offset_xy_m": [
+          -0.013237796606131242,
+          -0.013418491461648483
+        ],
+        "robot_xy": [
+          0.1973169460892632,
+          1.116104424345807
+        ],
+        "yaw_offset_deg": 1.3773648515865968
+      },
+      "initial_distance_to_goal_m": 6.09363371655389,
+      "max_goal_progress_m": 4.754664420396379,
+      "out_of_bounds": true,
+      "post_touch_progress_m": 4.742375263247801,
+      "progress": 0.75,
+      "reached_ball": true,
+      "seed": 20261110,
+      "steps": 7540,
+      "success": false,
+      "task": "kicking",
+      "terminal_cause": "out",
+      "timeout": false,
+      "verified_success": false
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 13.700000000000001,
+      "effective_kick": true,
+      "episode": 8,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 1.458,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          -1.049614430603225,
+          0.0024494007829584867
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 0.8,
+          "heading_degrees": 0.0
+        },
+        "position_offset_xy_m": [
+          -0.049614430603224936,
+          0.0024494007829584867
+        ],
+        "robot_xy": [
+          -1.8496143935667615,
+          0.0026928311425791778
+        ],
+        "yaw_offset_deg": 3.426597900392883
+      },
+      "initial_distance_to_goal_m": 8.049614803264804,
+      "max_goal_progress_m": 7.970134569938762,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 7.969817696275823,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261111,
+      "steps": 6850,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 10.66,
+      "effective_kick": true,
+      "episode": 9,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 1.61,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          1.011137947239132,
+          0.9888078652192024
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 0.8,
+          "heading_degrees": 0.0
+        },
+        "position_offset_xy_m": [
+          0.011137947239132072,
+          -0.011192134780797579
+        ],
+        "robot_xy": [
+          0.22182418689509364,
+          1.119129727282151
+        ],
+        "yaw_offset_deg": -1.5613071574074922
+      },
+      "initial_distance_to_goal_m": 6.0699431365803145,
+      "max_goal_progress_m": 5.732176007432518,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 5.704415196205226,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261112,
+      "steps": 5330,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 11.48,
+      "effective_kick": true,
+      "episode": 10,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 1.182,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          -0.9815632492593181,
+          0.04188229892506492
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 0.8,
+          "heading_degrees": 60.0
+        },
+        "position_offset_xy_m": [
+          0.018436750740681847,
+          0.04188229892506492
+        ],
+        "robot_xy": [
+          -1.7815522354861466,
+          0.046080145488646425
+        ],
+        "yaw_offset_deg": -2.892615562857672
+      },
+      "initial_distance_to_goal_m": 7.981673134681112,
+      "max_goal_progress_m": 7.714829339453605,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 7.714620187736306,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261113,
+      "steps": 5740,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 11.76,
+      "effective_kick": true,
+      "episode": 11,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 1.31,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          1.019384906675084,
+          0.9936815475136004
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 0.8,
+          "heading_degrees": 60.0
+        },
+        "position_offset_xy_m": [
+          0.01938490667508388,
+          -0.006318452486399585
+        ],
+        "robot_xy": [
+          0.2302037968845564,
+          1.124804298971123
+        ],
+        "yaw_offset_deg": -1.0644126473629099
+      },
+      "initial_distance_to_goal_m": 6.062603393953362,
+      "max_goal_progress_m": 5.806705076707818,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 5.8064599863021105,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261114,
+      "steps": 5880,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 14.92,
+      "effective_kick": true,
+      "episode": 12,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 2.29,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          -1.0283475966723823,
+          -0.0003362079449892326
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 1.5,
+          "heading_degrees": -60.0
+        },
+        "position_offset_xy_m": [
+          -0.028347596672382385,
+          -0.0003362079449892326
+        ],
+        "robot_xy": [
+          -2.528347595357082,
+          -0.00039902434786280317
+        ],
+        "yaw_offset_deg": 0.8688600823063295
+      },
+      "initial_distance_to_goal_m": 8.028347603712174,
+      "max_goal_progress_m": 8.01422540863433,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 8.001147542705416,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261115,
+      "steps": 7460,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 13.040000000000001,
+      "effective_kick": true,
+      "episode": 13,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 2.694,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          1.0108470952989388,
+          1.0304639140428729
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 1.5,
+          "heading_degrees": -60.0
+        },
+        "position_offset_xy_m": [
+          0.010847095298938701,
+          0.030463914042872933
+        ],
+        "robot_xy": [
+          -0.4674317875610665,
+          1.2848092393197001
+        ],
+        "yaw_offset_deg": -2.591691592671853
+      },
+      "initial_distance_to_goal_m": 6.077154629761671,
+      "max_goal_progress_m": 5.104809325074579,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 5.096446820047163,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261116,
+      "steps": 6520,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 13.82,
+      "effective_kick": true,
+      "episode": 14,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 2.416,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          -0.9960322343171667,
+          0.04435038920198422
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 1.5,
+          "heading_degrees": 0.0
+        },
+        "position_offset_xy_m": [
+          0.00396776568283334,
+          0.04435038920198422
+        ],
+        "robot_xy": [
+          -2.4960091616903712,
+          0.052670085593088
+        ],
+        "yaw_offset_deg": 3.0097723548637383
+      },
+      "initial_distance_to_goal_m": 7.996155229187434,
+      "max_goal_progress_m": 7.092344757377359,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 7.092098782497215,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261117,
+      "steps": 6910,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 14.26,
+      "effective_kick": true,
+      "episode": 15,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 2.698,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          0.9766312483076758,
+          1.0283600815383656
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 1.5,
+          "heading_degrees": 0.0
+        },
+        "position_offset_xy_m": [
+          -0.023368751692324167,
+          0.0283600815383656
+        ],
+        "robot_xy": [
+          -0.5019742023597249,
+          1.2808000174769032
+        ],
+        "yaw_offset_deg": -1.1293699812583213
+      },
+      "initial_distance_to_goal_m": 6.110523347158175,
+      "max_goal_progress_m": 5.8939199559905635,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 5.893756574315799,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261118,
+      "steps": 7130,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": null,
+      "effective_kick": true,
+      "episode": 16,
+      "failure_reason": "out",
+      "fall": false,
+      "first_touch_s": 2.096,
+      "goal": false,
+      "initial_conditions": {
+        "ball_xy": [
+          -0.977358767217043,
+          0.014634160466759416
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 1.5,
+          "heading_degrees": 60.0
+        },
+        "position_offset_xy_m": [
+          0.022641232782957092,
+          0.014634160466759416
+        ],
+        "robot_xy": [
+          -2.477356243285654,
+          0.017385848638881075
+        ],
+        "yaw_offset_deg": 0.7035811997569237
+      },
+      "initial_distance_to_goal_m": 7.977372190110424,
+      "max_goal_progress_m": 5.759719615967301,
+      "out_of_bounds": true,
+      "post_touch_progress_m": 5.759638641296479,
+      "progress": 0.75,
+      "reached_ball": true,
+      "seed": 20261119,
+      "steps": 7160,
+      "success": false,
+      "task": "kicking",
+      "terminal_cause": "out",
+      "timeout": false,
+      "verified_success": false
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 14.280000000000001,
+      "effective_kick": true,
+      "episode": 17,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 2.504,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          0.9984251060541122,
+          0.9807099030630734
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 1.5,
+          "heading_degrees": 60.0
+        },
+        "position_offset_xy_m": [
+          -0.0015748939458878855,
+          -0.019290096936926605
+        ],
+        "robot_xy": [
+          -0.4819404294842381,
+          1.2226145974992368
+        ],
+        "yaw_offset_deg": 3.3342888402152244
+      },
+      "initial_distance_to_goal_m": 6.081175307587142,
+      "max_goal_progress_m": 5.2815894212362995,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 5.281336152160069,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261120,
+      "steps": 7140,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 15.08,
+      "effective_kick": true,
+      "episode": 18,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 4.066,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          -1.0320146749786303,
+          -0.03727924078681243
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 3.0,
+          "heading_degrees": -60.0
+        },
+        "position_offset_xy_m": [
+          -0.03201467497863022,
+          -0.03727924078681243
+        ],
+        "robot_xy": [
+          -4.031982362566895,
+          -0.051203084592358936
+        ],
+        "yaw_offset_deg": 2.7757266116906445
+      },
+      "initial_distance_to_goal_m": 8.032101187165516,
+      "max_goal_progress_m": 6.9730152191128685,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 6.97270367549288,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261121,
+      "steps": 7540,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": null,
+      "effective_kick": true,
+      "episode": 19,
+      "failure_reason": "out",
+      "fall": false,
+      "first_touch_s": 4.712,
+      "goal": false,
+      "initial_conditions": {
+        "ball_xy": [
+          1.0392040384460004,
+          1.0010252067301142
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 3.0,
+          "heading_degrees": -60.0
+        },
+        "position_offset_xy_m": [
+          0.039204038446000435,
+          0.0010252067301141426
+        ],
+        "robot_xy": [
+          -1.9193670608135656,
+          1.497872316640239
+        ],
+        "yaw_offset_deg": 4.839937905375439
+      },
+      "initial_distance_to_goal_m": 6.044265047115947,
+      "max_goal_progress_m": 4.177515554131056,
+      "out_of_bounds": true,
+      "post_touch_progress_m": 4.177266655172554,
+      "progress": 0.75,
+      "reached_ball": true,
+      "seed": 20261122,
+      "steps": 7530,
+      "success": false,
+      "task": "kicking",
+      "terminal_cause": "out",
+      "timeout": false,
+      "verified_success": false
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 17.16,
+      "effective_kick": true,
+      "episode": 20,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 4.11,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          -0.9766004853575264,
+          0.0066551024708805095
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 3.0,
+          "heading_degrees": 0.0
+        },
+        "position_offset_xy_m": [
+          0.023399514642473612,
+          0.0066551024708805095
+        ],
+        "robot_xy": [
+          -3.976599441202833,
+          0.009158086104113103
+        ],
+        "yaw_offset_deg": -4.340987967118194
+      },
+      "initial_distance_to_goal_m": 7.97660326162677,
+      "max_goal_progress_m": 6.937524221658291,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 6.937220547316917,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261123,
+      "steps": 8580,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": null,
+      "effective_kick": true,
+      "episode": 21,
+      "failure_reason": "out",
+      "fall": false,
+      "first_touch_s": 5.042,
+      "goal": false,
+      "initial_conditions": {
+        "ball_xy": [
+          1.0475809622150323,
+          0.9880123115471784
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 3.0,
+          "heading_degrees": 0.0
+        },
+        "position_offset_xy_m": [
+          0.04758096221503219,
+          -0.011987688452821629
+        ],
+        "robot_xy": [
+          -1.9119273009049376,
+          1.47924630927598
+        ],
+        "yaw_offset_deg": -3.742092285454631
+      },
+      "initial_distance_to_goal_m": 6.033859521827942,
+      "max_goal_progress_m": 3.5774366050786925,
+      "out_of_bounds": true,
+      "post_touch_progress_m": 3.577425515983691,
+      "progress": 0.75,
+      "reached_ball": true,
+      "seed": 20261124,
+      "steps": 10720,
+      "success": false,
+      "task": "kicking",
+      "terminal_cause": "out",
+      "timeout": false,
+      "verified_success": false
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": null,
+      "effective_kick": true,
+      "episode": 22,
+      "failure_reason": "out",
+      "fall": false,
+      "first_touch_s": 3.87,
+      "goal": false,
+      "initial_conditions": {
+        "ball_xy": [
+          -1.005910060959419,
+          0.007617506353703063
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 3.0,
+          "heading_degrees": 60.0
+        },
+        "position_offset_xy_m": [
+          -0.005910060959418985,
+          0.007617506353703063
+        ],
+        "robot_xy": [
+          -4.005908702973707,
+          0.010471961193020329
+        ],
+        "yaw_offset_deg": -1.9051030188152964
+      },
+      "initial_distance_to_goal_m": 8.005913684931551,
+      "max_goal_progress_m": 6.3932746109938865,
+      "out_of_bounds": true,
+      "post_touch_progress_m": 6.392946233632269,
+      "progress": 0.75,
+      "reached_ball": true,
+      "seed": 20261125,
+      "steps": 11740,
+      "success": false,
+      "task": "kicking",
+      "terminal_cause": "out",
+      "timeout": false,
+      "verified_success": false
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": null,
+      "effective_kick": true,
+      "episode": 23,
+      "failure_reason": "out",
+      "fall": false,
+      "first_touch_s": 4.588,
+      "goal": false,
+      "initial_conditions": {
+        "ball_xy": [
+          1.0060987719317207,
+          0.9954558033052947
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 3.0,
+          "heading_degrees": 60.0
+        },
+        "position_offset_xy_m": [
+          0.006098771931720699,
+          -0.004544196694705331
+        ],
+        "robot_xy": [
+          -1.9533649690295245,
+          1.4869579558292385
+        ],
+        "yaw_offset_deg": -0.34320104751584335
+      },
+      "initial_distance_to_goal_m": 6.076000673812719,
+      "max_goal_progress_m": 3.644137221062221,
+      "out_of_bounds": true,
+      "post_touch_progress_m": 3.6439878484497865,
+      "progress": 0.75,
+      "reached_ball": true,
+      "seed": 20261126,
+      "steps": 10420,
+      "success": false,
+      "task": "kicking",
+      "terminal_cause": "out",
+      "timeout": false,
+      "verified_success": false
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 12.0,
+      "effective_kick": true,
+      "episode": 24,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 0.608,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          -1.0136180945876632,
+          0.0146572675514877
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 0.4,
+          "heading_degrees": -60.0
+        },
+        "position_offset_xy_m": [
+          -0.0136180945876632,
+          0.0146572675514877
+        ],
+        "robot_xy": [
+          -1.4136174255082703,
+          0.01538888429994233
+        ],
+        "yaw_offset_deg": -0.14281677129492376
+      },
+      "initial_distance_to_goal_m": 8.013631498976908,
+      "max_goal_progress_m": 7.95946400986929,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 7.9590694272993225,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261127,
+      "steps": 6000,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 11.52,
+      "effective_kick": true,
+      "episode": 25,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 0.602,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          1.0343378192052826,
+          0.9773955292119756
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 0.4,
+          "heading_degrees": -60.0
+        },
+        "position_offset_xy_m": [
+          0.03433781920528246,
+          -0.02260447078802436
+        ],
+        "robot_xy": [
+          0.6396006083607295,
+          1.0420680455899771
+        ],
+        "yaw_offset_deg": 1.7048453538976016
+      },
+      "initial_distance_to_goal_m": 6.045198696146219,
+      "max_goal_progress_m": 5.887977025061139,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 5.887591936586041,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261128,
+      "steps": 5760,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 12.3,
+      "effective_kick": true,
+      "episode": 26,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 0.754,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          -0.9963494830479325,
+          0.01965958838041533
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 0.4,
+          "heading_degrees": 0.0
+        },
+        "position_offset_xy_m": [
+          0.003650516952067536,
+          0.01965958838041533
+        ],
+        "robot_xy": [
+          -1.396348274139702,
+          0.02064301357990155
+        ],
+        "yaw_offset_deg": -2.2711364100542486
+      },
+      "initial_distance_to_goal_m": 7.996373650252734,
+      "max_goal_progress_m": 7.6478943651443725,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 7.647581459729163,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261129,
+      "steps": 6150,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 10.68,
+      "effective_kick": true,
+      "episode": 27,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 0.864,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          0.9840553211175473,
+          0.9764880373272695
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 0.4,
+          "heading_degrees": 0.0
+        },
+        "position_offset_xy_m": [
+          -0.015944678882452604,
+          -0.023511962672730483
+        ],
+        "robot_xy": [
+          0.5892227729482608,
+          1.0405759371691896
+        ],
+        "yaw_offset_deg": -0.1825635719439358
+      },
+      "initial_distance_to_goal_m": 6.094679586854206,
+      "max_goal_progress_m": 5.307388350808264,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 5.293566376283759,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261130,
+      "steps": 5340,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 9.44,
+      "effective_kick": true,
+      "episode": 28,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 0.714,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          -0.9630818476019065,
+          0.018453983718083117
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 0.4,
+          "heading_degrees": 60.0
+        },
+        "position_offset_xy_m": [
+          0.03691815239809354,
+          0.018453983718083117
+        ],
+        "robot_xy": [
+          -1.363080773498353,
+          0.019380958199447608
+        ],
+        "yaw_offset_deg": 0.9005794369836986
+      },
+      "initial_distance_to_goal_m": 7.963103230595599,
+      "max_goal_progress_m": 6.91710921530364,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 6.9151472370476705,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261131,
+      "steps": 4720,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 11.700000000000001,
+      "effective_kick": true,
+      "episode": 29,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 0.716,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          1.0463235847699772,
+          1.0094194649073125
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 0.4,
+          "heading_degrees": 60.0
+        },
+        "position_offset_xy_m": [
+          0.046323584769977146,
+          0.009419464907312592
+        ],
+        "robot_xy": [
+          0.6519516739045239,
+          1.0762834755582675
+        ],
+        "yaw_offset_deg": -0.8573934000685224
+      },
+      "initial_distance_to_goal_m": 6.038641446004223,
+      "max_goal_progress_m": 5.010337613935825,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 5.010096731934641,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261132,
+      "steps": 5850,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 12.84,
+      "effective_kick": true,
+      "episode": 30,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 1.214,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          -0.9922326842254746,
+          -0.04371096565420872
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 0.8,
+          "heading_degrees": -60.0
+        },
+        "position_offset_xy_m": [
+          0.007767315774525426,
+          -0.04371096565420872
+        ],
+        "robot_xy": [
+          -1.7922207197183764,
+          -0.04808624486901763
+        ],
+        "yaw_offset_deg": 2.7802382536533052
+      },
+      "initial_distance_to_goal_m": 7.9923522149189825,
+      "max_goal_progress_m": 6.861299108379801,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 6.861010264712811,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261133,
+      "steps": 6420,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 12.72,
+      "effective_kick": true,
+      "episode": 31,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 1.222,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          1.0054736036029452,
+          1.0446520529570336
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 0.8,
+          "heading_degrees": -60.0
+        },
+        "position_offset_xy_m": [
+          0.005473603602945217,
+          0.04465205295703354
+        ],
+        "robot_xy": [
+          0.21735142412327102,
+          1.1819962563738802
+        ],
+        "yaw_offset_deg": -2.429254868936659
+      },
+      "initial_distance_to_goal_m": 6.084870140672552,
+      "max_goal_progress_m": 5.574610958195924,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 5.5744981253700825,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261134,
+      "steps": 6360,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 13.280000000000001,
+      "effective_kick": true,
+      "episode": 32,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 1.48,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          -1.0116495291924343,
+          0.013148939405806621
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 0.8,
+          "heading_degrees": 0.0
+        },
+        "position_offset_xy_m": [
+          -0.011649529192434373,
+          0.013148939405806621
+        ],
+        "robot_xy": [
+          -1.8116484517435483,
+          0.01446191962529901
+        ],
+        "yaw_offset_deg": -0.3169431075229623
+      },
+      "initial_distance_to_goal_m": 8.011660319385543,
+      "max_goal_progress_m": 7.08202147504071,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 7.054739571993156,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261135,
+      "steps": 6640,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 12.88,
+      "effective_kick": true,
+      "episode": 33,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 1.62,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          1.0228447993636949,
+          1.0212187761442455
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 0.8,
+          "heading_degrees": 0.0
+        },
+        "position_offset_xy_m": [
+          0.022844799363694893,
+          0.02121877614424552
+        ],
+        "robot_xy": [
+          0.23427161702443955,
+          1.1559493817813449
+        ],
+        "yaw_offset_deg": 2.932949013447704
+      },
+      "initial_distance_to_goal_m": 6.063767152624116,
+      "max_goal_progress_m": 5.252997325328236,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 5.248499715390312,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261136,
+      "steps": 6440,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 12.1,
+      "effective_kick": true,
+      "episode": 34,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 1.188,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          -0.9769648385519133,
+          -0.02813165369046221
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 0.8,
+          "heading_degrees": 60.0
+        },
+        "position_offset_xy_m": [
+          0.023035161448086722,
+          -0.02813165369046221
+        ],
+        "robot_xy": [
+          -1.7769598638036415,
+          -0.030952925121384006
+        ],
+        "yaw_offset_deg": -3.1873877237286576
+      },
+      "initial_distance_to_goal_m": 7.977014443100432,
+      "max_goal_progress_m": 7.047746281147187,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 7.047540423363133,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261137,
+      "steps": 6050,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 13.86,
+      "effective_kick": true,
+      "episode": 35,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 1.306,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          1.043409487415538,
+          1.0093407402559536
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 0.8,
+          "heading_degrees": 60.0
+        },
+        "position_offset_xy_m": [
+          0.04340948741553793,
+          0.009340740255953604
+        ],
+        "robot_xy": [
+          0.2546531687217308,
+          1.142995032071045
+        ],
+        "yaw_offset_deg": 4.717123183903141
+      },
+      "initial_distance_to_goal_m": 6.041501408139508,
+      "max_goal_progress_m": 4.857398853758849,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 4.857135362245707,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261138,
+      "steps": 6930,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 14.3,
+      "effective_kick": true,
+      "episode": 36,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 2.2640000000000002,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          -0.9630268332180016,
+          -0.02233411304804854
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 1.5,
+          "heading_degrees": -60.0
+        },
+        "position_offset_xy_m": [
+          0.03697316678199838,
+          -0.02233411304804854
+        ],
+        "robot_xy": [
+          -2.463020933384402,
+          -0.02654118637659387
+        ],
+        "yaw_offset_deg": -4.486622562234482
+      },
+      "initial_distance_to_goal_m": 7.963058153696704,
+      "max_goal_progress_m": 7.374980710794262,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 7.374728151537444,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261139,
+      "steps": 7150,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 14.040000000000001,
+      "effective_kick": true,
+      "episode": 37,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 2.426,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          1.0083985050219733,
+          0.9731565826422134
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 1.5,
+          "heading_degrees": -60.0
+        },
+        "position_offset_xy_m": [
+          0.008398505021973212,
+          -0.026843417357786625
+        ],
+        "robot_xy": [
+          -0.47219931888817634,
+          1.2136354462301169
+        ],
+        "yaw_offset_deg": -4.704434167046937
+      },
+      "initial_distance_to_goal_m": 6.070117149525435,
+      "max_goal_progress_m": 5.284921691721722,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 5.284896157851598,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261140,
+      "steps": 7020,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 16.86,
+      "effective_kick": true,
+      "episode": 38,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 2.394,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          -0.9555746049517295,
+          -0.016288008348955118
+        ],
+        "base_case": {
+          "ball_xy": [
+            -1.0,
+            0.0
+          ],
+          "distance": 1.5,
+          "heading_degrees": 0.0
+        },
+        "position_offset_xy_m": [
+          0.04442539504827048,
+          -0.016288008348955118
+        ],
+        "robot_xy": [
+          -2.455571461167297,
+          -0.019359057585579532
+        ],
+        "yaw_offset_deg": 3.8450655399858658
+      },
+      "initial_distance_to_goal_m": 7.955591278727739,
+      "max_goal_progress_m": 7.56404380048187,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 7.563468548195697,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261141,
+      "steps": 8430,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    },
+    {
+      "case_id": "nominal-base",
+      "checkpoint": {
+        "checkpoint_path": "/home/ubuntu/projects/Q1-Robot-Learning/logs/finish/valid/frozen/no_ball.pt",
+        "checkpoint_sha256": "b427ea51e5b9cc5c5cd5ca3707163717d6354f3a39793b32a45cb2224063ca5f"
+      },
+      "completion_time_s": 13.58,
+      "effective_kick": true,
+      "episode": 39,
+      "failure_reason": null,
+      "fall": false,
+      "first_touch_s": 2.594,
+      "goal": true,
+      "initial_conditions": {
+        "ball_xy": [
+          1.0197811216265618,
+          1.022955158824315
+        ],
+        "base_case": {
+          "ball_xy": [
+            1.0,
+            1.0
+          ],
+          "distance": 1.5,
+          "heading_degrees": 0.0
+        },
+        "position_offset_xy_m": [
+          0.019781121626561808,
+          0.02295515882431511
+        ],
+        "robot_xy": [
+          -0.45874378367717505,
+          1.2758664167717944
+        ],
+        "yaw_offset_deg": -1.7450479016130593
+      },
+      "initial_distance_to_goal_m": 6.067079617923218,
+      "max_goal_progress_m": 6.045230178115134,
+      "out_of_bounds": false,
+      "post_touch_progress_m": 6.044999157193747,
+      "progress": 1.0,
+      "reached_ball": true,
+      "seed": 20261142,
+      "steps": 6790,
+      "success": true,
+      "task": "kicking",
+      "terminal_cause": "goal",
+      "timeout": false,
+      "verified_success": true
+    }
+  ],
+  "mode": "self_assessment",
+  "overall": {
+    "diagnostic_means": {
+      "max_goal_progress_m": 6.23293109505411,
+      "post_touch_progress_m": 6.229981936825879
+    },
+    "episodes": 40,
+    "event_counts": {
+      "effective_kick": 40,
+      "fall": 0,
+      "goal": 34,
+      "out_of_bounds": 6,
+      "timeout": 0,
+      "verified_success": 34
+    },
+    "failure_causes": {
+      "out": 6
+    },
+    "mean_progress": 0.9625,
+    "mean_successful_completion_time_s": 12.86764705882353,
+    "success_rate": 0.85,
+    "success_rate_ci95_wilson": [
+      0.709276756335103,
+      0.9293881228267964
+    ],
+    "successes": 34,
+    "successful_completion_time_count": 34
+  },
+  "protocol": "q1-course-evaluation-v3",
+  "statistics_method": "Wilson 95% score interval",
+  "task": "kicking",
+  "task_score_out_of_15": 13.3125
+}

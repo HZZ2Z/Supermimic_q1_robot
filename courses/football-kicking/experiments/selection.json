@@ -1,0 +1,67 @@
+{
+  "incumbent": {
+    "candidate": "aim-u0120",
+    "verified": 41,
+    "total": 48,
+    "mean_progress": 0.9635416666666666,
+    "falls": 0,
+    "mean_time_s": 11.148780487804878,
+    "score": 13.359375
+  },
+  "winner": {
+    "candidate": "goal-u0120",
+    "verified": 48,
+    "total": 48,
+    "mean_progress": 1.0,
+    "falls": 0,
+    "mean_time_s": 11.560416666666669,
+    "score": 15.0
+  },
+  "candidates": [
+    {
+      "candidate": "aim-u0120",
+      "verified": 41,
+      "total": 48,
+      "mean_progress": 0.9635416666666666,
+      "falls": 0,
+      "mean_time_s": 11.148780487804878,
+      "score": 13.359375
+    },
+    {
+      "candidate": "line-u0120",
+      "verified": 42,
+      "total": 48,
+      "mean_progress": 0.953125,
+      "falls": 1,
+      "mean_time_s": 11.243809523809524,
+      "score": 13.515625
+    },
+    {
+      "candidate": "goal-u0040",
+      "verified": 44,
+      "total": 48,
+      "mean_progress": 0.9791666666666666,
+      "falls": 1,
+      "mean_time_s": 11.646818181818183,
+      "score": 14.0625
+    },
+    {
+      "candidate": "goal-u0080",
+      "verified": 41,
+      "total": 48,
+      "mean_progress": 0.9635416666666666,
+      "falls": 0,
+      "mean_time_s": 12.019512195121951,
+      "score": 13.359375
+    },
+    {
+      "candidate": "goal-u0120",
+      "verified": 48,
+      "total": 48,
+      "mean_progress": 1.0,
+      "falls": 0,
+      "mean_time_s": 11.560416666666669,
+      "score": 15.0
+    }
+  ]
+}

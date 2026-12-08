@@ -1,0 +1,200 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[a4paper, margin=1.85cm]{geometry}
+\usepackage{fontspec}
+\usepackage{graphicx}
+\setmainfont{Noto Sans}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.4em, itemsep=0.25em, topsep=0.25em}
+\setlist[enumerate]{leftmargin=1.5em, itemsep=0.25em, topsep=0.25em}
+
+
+
+\title{\textbf{Q1 Humanoid Locomotion and Ball Control:\\S-Shaped Pole Weaving and Football Kicking}}
+\author{
+  Wang Zihe (\texttt{mc63588}, Pole Weaving) \quad $\cdot$ \quad
+  Football Kicking Contributor$^{*}$
+}
+\date{
+  \small Course evaluator: weaving \texttt{2fe66a58}, kicking \texttt{a16664cc}; SuperMimic \texttt{118338b1}
+}
+
+\begin{document}
+\maketitle
+
+% ==============================================================================
+\section{S-Shaped Pole Weaving}
+% ==============================================================================
+
+\subsection{Framework and Staged Design Rationale}
+
+The Q1 pole-weaving controller tracks the alternating three-pole path in MuJoCo at 50\,Hz. At each tick, the policy takes a $10 \times 78$ proprioceptive history and a 570-dimensional public motion-goal preview. A learned tracking-residual actor outputs 12 bounded leg-joint residuals, while the 10 upper-body joints follow the public reference with local posture corrections. Normalized actions map to joint targets executed by low-level PD control. During evaluation, \texttt{act()} runs with \textbf{deterministic outputs}, and both observation and action noise are turned off.
+
+Rather than relying on a single end-to-end reward from scratch, we assemble four standard humanoid-control methods---physics-guided imitation warm-start~\cite{levine2013gps}, residual motion-tracking RL~\cite{peng2018deepmimic,silver2018residual,cheng2024exbody}, curriculum perturbation training~\cite{rudin2022legged}, and frequency-domain damping---on top of the SuperMimic tracking framework (Figure~\ref{fig:pole-pipeline}). Training without course policy weights, warmup weights, or teacher trajectories requires separating objectives that fight each other early on:
+
+\begin{itemize}
+  \item \textbf{Survival before style.} Heavy sway, slip, or smoothness penalties added from step zero push an untrained policy to stand still or crouch rather than risk falling while walking. Solving basic stepping and disturbance recovery first avoids this collapse.
+  \item \textbf{Guarded local refinement.} Once the policy clears all 40 official starts, lowering the learning rate to $10^{-5}$ with strict completion and slip guards lets us tune one degree of freedom at a time---and cleanly discard changes that hurt contact stability.
+  \item \textbf{Data dependence and timescale separation.} Support-phase estimators and waist response models must be fitted on trajectories from a settled gait; early contact timings drift too much to identify reliably. Meanwhile, ankle velocity is sampled every 20\,ms, so an explicit high-pass filter calibrated in closed loop is cleaner than noisy scalar RL rewards.
+\end{itemize}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=.94\linewidth]{../versions/r90/report/policy-pipeline.png}
+  \caption{R90 pole-weaving training and deployment pipeline.}
+  \label{fig:pole-pipeline}
+\end{figure}
+
+Following this logic, the submitted policy (\textbf{R90}) is built in four stages:
+
+\begin{enumerate}
+  \item \textbf{Physics-Label Imitation (C4).} We generate bounded leg targets directly from MuJoCo dynamics and the public motion references using receding-horizon shooting. Starting from random weights, the actor fits these labels by minimizing mean squared error with AdamW to get past the cold-start hurdle.
+  \item \textbf{Parallel PPO with Start Perturbations and Gait Refinement (PPO-01--05 $\rightarrow$ B-900 $\rightarrow$ D1/H1).} From C4, 32-step parallel PPO rollouts optimize the clipped surrogate objective using generalized advantage estimates $\hat{A}_t$ and policy ratio $r_t = \pi_\theta(a_t \mid s_t) / \pi_{\mathrm{old}}(a_t \mid s_t)$:
+  \begin{equation}
+    J_{\mathrm{PPO}}(\theta) = \mathbb{E}_t\left[\min\left(r_t \hat{A}_t,\ \operatorname{clip}(r_t, 1-\epsilon, 1+\epsilon)\hat{A}_t\right)\right].
+    \label{eq:ppo}
+  \end{equation}
+  The reward pairs root-position tracking $w_p \exp(-\lVert p - p_{\mathrm{ref}}\rVert^2 / 0.075^2)$ with orientation, joint pose/velocity tracking, foot-slip and action-rate penalties, and a completion bonus. Rollouts terminate upon finishing the course, falling, dropping below 0.12\,m pole clearance, or drifting more than 0.50\,m horizontally. Exploration uses isotropic Gaussian noise ($\sigma = 0.10$ in PPO-05 and the A/B continuations). During the A/B stage, reset perturbations scale up to $\pm 5\,\text{cm}$ in XY and $\pm 5^\circ$ in yaw. Low-learning-rate continuations (D1 and H1, $10^{-5}$) then penalize pelvis roll and hip-yaw velocity error to calm upper-body sway without sacrificing completion or violating a 10\% foot-slip guard.
+  \item \textbf{Posture Stabilization and Swing-Foot Clearance (R65/R70 $\rightarrow$ R89).} On rollouts collected from the trained student policy, we fit a support-phase estimator and closed-loop waist stabilization (R65/R70) to damp torso tilt, followed by swing-phase foot-clearance correction (R89) whenever estimated support load drops below 0.125.
+  \item \textbf{Support-Aware Ankle Damping and Deterministic Export (R90).} \texttt{AnkleDamping} is a \textbf{low-level posture stabilization and vibration-suppression controller} acting solely on the four ankle joints. A first-order \textbf{3\,Hz high-pass filter} ($\alpha = 1 - \exp(-2\pi \cdot 3 \cdot 0.02)$) isolates fast ankle velocity tracking error, and the student-fitted support estimate interpolates the damping gain between $0.010\,\text{s}$ in swing and $0.005\,\text{s}$ in stance, clamped to $\pm 0.045$ normalized action units. High-level weaving, turning, and balance remain entirely learned by the neural policy.
+\end{enumerate}
+
+\subsection{Data, Training, and Experiments}
+
+All four imitation batches (\texttt{v1}--\texttt{v4}, 48 physics-generated trajectories) came strictly from MuJoCo dynamics and public course references. C4 trained on 3,189 selected control decisions: 1,350 from \texttt{nominal-01}, 496 from \texttt{straight}, 597 from \texttt{left\_turn}, and 746 from \texttt{right\_turn} (using \texttt{v4} for \texttt{nominal-01} and \texttt{left\_turn}, and \texttt{v2} for \texttt{straight} and \texttt{right\_turn}). The \texttt{eval-01} motion was held out from C4 and base PPO. Later landing and support fitting split student rollouts by start seed: 8 training, 2 calibration, and 4 test starts per route. Historical B2400 runs that used course warmup weights sit isolated in \texttt{logs/historical-warmup/b2400/} and are completely outside R90's ancestry.
+
+Base training ran with seed \texttt{20261103} (C4 through PPO-05) and seed \texttt{3102027} (A/B, D1, and H1). Along the selected main chain (PPO-01 through H1), PPO logged 17,715,200 simulator control steps across completed runs (13,399,040 steps up to the selected checkpoints). In our December 7 same-seed full rerun on one RTX 5070 Ti Laptop GPU, the C4-through-H1 GPU stages finished in \textbf{90\,min 25\,s (1.51 GPU-hours)} (including setup and validation) and reproduced all nine selected actor state dictionaries element-wise. Re-running the 144-episode R86 ankle calibration and R90 export took 12\,min 54\,s and matched the archived selection and development trajectories. Exact GPU-hours across all exploratory intermediate posture steps were not metered. Official evaluation runs on a single CPU thread.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=.82\linewidth]{../versions/r90/report/learning-curves.png}
+  \caption{Pole-weaving development learning curves (open circles mark selected checkpoints).}
+  \label{fig:pole-curves}
+\end{figure}
+
+Figure~\ref{fig:pole-curves} plots the development learning curves; open circles mark checkpoints chosen jointly on route completion, turn stability, and tracking error. Table~\ref{tab:pole-results} summarizes official results on the course evaluator over all 40 seeded \texttt{nominal-01} episodes (\texttt{20261103}--\texttt{20261142}, $\pm 5\,\text{cm}$ XY and $\pm 5^\circ$ yaw jitter).
+
+\begin{table}[htbp]
+  \centering
+  \caption{Official 40-Episode Evaluation Results on \texttt{pole-weaving} (\texttt{nominal-01})}
+  \label{tab:pole-results}
+  \small
+  \resizebox{\linewidth}{!}{\begin{tabular}{lrrrrrrrrr}
+    \toprule
+    \textbf{Policy} & \textbf{Succ.} & \textbf{Prog.} & \textbf{Fail} & \textbf{Poles} & \textbf{Time (succ.)} & \textbf{XY RMSE} & \textbf{End Err.} & \textbf{Fall/Coll.} & \textbf{Score} \\
+    \midrule
+    PPO-05 (baseline) & 30/40 & 0.808 & 25\% & 2.425 & 13.5\,s ($n=30$) & 2.84\,cm & 124.95\,cm & 10 / 0 & 11.54/15 \\
+    A-700 ($w_p = 1.00$) & 40/40 & 1.000 & 0\% & 3.000 & 13.5\,s ($n=40$) & 1.36\,cm & 0.55\,cm & 0 / 0 & 15.0/15 \\
+    B-900 ($w_p = 1.25$) & 40/40 & 1.000 & 0\% & 3.000 & 13.5\,s ($n=40$) & 1.34\,cm & 0.25\,cm & 0 / 0 & 15.0/15 \\
+    R89 (parent) & 40/40 & 1.000 & 0\% & 3.000 & 13.5\,s ($n=40$) & 2.04\,cm & 2.98\,cm & 0 / 0 & 15.0/15 \\
+    \textbf{R90 (submitted)} & \textbf{40/40} & \textbf{1.000} & \textbf{0\%} & \textbf{3.000} & \textbf{13.5\,s ($n=40$)} & \textbf{2.03\,cm} & \textbf{3.00\,cm} & \textbf{0 / 0} & \textbf{15.0/15} \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+Evaluated from the frozen \textbf{R90} ZIP (\texttt{q1\_student\_posture.zip}), the 40-episode success rate yields a \textbf{Wilson 95\% confidence interval of 91.2\%--100.0\%}. That interval measures fixed-policy \textbf{rollout uncertainty} across perturbed initial states. Because the main chain and each A/B arm ran on a single seed schedule (checked by same-seed rerun rather than multi-seed retraining), we did not measure \textbf{variance across independent training seeds}. Outside the official 40-seed suite, R90 passed 24/24 starts on two independent perturbed batches, 72/72 left turns, and 48/48 right turns.
+
+Two controlled ablations isolate our main tuning choices:
+\begin{itemize}
+  \item \textbf{Position tracking weight (A-700 vs.\ B-900).} Starting from identical PPO-05 weights with the same seed (\texttt{3102027}) and reset curriculum, raising $w_p$ from 1.00 to 1.25 kept 40/40 completion while nudging down root XY RMSE (1.36\,cm $\rightarrow$ 1.34\,cm) and endpoint error (0.55\,cm $\rightarrow$ 0.25\,cm).
+  \item \textbf{Ankle damping (R89 vs.\ R90).} Damping gains were picked on separate development starts (\texttt{907101}--\texttt{907108}). Across five routes (six matched starts each), adding \texttt{AnkleDamping} cut high-frequency ankle error by \textbf{0.027$^\circ$--0.048$^\circ$} on every route while raising whole-episode mean foot slip by only \textbf{0.00005--0.00081\,m/s}.
+\end{itemize}
+
+\subsection{Failure Analysis, Limitations, and Reproducibility}
+
+Before reset-perturbation training, our baseline \textbf{PPO-05} fell in 10 of the 40 official starts. In seed \texttt{20261104} (shown in the submitted video), a $-4.75\,\text{cm}$ initial lateral offset destabilized the robot early and triggered a fall at step 79 (1.58\,s). Adding $\pm 5\,\text{cm}$ / $\pm 5^\circ$ start perturbations in A/B wiped out all 10 falls. Because later posture stages adjusted several components together, the total gap from PPO-05 to R90 comes from the combined pipeline rather than any single reward weight.
+
+We chose \textbf{R90} over B-900 even though B-900 tracks tighter. Both score 15.0/15 with more than $15\times$ margin inside the 50\,cm pass thresholds, while R90 visibly cuts high-frequency head and ankle chatter for a steadier gait. Four practical limitations remain: R90 gives up about 0.7\,cm of horizontal RMSE and 2.75\,cm of endpoint accuracy compared to B-900; step-frequency shoulder and pelvis yaw sway is still visible, and post-touchdown slip did not drop uniformly across routes; a follow-up arm-swing calibration exceeded our slip guard and had to be rolled back; and every result here comes from MuJoCo without physical hardware trials or unmodeled contact/actuator mismatch tests.
+
+\textbf{Verification artifacts.}
+\begin{itemize}
+  \item \textbf{Repository \& Commit:} \url{https://github.com/HZZ2Z/Supermimic_q1_robot}, branch \texttt{main}, original R90 release commit \texttt{ec046094\allowbreak{}72e10f8e\allowbreak{}c985e86a\allowbreak{}7014f713\allowbreak{}d064bf6f}.
+  \item \textbf{Frozen Policy (\texttt{policy.pt}):} SHA-256\\{\small \texttt{f3e384ec\allowbreak{}7dc4a26a\allowbreak{}fe393327\allowbreak{}bb64590f\allowbreak{}0554f2bb\allowbreak{}c91cd3bd\allowbreak{}33eb3be9\allowbreak{}5c96ff94}.}
+  \item \textbf{Loader (\texttt{student\_posture.py}):} SHA-256\\{\small \texttt{4bf73eb4\allowbreak{}6df1a150\allowbreak{}d98f141e\allowbreak{}227d6cf6\allowbreak{}b707c278\allowbreak{}1e6e520b\allowbreak{}0a34ec64\allowbreak{}51a99ac6}.}
+  \item \textbf{Deployment Archive (\texttt{q1\_student\_posture.zip}):} SHA-256\\{\small \texttt{ccafbd72\allowbreak{}d0671c76\allowbreak{}cba89369\allowbreak{}a652eec3\allowbreak{}7c6f4d9e\allowbreak{}5c989f18\allowbreak{}b4ac7aeb\allowbreak{}7cf4a5c7}.}
+  \item \textbf{Unified Entry Point:} \texttt{scripts/r90/reproduce\_all.sh} (\texttt{--check}, \texttt{--eval-only}, and \texttt{--full}).
+\end{itemize}
+
+% ==============================================================================
+\section{Football Kicking}
+
+\subsection{Controller and training}
+At 50 Hz the actor reads the Q1 sensor history. The 44 current features describe gravity, angular velocity, the local goal, joint state and the preceding leg commands. Another 33 features capture earlier body state and the mean ball detection over 16 frames. Missing detections contribute zeros. The critic alone sees privileged state during training, including true ball velocity. During evaluation the actor produces deterministic offsets for twelve leg joints; the ten upper-body offsets are zero.
+
+\begin{figure}[htbp]\centering
+\fbox{\begin{minipage}{.88\linewidth}\centering
+50 frames $\times$ 79 sensor channels $\longrightarrow$ 77 causal features\\[3pt]
+ELU actor $(128,128,64)$ $\longrightarrow$ 12 scaled leg offsets\\[3pt]
+Bounded PD targets $\longrightarrow$ 10 MuJoCo steps per 20 ms command
+\end{minipage}}
+\caption{Kicking deployment path. The 86-input critic is used only for training.}\end{figure}
+
+We trained with clipped PPO (Eq.~\ref{eq:ppo}), clip width 0.2, GAE with $\gamma=0.985$ and $\lambda=0.95$, and Gaussian exploration. Each update used $512\times32$ transitions and four Adam epochs. Base and Drive began from random weights. Base rewards balance and approach; Drive adds forward ball progress and speed. Aim penalizes lateral ball speed. Placement rewards projected crossing near goal centre. Finish extends the horizon from 4.4 to 14.4 s and rewards upright crossings inside the goal. Training episodes end at a fall, boundary or time limit. The public test allows 60 s.
+
+\subsection{Data, compute and model selection}
+The team generated all training transitions online in MuJoCo. No external trajectories, demonstration weights or course warmup checkpoints entered the kicking pipeline. Base and Drive used seed 7141; Aim, Placement and Finish used 1963, 8317 and 9547. All five runs logged 16,220,160 control transitions (162,201,600 physics steps) and 1,636 s on an Intel Core i7-14700KF under WSL2, with zero training GPU-hours. The selected path used 9,830,400 transitions. Public results informed later experiment design; checkpoint ranking used separate validation starts. Finish 120 was selected at 48/48 on the last validation suite.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.96\linewidth]{../../courses/football-kicking/report/learning.pdf}
+\caption{Kicking learning curves and checkpoint selection. Approach speed uses a trailing 15-update mean. The validation panel shows the final 48-start suite.}\end{figure}
+
+\begin{table}[htbp]\centering\small
+\caption{Kicking results on the same 40 official starts. The time column averages verified wins; $n$ is the number in the wins column. F/T/O counts falls, timeouts and out-of-bounds events.}
+\begin{tabular}{lrrrrrrrr}\toprule
+Policy & Wins & Fail & Progress & Effective & Goals & F/T/O & Time (s) & Score /15\\\midrule
+Base 180 & 24 & 40\% & .88125 & 39 & 25 & 0/1/14 & 26.88 & 10.40625\\
+Finish, ball masked & 34 & 15\% & .96250 & 40 & 34 & 0/0/6 & 12.87 & 13.3125\\
+Finish 120 & 36 & 10\% & .97500 & 40 & 36 & 0/0/4 & 11.27 & 13.875\\\bottomrule
+\end{tabular}\end{table}
+
+\subsection{Failure analysis and reproducibility}
+Finish converted 12 more verified goals than Base with only one additional effective kick. One baseline goal had no recorded foot contact. Masking only the three pooled ball-detection channels of the frozen Finish actor cost two net wins; at 3 m the counts were 5/6 and 2/6. Six starts at that distance give limited evidence for generalization. The final policy missed four times, each after an effective kick. On seed 20261119 the ball crossed 0.21 m outside the goal mouth. Seed 20261121 illustrates a successful 3 m approach.
+
+The 36/40 success rate has a 95\% Wilson interval of 76.9--96.0\%. It describes fixed-policy rollout uncertainty. Each recipe used one training seed, and several reward and reset changes coincided. These experiments do not quantify between-training variance or establish performance on hardware.
+An independent run at course commit \texttt{a16664cc} reproduced the same four missed seeds and the exact score. Mean time across 36 wins was 11.24 s, compared with the archived 11.27 s.
+
+\textbf{Reproduction.} The group repository on \texttt{main} contains the original kicking source (bundle tip \texttt{d044b911}) and the frozen checkpoint at \path{courses/football-kicking/policy/kicking.pt}, SHA-256 \texttt{beb1fa48\allowbreak{}5b9a6fb7\allowbreak{}771c6f29\allowbreak{}6419cb07\allowbreak{}1ec389d7\allowbreak{}b26eaba8\allowbreak{}25abd07a\allowbreak{}bdd90644}. From the repository root, with the pinned course checkout and Python environment prepared:
+\begin{verbatim}
+bash courses/football-kicking/evaluate.sh ../course-kicking /tmp/q1-kick-eval
+\end{verbatim}
+
+\section{Team Contribution, Provenance, and AI Usage Statement}
+% ==============================================================================
+
+\begin{itemize}
+  \item \textbf{Division of Work:}
+  \begin{itemize}
+    \item \textbf{Wang Zihe (\texttt{mc63588}):} Owned the \textbf{S-shaped pole-weaving} task---physics-label generation, scratch-initialized imitation and parallel PPO training, posture stabilization, ankle-damping calibration, official 40-episode evaluation, provenance archiving (R90 release commit \texttt{ec046094\allowbreak{}72e10f8e\allowbreak{}c985e86a\allowbreak{}7014f713\allowbreak{}d064bf6f}), Section~1, and the pole-weaving video clips.
+    \item \textbf{Football kicking contributor$^{*}$:} Developed the batched simulator, PPO curriculum, runtime export and checkpoint selection; prepared the baseline, ablation, evaluations and video.
+  \end{itemize}
+  \item \textbf{Resource \& Weight Provenance:}
+  \begin{itemize}
+    \item Both tasks run on the official MuJoCo course environment, Q1 model, and public assets (weaving \texttt{2fe66a58}, kicking \texttt{a16664cc}, SuperMimic \texttt{118338b1}).
+    \item For \textbf{pole weaving}, R90 (\texttt{sha256: f3e384ec...}) was trained from random weights with no course policy weights, warmup weights, or teacher trajectories. Historical warmup baselines are kept separately in \texttt{logs/historical-warmup/b2400/}.
+    \item For \textbf{football kicking}, Base and Drive started from random weights. Subsequent stages used only student checkpoints and online MuJoCo rollouts.
+  \end{itemize}
+  \item \textbf{AI Tool Assistance:} AI tools assisted with code organization, provenance checks, reproducibility scripts, copy-editing, and figure/video assembly. The release checks included independent evaluations of both frozen policies.
+  \item \textbf{Confirmation:} $^{*}$\textbf{Pending team review.} The kicking contributor will supply their name and student ID. Both members will confirm the division of work and AI-use statement before course submission.
+\end{itemize}
+
+% ==============================================================================
+\clearpage
+\begin{thebibliography}{9}
+\small
+\setlength{\itemsep}{0.2em}
+\bibitem{levine2013gps} S.~Levine and V.~Koltun, ``Guided Policy Search,'' in \emph{Proc.\ ICML}, 2013.
+\bibitem{peng2018deepmimic} X.~B. Peng, P.~Abbeel, S.~Levine, and M.~van de Panne, ``DeepMimic: Example-Guided Deep Reinforcement Learning of Physics-Based Character Skills,'' \emph{ACM Trans.\ Graph.\ (SIGGRAPH)}, vol.~37, no.~4, 2018.
+\bibitem{silver2018residual} T.~Silver, K.~Allen, J.~Tenenbaum, and L.~Kaelbling, ``Residual Policy Learning,'' \emph{arXiv:1812.06298}, 2018.
+\bibitem{rudin2022legged} N.~Rudin, D.~Hoeller, P.~Reist, and M.~Hutter, ``Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning,'' in \emph{Proc.\ CoRL}, 2022.
+\bibitem{cheng2024exbody} X.~Cheng, Y.~Ji, J.~Chen, R.~Yang, G.~Yang, and X.~Wang, ``Expressive Whole-Body Control for Humanoid Robots,'' in \emph{Proc.\ RSS}, 2024.
+\end{thebibliography}
+
+\end{document}

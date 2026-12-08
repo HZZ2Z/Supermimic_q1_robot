@@ -1,4 +1,17 @@
-# Q1 三杆绕行 · R90
+# Q1 机器人课程项目 · 绕杆与踢球
+
+两项任务都使用课程评估器的 40 个固定起点（种子 20261103–20261142）。任务得分合计 **28.875/30**。
+
+| 任务 | 验证成功 | 任务得分 | 交付入口 |
+|---|---:|---:|---|
+| S 弯绕杆 · R90 | 40/40 | 15/15 | [冻结 ZIP](courses/pole-weaving/policies/r90/q1_student_posture.zip) · [成绩与复现](docs/versions/r90/submission/README.md) · [回放](docs/assets/demos/r90.mp4) |
+| 足球踢球 · Finish 120 | 36/40 | 13.875/15 | [冻结权重](courses/football-kicking/policy/kicking.pt) · [成绩与复现](courses/football-kicking/README.md) · [源码](kicking/) · [回放](courses/football-kicking/video/Kicking.mp4) |
+
+[双任务技术报告（PDF）](docs/report/q1_humanoid_locomotion_and_ball_control_report.pdf) · [LaTeX 源文件](docs/report/q1_humanoid_locomotion_and_ball_control_report.tex)
+
+绕杆复评使用课程版本 `2fe66a58`，踢球使用 `a16664cc`。两个入口均从冻结权重独立运行。
+
+## 三杆绕行 · R90
 
 当前绕杆主线采用小组自训的 **R90**。从冻结交付 ZIP 解压到独立目录后，经课程统一评估器复验 **40/40，15/15**，零跌倒、零碰杆。平均水平轨迹误差 2.03 cm，平均终点误差 3.00 cm。两批额外扰动起点各完成 24/24，左转 72/72，右转 48/48。
 
