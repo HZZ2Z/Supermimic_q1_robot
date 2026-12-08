@@ -215,8 +215,8 @@ docs/maintenance/2026-11-15-test-repair.md,4055
 docs/maintenance/course-branch-sync.md,1235
 docs/maintenance/course-file-inventory.md,2635
 docs/pole-weaving.md,13813
-docs/report/q1_humanoid_locomotion_and_ball_control_report.pdf,193998
-docs/report/q1_humanoid_locomotion_and_ball_control_report.tex,22157
+docs/report/q1_humanoid_locomotion_and_ball_control_report.pdf,194024
+docs/report/q1_humanoid_locomotion_and_ball_control_report.tex,22188
 docs/setup.md,3718
 docs/versions/1204-nowarmup/a-course.csv,33115
 docs/versions/1204-nowarmup/a-course.json,55616
@@ -254,7 +254,7 @@ docs/versions/r90/evidence/r90-lock.json,1013
 docs/versions/r90/evidence/r90-new-starts24.json,31186
 docs/versions/r90/evidence/r90-selection-review.json,815
 docs/versions/r90/evidence/r99-rejected-selection.json,457
-docs/versions/r90/report/contribution-draft.md,920
+docs/versions/r90/report/contribution-draft.md,992
 docs/versions/r90/report/learning-curves.png,43814
 docs/versions/r90/report/pole-weaving-en.md,9339
 docs/versions/r90/report/policy-pipeline.png,44111
@@ -262,7 +262,7 @@ docs/versions/r90/requirements-lock.txt,2152
 docs/versions/r90/selection.json,298
 docs/versions/r90/submission/ACCEPTANCE.md,1542
 docs/versions/r90/submission/PLAN.md,642
-docs/versions/r90/submission/README.md,2192
+docs/versions/r90/submission/README.md,2265
 docs/versions/r90/submission/config-b900-cpu-preflight.json,972
 docs/versions/r90/submission/config-gait-low-lr-cpu-preflight.json,1056
 docs/versions/r90/submission/config-hip-yaw-cpu-preflight.json,1170
