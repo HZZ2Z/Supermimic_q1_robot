@@ -4,6 +4,7 @@
 \usepackage{fontspec}
 \usepackage{graphicx}
 \setmainfont{Noto Sans}
+\newfontfamily\namefont{Noto Sans CJK SC}
 \usepackage{amsmath,amssymb}
 \usepackage{booktabs}
 \usepackage{array}
@@ -19,10 +20,9 @@
 
 
 \title{\textbf{Q1 Humanoid Locomotion and Ball Control:\\S-Shaped Pole Weaving and Football Kicking}}
-\author{
-  Wang Zihe (\texttt{mc63588}, Pole Weaving) \quad $\cdot$ \quad
-  Football Kicking Contributor$^{*}$
-}
+\author{\small {\namefont 王子赫} (Wang Zihe, \texttt{mc63588}) \quad
+{\namefont 孙世豪} (Sun Shihao, \texttt{mc65245})\\
+\small {\namefont 王泓} (Wang Hong, \texttt{mc65539})}
 \date{
   \small Course evaluator: weaving \texttt{2fe66a58}, kicking \texttt{a16664cc}; SuperMimic \texttt{118338b1}
 }
@@ -69,7 +69,7 @@ Following this logic, the submitted policy (\textbf{R90}) is built in four stage
 
 \subsection{Data, Training, and Experiments}
 
-All four imitation batches (\texttt{v1}--\texttt{v4}, 48 physics-generated trajectories) came strictly from MuJoCo dynamics and public course references. C4 trained on 3,189 selected control decisions: 1,350 from \texttt{nominal-01}, 496 from \texttt{straight}, 597 from \texttt{left\_turn}, and 746 from \texttt{right\_turn} (using \texttt{v4} for \texttt{nominal-01} and \texttt{left\_turn}, and \texttt{v2} for \texttt{straight} and \texttt{right\_turn}). The \texttt{eval-01} motion was held out from C4 and base PPO. Later landing and support fitting split student rollouts by start seed: 8 training, 2 calibration, and 4 test starts per route. Historical B2400 runs that used course warmup weights sit isolated in \texttt{logs/historical-warmup/b2400/} and are completely outside R90's ancestry.
+All four imitation batches (\texttt{v1}--\texttt{v4}, 48 physics-generated trajectories) came strictly from MuJoCo dynamics and public course references. For trajectories ending in a fall or pole collision, we removed the final planning horizon before constructing the imitation set. This excluded actions immediately preceding a failed solve. C4 trained on 3,189 selected control decisions: 1,350 from \texttt{nominal-01}, 496 from \texttt{straight}, 597 from \texttt{left\_turn}, and 746 from \texttt{right\_turn} (using \texttt{v4} for \texttt{nominal-01} and \texttt{left\_turn}, and \texttt{v2} for \texttt{straight} and \texttt{right\_turn}). The \texttt{eval-01} motion was held out from C4 and base PPO. Later landing and support fitting split student rollouts by start seed: 8 training, 2 calibration, and 4 test starts per route. Historical B2400 runs that used course warmup weights sit isolated in \texttt{logs/historical-warmup/b2400/} and are completely outside R90's ancestry.
 
 Base training ran with seed \texttt{20261103} (C4 through PPO-05) and seed \texttt{3102027} (A/B, D1, and H1). Along the selected main chain (PPO-01 through H1), PPO logged 17,715,200 simulator control steps across completed runs (13,399,040 steps up to the selected checkpoints). In our December 7 same-seed full rerun on one RTX 5070 Ti Laptop GPU, the C4-through-H1 GPU stages finished in \textbf{90\,min 25\,s (1.51 GPU-hours)} (including setup and validation) and reproduced all nine selected actor state dictionaries element-wise. Re-running the 144-episode R86 ankle calibration and R90 export took 12\,min 54\,s and matched the archived selection and development trajectories. Exact GPU-hours across all exploratory intermediate posture steps were not metered. Official evaluation runs on a single CPU thread.
 
@@ -137,7 +137,7 @@ Bounded PD targets $\longrightarrow$ 10 MuJoCo steps per 20 ms command
 \end{minipage}}
 \caption{Kicking deployment path. The 86-input critic is used only for training.}\end{figure}
 
-We trained with clipped PPO (Eq.~\ref{eq:ppo}), clip width 0.2, GAE with $\gamma=0.985$ and $\lambda=0.95$, and Gaussian exploration. Each update used $512\times32$ transitions and four Adam epochs. Base and Drive began from random weights. Base rewards balance and approach; Drive adds forward ball progress and speed. Aim penalizes lateral ball speed. Placement rewards projected crossing near goal centre. Finish extends the horizon from 4.4 to 14.4 s and rewards upright crossings inside the goal. Training episodes end at a fall, boundary or time limit. The public test allows 60 s.
+We trained with clipped PPO~\cite{ppo} (Eq.~\ref{eq:ppo}), clip width 0.2, GAE~\cite{gae} with $\gamma=0.985$ and $\lambda=0.95$, and Gaussian exploration. Each update used $512\times32$ transitions and four Adam epochs. Base and Drive began from random weights. Base rewards balance and approach; Drive adds forward ball progress and speed. Aim penalizes lateral ball speed. Placement rewards projected crossing near goal centre. Finish extends the horizon from 4.4 to 14.4 s and rewards upright crossings inside the goal. Training episodes end at a fall, boundary or time limit. The public test allows 60 s.
 
 \subsection{Data, compute and model selection}
 The team generated all training transitions online in MuJoCo. No external trajectories, demonstration weights or course warmup checkpoints entered the kicking pipeline. Base and Drive used seed 7141; Aim, Placement and Finish used 1963, 8317 and 9547. All five runs logged 16,220,160 control transitions (162,201,600 physics steps) and 1,636 s on an Intel Core i7-14700KF under WSL2, with zero training GPU-hours. The selected path used 9,830,400 transitions. Public results informed later experiment design; checkpoint ranking used separate validation starts. Finish 120 was selected at 48/48 on the last validation suite.
@@ -173,7 +173,8 @@ bash courses/football-kicking/evaluate.sh ../course-kicking /tmp/q1-kick-eval
   \item \textbf{Division of Work:}
   \begin{itemize}
     \item \textbf{Wang Zihe (\texttt{mc63588}):} Owned the \textbf{S-shaped pole-weaving} task---physics-label generation, scratch-initialized imitation and parallel PPO training, posture stabilization, ankle-damping calibration, official 40-episode evaluation, provenance archiving (R90 release commit \texttt{ec046094\allowbreak{}72e10f8e\allowbreak{}c985e86a\allowbreak{}7014f713\allowbreak{}d064bf6f}), Section~1, and the pole-weaving video clips.
-    \item \textbf{Football kicking contributor$^{*}$:} Developed the batched simulator, PPO curriculum, runtime export and checkpoint selection; prepared the baseline, ablation, evaluations and video.
+    \item \textbf{Sun Shihao (\texttt{mc65245}):} Developed the batched simulator, PPO curriculum, runtime export and checkpoint selection; prepared the baseline, ablation, evaluations and video.
+    \item \textbf{Wang Hong (\texttt{mc65539}):} Organized the technical report covering both tasks.
   \end{itemize}
   \item \textbf{Resource \& Weight Provenance:}
   \begin{itemize}
@@ -182,7 +183,7 @@ bash courses/football-kicking/evaluate.sh ../course-kicking /tmp/q1-kick-eval
     \item For \textbf{football kicking}, Base and Drive started from random weights. Subsequent stages used only student checkpoints and online MuJoCo rollouts.
   \end{itemize}
   \item \textbf{AI Tool Assistance:} AI tools assisted with code organization, provenance checks, reproducibility scripts, copy-editing, and figure/video assembly. The release checks included independent evaluations of both frozen policies.
-  \item \textbf{Confirmation:} $^{*}$\textbf{Pending team review.} The kicking contributor will supply their name and student ID. Both members will confirm the division of work and AI-use statement before course submission.
+  \item \textbf{Confirmation:} The contribution and AI-use statement awaits review and confirmation by all three team members.
 \end{itemize}
 
 % ==============================================================================
@@ -195,6 +196,8 @@ bash courses/football-kicking/evaluate.sh ../course-kicking /tmp/q1-kick-eval
 \bibitem{silver2018residual} T.~Silver, K.~Allen, J.~Tenenbaum, and L.~Kaelbling, ``Residual Policy Learning,'' \emph{arXiv:1812.06298}, 2018.
 \bibitem{rudin2022legged} N.~Rudin, D.~Hoeller, P.~Reist, and M.~Hutter, ``Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning,'' in \emph{Proc.\ CoRL}, 2022.
 \bibitem{cheng2024exbody} X.~Cheng, Y.~Ji, J.~Chen, R.~Yang, G.~Yang, and X.~Wang, ``Expressive Whole-Body Control for Humanoid Robots,'' in \emph{Proc.\ RSS}, 2024.
+\bibitem{ppo} J.~Schulman, F.~Wolski, P.~Dhariwal, A.~Radford, and O.~Klimov, “Proximal Policy Optimization Algorithms,” \emph{arXiv:1707.06347}, 2017.
+\bibitem{gae} J.~Schulman, P.~Moritz, S.~Levine, M.~Jordan, and P.~Abbeel, “High-Dimensional Continuous Control Using Generalized Advantage Estimation,” in \emph{Proc. ICLR}, 2016.
 \end{thebibliography}
 
 \end{document}

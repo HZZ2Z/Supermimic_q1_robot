@@ -4,6 +4,6 @@
 - **PPO-05-seed-20261104-fall.mp4** is a team-trained baseline failure replay at 1.0×. The official start and first fall at step 79 match the archived PPO-05 result.
 - **official-40-summary.mp4** is the four-second aggregate results card. **official-40-summary.png** is its still image. Values come directly from the fresh official R90 run.
 
-Insert these separately into the group video. Keep the full R90 episode continuous and preserve the case and speed labels.
+The [group results film](../../../assets/demos/q1-group-results.mp4) includes the complete R90 episode and baseline failure alongside the kicking footage.
 
 In the repository, the [full R90 replay](../../../assets/demos/r90.mp4) is under the demo assets.

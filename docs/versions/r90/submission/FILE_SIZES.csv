@@ -90,7 +90,7 @@ repo_path,bytes
 Dockerfile,1580
 LICENSE,1655
 README-history.md,5338
-README.md,3820
+README.md,4060
 SOURCE.json,3878
 checkpoints/1204-A/best.pt,1354242
 checkpoints/1204-A/config.json,2052
@@ -198,6 +198,7 @@ docs/assets/demos/V1-B2400-nominal-01.mp4,283308
 docs/assets/demos/baseline-nominal-01.gif,817365
 docs/assets/demos/baseline-nominal-01.mp4,426975
 docs/assets/demos/pole-weaving.gif,555618
+docs/assets/demos/q1-group-results.mp4,23672030
 docs/assets/demos/r90-vs-reference-left_turn.gif,3670365
 docs/assets/demos/r90-vs-reference-left_turn.mp4,1117940
 docs/assets/demos/r90-vs-reference-nominal-01.gif,9583044
@@ -214,8 +215,8 @@ docs/maintenance/2026-11-15-test-repair.md,4055
 docs/maintenance/course-branch-sync.md,1235
 docs/maintenance/course-file-inventory.md,2635
 docs/pole-weaving.md,13813
-docs/report/q1_humanoid_locomotion_and_ball_control_report.pdf,192609
-docs/report/q1_humanoid_locomotion_and_ball_control_report.tex,21491
+docs/report/q1_humanoid_locomotion_and_ball_control_report.pdf,193998
+docs/report/q1_humanoid_locomotion_and_ball_control_report.tex,22157
 docs/setup.md,3718
 docs/versions/1204-nowarmup/a-course.csv,33115
 docs/versions/1204-nowarmup/a-course.json,55616
@@ -235,7 +236,7 @@ docs/versions/V1-evaluation.json,16633
 docs/versions/V1.json,3118
 docs/versions/V1.md,3943
 docs/versions/demos.json,4091
-docs/versions/r90/README.md,6787
+docs/versions/r90/README.md,6938
 docs/versions/r90/calibration.json,372
 docs/versions/r90/evaluation.csv,29651
 docs/versions/r90/evaluation.json,51574
@@ -253,7 +254,7 @@ docs/versions/r90/evidence/r90-lock.json,1013
 docs/versions/r90/evidence/r90-new-starts24.json,31186
 docs/versions/r90/evidence/r90-selection-review.json,815
 docs/versions/r90/evidence/r99-rejected-selection.json,457
-docs/versions/r90/report/contribution-draft.md,1058
+docs/versions/r90/report/contribution-draft.md,920
 docs/versions/r90/report/learning-curves.png,43814
 docs/versions/r90/report/pole-weaving-en.md,9339
 docs/versions/r90/report/policy-pipeline.png,44111
@@ -261,7 +262,7 @@ docs/versions/r90/requirements-lock.txt,2152
 docs/versions/r90/selection.json,298
 docs/versions/r90/submission/ACCEPTANCE.md,1542
 docs/versions/r90/submission/PLAN.md,642
-docs/versions/r90/submission/README.md,2046
+docs/versions/r90/submission/README.md,2192
 docs/versions/r90/submission/config-b900-cpu-preflight.json,972
 docs/versions/r90/submission/config-gait-low-lr-cpu-preflight.json,1056
 docs/versions/r90/submission/config-hip-yaw-cpu-preflight.json,1170
@@ -269,7 +270,7 @@ docs/versions/r90/submission/data-validation.json,244
 docs/versions/r90/video/PPO-05-seed-20261104-fall.json,389
 docs/versions/r90/video/PPO-05-seed-20261104-fall.mp4,277139
 docs/versions/r90/video/R90-seed-20261131-full.json,433
-docs/versions/r90/video/README.md,830
+docs/versions/r90/video/README.md,862
 docs/versions/r90/video/official-40-summary.mp4,45697
 docs/versions/r90/video/official-40-summary.png,58903
 docs/versions/reward_footflip.json,7482

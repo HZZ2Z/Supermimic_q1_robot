@@ -28,4 +28,4 @@ sha256sum -c docs/versions/r90/submission/SHA256SUMS
 python scripts/r90/verify_release.py
 ~~~
 
-[双任务首页](../../../../README.md)已收录踢球材料。贡献声明待全组确认。正式评分继续引用本仓库中的冻结策略和官方评估文件。
+[双任务首页](../../../../README.md)已收录[双任务结果视频](../../../assets/demos/q1-group-results.mp4)和[小组技术报告](../../../report/q1_humanoid_locomotion_and_ball_control_report.pdf)。贡献声明待全组确认。正式评分继续引用本仓库中的冻结策略和官方评估文件。

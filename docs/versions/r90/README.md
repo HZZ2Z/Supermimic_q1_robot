@@ -1,6 +1,6 @@
 # R90 submission and reproduction
 
-**Submitted policy.** R90 is a frozen TorchScript student policy. Its official rollout result is **40/40, 15.0/15**, with 0 falls, 0 pole collisions, root XY RMSE 2.03 cm and endpoint error 3.00 cm. The original evaluator outputs are [evaluation.json](evaluation.json) and [evaluation.csv](evaluation.csv). The [English report section](report/pole-weaving-en.md), [video inserts](video/README.md) and [contribution draft](report/contribution-draft.md) are ready for the group to merge.
+**Submitted policy.** R90 is a frozen TorchScript student policy. Its official rollout result is **40/40, 15.0/15**, with 0 falls, 0 pole collisions, root XY RMSE 2.03 cm and endpoint error 3.00 cm. The original evaluator outputs are [evaluation.json](evaluation.json) and [evaluation.csv](evaluation.csv). The [English report section](report/pole-weaving-en.md), [video inserts](video/README.md) and [contribution draft](report/contribution-draft.md) are archived alongside the [final group film](../../assets/demos/q1-group-results.mp4) and [combined technical report](../../report/q1_humanoid_locomotion_and_ball_control_report.pdf).
 
 ## Checkpoint and evidence
 
