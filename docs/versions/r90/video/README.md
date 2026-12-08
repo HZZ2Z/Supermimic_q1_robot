@@ -6,4 +6,4 @@
 
 The [group results film](../../../assets/demos/q1-group-results.mp4) includes the complete R90 episode and baseline failure alongside the kicking footage.
 
-In the repository, the [full R90 replay](../../../assets/demos/r90.mp4) is under the demo assets.
+In the repository, the [full R90 replay](https://cdn.jsdelivr.net/gh/HZZ2Z/Supermimic_q1_robot@d4810c071720857e59a3637850c71503e6db4132/docs/assets/demos/r90.mp4) is under the demo assets.

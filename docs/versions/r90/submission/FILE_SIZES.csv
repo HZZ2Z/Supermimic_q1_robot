@@ -90,7 +90,7 @@ repo_path,bytes
 Dockerfile,1580
 LICENSE,1655
 README-history.md,5338
-README.md,4060
+README.md,4362
 SOURCE.json,3878
 checkpoints/1204-A/best.pt,1354242
 checkpoints/1204-A/config.json,2052
@@ -262,7 +262,7 @@ docs/versions/r90/requirements-lock.txt,2152
 docs/versions/r90/selection.json,298
 docs/versions/r90/submission/ACCEPTANCE.md,1542
 docs/versions/r90/submission/PLAN.md,642
-docs/versions/r90/submission/README.md,2265
+docs/versions/r90/submission/README.md,2356
 docs/versions/r90/submission/config-b900-cpu-preflight.json,972
 docs/versions/r90/submission/config-gait-low-lr-cpu-preflight.json,1056
 docs/versions/r90/submission/config-hip-yaw-cpu-preflight.json,1170
@@ -270,7 +270,7 @@ docs/versions/r90/submission/data-validation.json,244
 docs/versions/r90/video/PPO-05-seed-20261104-fall.json,389
 docs/versions/r90/video/PPO-05-seed-20261104-fall.mp4,277139
 docs/versions/r90/video/R90-seed-20261131-full.json,433
-docs/versions/r90/video/README.md,862
+docs/versions/r90/video/README.md,953
 docs/versions/r90/video/official-40-summary.mp4,45697
 docs/versions/r90/video/official-40-summary.png,58903
 docs/versions/reward_footflip.json,7482
