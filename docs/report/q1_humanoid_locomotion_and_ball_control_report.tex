@@ -127,24 +127,30 @@ We chose \textbf{R90} over B-900 even though B-900 tracks tighter. Both score 15
 \section{Football Kicking}
 
 \subsection{Controller and training}
-At 50 Hz the actor reads the Q1 sensor history. The 44 current features describe gravity, angular velocity, the local goal, joint state and the preceding leg commands. Another 33 features capture earlier body state and the mean ball detection over 16 frames. Missing detections contribute zeros. The critic alone sees privileged state during training, including true ball velocity. During evaluation the actor produces deterministic offsets for twelve leg joints; the ten upper-body offsets are zero.
+
+The kicking controller is a 50 Hz student policy that maps one second of proprioception and intermittently detected ball measurements to twelve bounded leg-joint offsets. The ten upper-body joints are never commanded: they stay at the neutral pose held by the fixed controller. Each action is held for ten 2 ms physics steps (20 ms) and executed as a joint target through $\tau=\mathrm{clip}(K_p(q^*-q)-K_d\dot q,\pm\tau_{\max})$, so the policy chooses targets rather than torques and cannot leave the actuator envelope by construction (Figure~\ref{fig:kick}). The trial starts with the ball between 0.4 m and 3.0 m in front of the robot, at a heading within $\pm$60° of the goal axis; the goal line is x = 7 m with a 1.3 m half-width, and an episode lasts at most 60 s.
 
 \begin{figure}[htbp]\centering
-\fbox{\begin{minipage}{.88\linewidth}\centering
-50 frames $\times$ 79 sensor channels $\longrightarrow$ 77 causal features\\[3pt]
-ELU actor $(128,128,64)$ $\longrightarrow$ 12 scaled leg offsets\\[3pt]
-Bounded PD targets $\longrightarrow$ 10 MuJoCo steps per 20 ms command
-\end{minipage}}
-\caption{Kicking deployment path. The 86-input critic is used only for training.}\end{figure}
+\includegraphics[width=.88\linewidth]{../../courses/football-kicking/report/controller.png}
+\caption{Kicking controller and deployment export. The critic is used only during training.\label{fig:kick}}\end{figure}
 
-We trained with clipped PPO~\cite{ppo} (Eq.~\ref{eq:ppo}), clip width 0.2, GAE~\cite{gae} with $\gamma=0.985$ and $\lambda=0.95$, and Gaussian exploration. Each update used $512\times32$ transitions and four Adam epochs. Base and Drive began from random weights. Base rewards balance and approach; Drive adds forward ball progress and speed. Aim penalizes lateral ball speed. Placement rewards projected crossing near goal centre. Finish extends the horizon from 4.4 to 14.4 s and rewards upright crossings inside the goal. Training episodes end at a fall, boundary or time limit. The public test allows 60 s.
+The actor does not see the raw history. A fixed causal map produces 77 features: 44 from the current frame (gravity, angular velocity, goal vector, leg positions, leg velocities and the previous leg action, each with a fixed per-channel gain), 30 from the frame 80 ms earlier (gravity, angular velocity, leg positions, previous leg action) and three pooling the ball channels over the last 16 frames.
+
+Training uses PPO with generalized advantage estimation~\cite{ppo,gae} (Eq.~\ref{eq:ppo}). Each update collects 512 environments $\times$ 32 control steps (16,384 transitions) and runs four Adam epochs with minibatches of 2,048. Exploration is Gaussian on the action mean, with $\sigma$ decaying linearly by 32\% over each stage (0.29 for Base and Drive, 0.19 for Aim, 0.092 for Placement, 0.066 for Finish). Evaluation uses the mean action, so act() is deterministic.
+
+The placement projection is the key shaping term for accuracy: it lets the reward speak about where the ball will cross before the episode ends, which is otherwise a sparse event 6–8 m away. The finish stage then lengthens the horizon from 4.4 s to 14.4 s and adds the crossing term, so a shot that misses wide is penalised and a shot that scores is rewarded directly rather than through a proxy.
+
+Training stops at a fall, a field exit or the stage horizon. The course evaluates verified success over 60 s with a physical foot-contact check.
 
 \subsection{Data, compute and model selection}
-The team generated all training transitions online in MuJoCo. No external trajectories, demonstration weights or course warmup checkpoints entered the kicking pipeline. Base and Drive used seed 7141; Aim, Placement and Finish used 1963, 8317 and 9547. All five runs logged 16,220,160 control transitions (162,201,600 physics steps) and 1,636 s on an Intel Core i7-14700KF under WSL2, with zero training GPU-hours. The selected path used 9,830,400 transitions. Public results informed later experiment design; checkpoint ranking used separate validation starts. Finish 120 was selected at 48/48 on the last validation suite.
+
+No external data were used. Every transition came from online rollouts of the batched MuJoCo environment written for this task. We did not use the course expert kicking clips, its AMP teacher, expert.collect, the q1\_bounded\_v1 dataset or any course checkpoint: the student network is constructed with checkpoint=None and zeroed before export, Base and Drive start from random weights, and later stages warm-start only from checkpoints trained in this project.
+
+The five retained runs used 990 updates and 16,220,160 control transitions (162,201,600 physics steps). The selected ancestry through Drive 240, Aim 120, Placement 120 and Finish 120 used 9,830,400 transitions. Base and Drive used seed 7141, followed by 1963, 8317 and 9547. All five runs together took 1,636.5 s on an Intel Core i7-14700KF under WSL2, with zero training GPU-hours. Earlier public results informed experiment design. Selection used separate 12-, 48- and 48-start validation sets; Finish 120 won all 48 starts on the finishing set.
 
 \begin{figure}[htbp]\centering
-\includegraphics[width=.96\linewidth]{../../courses/football-kicking/report/learning.pdf}
-\caption{Kicking learning curves and checkpoint selection. Approach speed uses a trailing 15-update mean. The validation panel shows the final 48-start suite.}\end{figure}
+\includegraphics[width=.75\linewidth]{../../courses/football-kicking/report/training.png}
+\caption{Five stages of kicking training. Each curve starts at the beginning of its stage. The moving average spans seven updates; reward scales change between stages.}\end{figure}
 
 \begin{table}[htbp]\centering\small
 \caption{Kicking results on the same 40 official starts. The time column averages verified wins; $n$ is the number in the wins column. F/T/O counts falls, timeouts and out-of-bounds events.}
@@ -155,11 +161,19 @@ Finish, ball masked & 34 & 15\% & .96250 & 40 & 34 & 0/0/6 & 12.87 & 13.3125\\
 Finish 120 & 36 & 10\% & .97500 & 40 & 36 & 0/0/4 & 11.27 & 13.875\\\bottomrule
 \end{tabular}\end{table}
 
-\subsection{Failure analysis and reproducibility}
-Finish converted 12 more verified goals than Base with only one additional effective kick. One baseline goal had no recorded foot contact. Masking only the three pooled ball-detection channels of the frozen Finish actor cost two net wins; at 3 m the counts were 5/6 and 2/6. Six starts at that distance give limited evidence for generalization. The final policy missed four times, each after an effective kick. On seed 20261119 the ball crossed 0.21 m outside the goal mouth. Seed 20261121 illustrates a successful 3 m approach.
+\subsection{Paired comparisons and failures}
 
-The 36/40 success rate has a 95\% Wilson interval of 76.9--96.0\%. It describes fixed-policy rollout uncertainty. Each recipe used one training seed, and several reward and reset changes coincided. These experiments do not quantify between-training variance or establish performance on hardware.
-An independent run at course commit \texttt{a16664cc} reproduced the same four missed seeds and the exact score. Mean time across 36 wins was 11.24 s, compared with the archived 11.27 s.
+The final policy converts 12/12 at 0.4 m, 11/12 at 0.8 m, 8/10 at 1.5 m and 5/6 at 3.0 m; the masked ablation is identical at the two short distances, slightly better at 1.5 m (9/10) and collapses at 3.0 m (2/6). The baseline trails at every distance (8/12, 7/12, 6/10, 3/6). Across the 22 starts won by both Base and Finish, Finish completed the task 15.91 s faster on average.
+
+The ball-masked ablation changes exactly one thing: the three pooled ball channels of the frozen student, the decoder columns that carry the 16-frame mean of ball x, y and visibility, are set to zero. Nothing is retrained, so the comparison isolates the contribution of that memory. Verified goals drop from 36 to 34 and the score from 13.875 to 13.3125. On 31 shared wins, the unmasked policy finished 1.323 s faster on average. Across all 40 starts it gained five wins and lost three.
+
+All four misses were effective kicks: the foot made contact, the ball advanced 5.9–6.5 m, and the episode ended out of bounds because the ball crossed x = 7 m outside the 1.3 m half-width. In the group video, seed 20261119 touches the ball at 1.76 s and pushes it 6.50 m, but the crossing is at $y=-1.51$ m, 0.21 m wide. The other misses occurred on seeds 20261123, 20261135 and 20261141.
+
+The Wilson 95\% interval for 36/40 is 76.9–96.0\%; for 34/40 it is 70.9–92.9\%, and for 24/40 it is 44.6–73.7\%. The interval describes rollout uncertainty for a fixed policy under perturbed initial states, not variance across training seeds, because each recipe was trained with a single seed.
+
+Finish changed the rollout horizon, reset distribution and crossing reward together. Their individual effects remain uncertain. The camera model, actuator response and ball friction have only been evaluated in simulation.
+
+At course commit \texttt{a16664cc}, an independent run reproduced all 40 outcomes and the score of 13.875/15. Mean completion time over 36 wins was 11.24 s versus the archived 11.27 s. The \href{https://github.com/HZZ2Z/Supermimic_q1_robot/blob/main/courses/football-kicking/report/supplement.md}{kicking supplement} gives the distance groups, four missed seeds, and controller and training tables.
 
 \textbf{Reproduction.} The group repository on \texttt{main} contains the original kicking source (bundle tip \texttt{d044b911}) and the frozen checkpoint at \path{courses/football-kicking/policy/kicking.pt}, SHA-256 \texttt{beb1fa48\allowbreak{}5b9a6fb7\allowbreak{}771c6f29\allowbreak{}6419cb07\allowbreak{}1ec389d7\allowbreak{}b26eaba8\allowbreak{}25abd07a\allowbreak{}bdd90644}. From the repository root, with the pinned course checkout and Python environment prepared:
 \begin{verbatim}

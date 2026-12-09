@@ -7,7 +7,7 @@
 | S 弯绕杆 · R90 | 40/40 | 15/15 | [冻结 ZIP](courses/pole-weaving/policies/r90/q1_student_posture.zip) · [成绩与复现](docs/versions/r90/submission/README.md) · [回放](https://cdn.jsdelivr.net/gh/HZZ2Z/Supermimic_q1_robot@d4810c071720857e59a3637850c71503e6db4132/docs/assets/demos/r90.mp4) |
 | 足球踢球 · Finish 120 | 36/40 | 13.875/15 | [冻结权重](courses/football-kicking/policy/kicking.pt) · [成绩与复现](courses/football-kicking/README.md) · [源码](kicking/) · [回放](courses/football-kicking/video/Kicking.mp4) |
 
-[双任务结果视频（MP4）](docs/assets/demos/q1-group-results.mp4) · [双任务技术报告（PDF）](docs/report/q1_humanoid_locomotion_and_ball_control_report.pdf) · [LaTeX 源文件](docs/report/q1_humanoid_locomotion_and_ball_control_report.tex)
+[双任务结果视频（MP4）](docs/assets/demos/q1-group-results.mp4) · [双任务技术报告（PDF）](docs/report/q1_humanoid_locomotion_and_ball_control_report.pdf) · [LaTeX 源文件](docs/report/q1_humanoid_locomotion_and_ball_control_report.tex) · [孙世豪的踢球实验附表](courses/football-kicking/report/supplement.md)
 
 | 成员 | 学号 | 分工 |
 |---|---|---|

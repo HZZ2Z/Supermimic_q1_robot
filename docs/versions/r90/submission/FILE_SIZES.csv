@@ -90,7 +90,7 @@ repo_path,bytes
 Dockerfile,1580
 LICENSE,1655
 README-history.md,5338
-README.md,4362
+README.md,4445
 SOURCE.json,3878
 checkpoints/1204-A/best.pt,1354242
 checkpoints/1204-A/config.json,2052
@@ -126,7 +126,11 @@ courses/football-kicking/experiments/selection.json,1456
 courses/football-kicking/policy/SHA256SUMS,77
 courses/football-kicking/policy/kicking.pt,17299641
 courses/football-kicking/report/REPORT_INFO.md,7818
+courses/football-kicking/report/controller.png,144543
+courses/football-kicking/report/distance.png,49427
 courses/football-kicking/report/learning.pdf,26234
+courses/football-kicking/report/supplement.md,6464
+courses/football-kicking/report/training.png,92473
 courses/football-kicking/source/kicking.bundle,22800
 courses/football-kicking/source/requirements-linux.txt,1877
 courses/football-kicking/video/Kicking.mp4,18813968
@@ -215,8 +219,8 @@ docs/maintenance/2026-11-15-test-repair.md,4055
 docs/maintenance/course-branch-sync.md,1235
 docs/maintenance/course-file-inventory.md,2635
 docs/pole-weaving.md,13813
-docs/report/q1_humanoid_locomotion_and_ball_control_report.pdf,194024
-docs/report/q1_humanoid_locomotion_and_ball_control_report.tex,22188
+docs/report/q1_humanoid_locomotion_and_ball_control_report.pdf,403116
+docs/report/q1_humanoid_locomotion_and_ball_control_report.tex,24661
 docs/setup.md,3718
 docs/versions/1204-nowarmup/a-course.csv,33115
 docs/versions/1204-nowarmup/a-course.json,55616
